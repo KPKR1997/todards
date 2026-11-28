@@ -2,11 +2,11 @@
   "publication": {
     "brand": "Todards.",
     "subtitle": "The global today cards",
-    "issue": "Issue No. 106",
+    "issue": "Issue No. 107",
     "tagline": "THREE STORIES A DAY",
     "heroTitle": "A clearer world in three cards",
     "heroDescription": "Essential science and technology news, simplified.",
-    "publishedAt": "26 November 2026",
+    "publishedAt": "28 November 2026",
     "footerLeft": "Journalism Automated",
     "footerRight": "Simple news. Deeper understanding."
   },
@@ -21,36 +21,36 @@
       "cards": [
         {
           "id": "pp-1",
-          "title": "UK and EU Publish Post-Brexit Treaties, Streamlining Trade",
-          "image": "https://images.pexels.com/photos/30624279/pexels-photo-30624279.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "London, UK",
-          "time": "Nov 26, 2026",
-          "content": "The UK and EU are set to publish two post-Brexit treaties, which will streamline food exports, emissions trading, and a youth experience scheme. The treaties include a 10-year termination clause, requiring the parties to rebuild border checks infrastructure if one ends the agreement. Critics, including opposition leaders Kemi Badenoch and Nigel Farage, have expressed concerns about paying to rebuild infrastructure. The deal is expected to boost agricultural exports by 16% and reduce red tape for food producers. Meanwhile, the UK's prime minister has emphasized the pragmatic nature of the agreements, while former prime ministers have cautioned against reopening the Brexit debate.",
+          "title": "US Court to Consider Banning Semi-Automatic Weapons",
+          "image": "https://images.pexels.com/photos/5202418/pexels-photo-5202418.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Washington, USA",
+          "time": "Nov 28, 2026",
+          "content": "Fourteen years after the Sandy Hook Elementary School shooting, the US Supreme Court is set to consider the legality of banning certain semi-automatic weapons, including the AR-15. The case stems from state and local bans enacted in response to mass shootings, with gun safety groups arguing that these weapons are uniquely dangerous and pose a significant threat to public safety. On the other hand, gun rights groups argue that the AR-15 is a popular and widely used rifle, with many Americans owning one, and that the government's attempts to ban it are an overreach. The court's conservative justices have previously expanded the scope of the Second Amendment, and the case is seen as a test of their commitment to gun rights. The outcome could have significant implications for gun control laws across the country.",
           "theme": "#F7ECEE",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c98r7p65edvgo"
+          "source": "CNN",
+          "url": "https://edition.cnn.com/2026/11/27/politics/supreme-court-ar-15-ban-second-amendment"
         },
         {
           "id": "pp-2",
-          "title": "At least 31 killed, 21 injured in Cairo fuel tanker crash",
-          "image": "https://images.unsplash.com/photo-1645746981975-71b389417446?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8M3x8X0VneXB0JTIwaGlnaHdheSUyMGZpcmVffGVufDF8MHx8fDE3OTU2Njk3MjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Cairo, Egypt",
-          "time": "Nov 26, 2026",
-          "content": "At least 31 people were killed and 21 others injured when a fuel tanker crashed and caught fire on a busy highway in Cairo, Egypt. The incident occurred on Wednesday evening after a high-voltage cable fell in front of the tanker, causing the driver to lose control. The tanker overturned, spilled fuel, and then caught fire, engulfing nearby vehicles in flames. Footage showed massive flames and black smoke towering into the night sky. An investigation has been launched, and emergency responders have since cleared the highway, allowing it to reopen. This is just the latest in a series of deadly fires and road collisions in Egypt, which often result from a combination of factors, including informal residential areas, outdated infrastructure, and poor emergency response times.",
+          "title": "China offers Uyghur exiles incentives to share network information",
+          "image": "https://images.unsplash.com/photo-1544449566-dee13645ade8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8Q2hpbmVzZSUyMGZsYWd8ZW58MXwwfHx8MTc5NTg0Njc1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Germany",
+          "time": "Nov 28, 2026",
+          "content": "Uyghur activist Dolkun Isa has lived in exile in Germany for nearly three decades, witnessing the decline of international attention on China's human rights violations. In 2018, thousands protested against Beijing's internment camps in Xinjiang, but today, the movement faces stiff competition from economic interests and geopolitical calculations. Few corners of the world remain untouched by China's rise, and its immense economic clout has given it the power to drown out voices critical of its human rights record. Beijing is now offering incentives, such as family reunions and safety, to Uyghur exiles in exchange for information about their networks and pro-party narratives, leading to a movement with fewer voices and less trust. The activists' claims have been dismissed by the Chinese embassy, but the dissidents are deeply worried about the weakening of their networks and international pressure.",
           "theme": "#F7ECEE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqy7rn30v314o"
+          "url": "https://www.bbc.com/news/articles/cme3d4y094x7o"
         },
         {
           "id": "pp-1",
-          "title": "Hamas Security Official Killed in Israeli Airstrike in Gaza",
-          "image": "https://images.pexels.com/photos/32304389/pexels-photo-32304389.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Gaza Strip",
-          "time": "Nov 26, 2026",
-          "content": "An Israeli air strike in the Gaza Strip killed Mohammed Abu al-Ouf, a senior Hamas security official, and three members of his family, including his wife and two teenage daughters, according to local doctors and the Hamas-run interior ministry. The strike occurred at dawn in the Shati refugee camp, causing extensive damage to their apartment. The Israeli military stated that Abu al-Ouf was a 'terrorist' who posed a threat and was eliminated to remove that threat. Hamas condemned the attack as a 'heinous crime' and accused Israel of targeting security personnel in Gaza to spread chaos. This incident is part of ongoing Israeli strikes in Gaza, which have resulted in the deaths of at least 1,679 people since October last year.",
+          "title": "Supreme Court Upholds Quebec's Religious Symbol Ban",
+          "image": "https://images.pexels.com/photos/39432210/pexels-photo-39432210.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Quebec, Canada",
+          "time": "Nov 28, 2026",
+          "content": "One of Canada's most significant court decisions was made recently, regarding a Quebec law that bans public sector workers from wearing religious symbols. The law, known as Bill 21, has been challenged by various groups, including female Muslim, Sikh, and Catholic teachers, who argue it violates their fundamental rights. The Supreme Court largely upheld the law, but ruled that it infringes on democratic rights by banning Quebec's elected officials from wearing face coverings for religious reasons. The court also confirmed that Quebec's use of the 'notwithstanding clause' to override certain rights is valid, but not in this case. The decision has sparked reactions from Prime Minister Mark Carney and civil liberty groups, with some criticizing the law as 'discriminatory' and 'baring' certain groups from employment sectors. The ruling has significant implications for both Quebec and Canada.",
           "theme": "#F7F1DE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmd718zydz9qo"
+          "url": "https://www.bbc.com/news/articles/cq3dgpy9lem3o"
         }
       ]
     },
@@ -64,36 +64,36 @@
       "cards": [
         {
           "id": "st-1",
-          "title": "Energy Crisis in Cells Linked to Growing Allergy Epidemic",
-          "image": "https://images.pexels.com/photos/6865168/pexels-photo-6865168.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Gold Coast, Australia",
-          "time": "Nov 26, 2026",
-          "content": "Scientists have found a possible biological mechanism that could be the root cause of the increasing prevalence of allergies. According to the study, allergies may start with an energy crisis inside the cells that protect the body from the outside world, rather than a malfunction of the immune system. The researchers found abnormalities involving mitochondria, the structures responsible for producing energy for cells, which could be struggling to meet environmental and metabolic demands, triggering an excessive immune response. This finding could explain why some children have eczema, food allergies, hay fever, asthma, and related conditions. The study suggests that environmental factors such as highly processed diets, air pollution, and declining dietary fiber intake could be contributing to this energy crisis, making it a potential hidden cause of allergies.",
+          "title": "Eagles Hunt Adult Baboons in Sahara, Shaping Human Evolution",
+          "image": "https://images.pexels.com/photos/39470496/pexels-photo-39470496.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Ennedi Plateau, Chad",
+          "time": "Nov 28, 2026",
+          "content": "Researchers have found evidence of eagles hunting adult baboons in the Sahara Desert, challenging assumptions about early human evolution. The discovery of puncture marks and scrapes on baboon skulls and bones suggests that adult males, weighing up to 57 pounds, have been killed by eagles. The finding is significant because it suggests that aerial predators may have played a role in shaping human communication and cooperation. The research team from the University of St Andrews and Dartmouth College traveled to the Ennedi Plateau in northern Chad to study the isolated population of baboons. They found that the baboons responded to the presence of eagles by alarm calling and dropping to safety, indicating that the primates are specific about only responding to genuine threats. The study, published in the American Journal of Biological Anthropology, suggests that the threat of eagle predation may have driven early humans to develop communication and cooperation strategies to protect themselves. The researchers are eager to continue studying the isolated baboon population and exploring the implications of their findings for understanding human evolution.",
           "theme": "#EBF2FA",
           "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/scientists-uncover-a-potential-root-cause-of-the-global-allergy-epidemic/"
+          "url": "https://scitechdaily.com/eagles-hunting-human-sized-baboons-challenge-long-held-evolutionary-theory/"
         },
         {
           "id": "st-2",
-          "title": "FCC Approves SpaceX's Plan for 1 Million AI Satellites",
-          "image": "https://images.unsplash.com/photo-1460186136353-977e9d6085a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8c3BhY2UlMjBzYXRlbGxpdGV8ZW58MXwwfHx8MTc5NTY2ODgwMHww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Washington, USA",
-          "time": "Nov 26, 2026",
-          "content": "The Federal Communications Commission has authorized SpaceX, led by Elon Musk, to launch 1 million artificial intelligence computing satellites into orbit, aiming to extend America's lead in AI. The FCC received public comments, including petitions to deny from Amazon, Viasat, and the American Astronomical Society, which criticized SpaceX's plans. Other companies, such as Google and Blue Origin, are also planning satellite constellations. Critics, including an astrophysicist, have raised concerns about the environmental impact of these projects and the potential for space junk collisions.",
+          "title": "BepiColombo Arrives at Mercury After Eight-Year Journey",
+          "image": "https://images.unsplash.com/photo-1710267224163-0ee7e0d7a7ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8TWVyY3VyeSUyMHNwYWNlY3JhZnR8ZW58MXwwfHx8MTc5NTg0NTYwOHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Germany",
+          "time": "Nov 28, 2026",
+          "content": "A European Space Agency and Japan Aerospace Exploration Agency joint mission, BepiColombo, successfully arrived at Mercury last week after an eight-year journey, but its arrival was marked by a nail-biting and unexpected glitch. The spacecraft's thruster burn ended prematurely, causing it to enter a 75-hour orbit instead of the intended 58-hour orbit. Despite the issue, the probe is operating as expected, and engineers are now working to separate its two orbiters to begin their respective science missions. The mission's arrival at Mercury comes with its challenges, including the planet's intense heat and gravitational pull, making it difficult to explore. BepiColombo is expected to rewrite or improve scientists' understanding of how planets form close to their stars, shedding light on the evolution of Earth and the solar system.",
           "theme": "#EBF2FA",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html"
+          "source": "CNN",
+          "url": "https://edition.cnn.com/2026/11/27/science/bepicolombo-esa-jaxa-mercury"
         },
         {
           "id": "t-3",
-          "title": "AI Talent Fleeing Back to Crypto Amid Financial Headwinds",
-          "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8QUklMjBsYWJ8ZW58MXwwfHx8MTc5NTY2OTI2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Global",
-          "time": "Nov 26, 2026",
-          "content": "Arthur Hayes, chief investment officer at Maelstrom Fund, believes that talent from the artificial intelligence industry will return to the crypto industry when AI implodes. He thinks some founders may also return once they recognize their products could be usurped by larger AI labs. Hayes expects the AI trade to face serious headwinds in the second half of 2027, when leading labs begin confronting sizable bills tied to compute leases and other non-cancelable commitments.",
+          "title": "Caltech makes breakthrough in superradiance technology",
+          "image": "https://images.unsplash.com/photo-1792995974533-51d21315a3af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8cXVhbnR1bSUyMGxhYm9yYXRvcnl8ZW58MXwwfHx8MTc5NTg0NjAzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Pasadena, USA",
+          "time": "Nov 28, 2026",
+          "content": "Caltech scientists have made a breakthrough discovery in superradiance, a quantum phenomenon that enables billions of atoms in a crystal to emit light in perfect sync. This technology has the potential to create a frequency comb, a light source with evenly spaced frequencies, which can be used to create a shared field for quantum devices. The researchers, led by Andrei Faraon and Joonhee Choi, embedded ytterbium ions in a crystal and used a laser to energize them, causing them to emit microwaves and infrared light in sync. The team's work, published in Nature, suggests that this technology could be used to link superconducting circuits to optical fibers, potentially revolutionizing quantum communication.",
           "theme": "#EBF2FA",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/25/talents-crypto-ai-investment.html"
+          "source": "SciTechDaily",
+          "url": "https://scitechdaily.com/caltech-scientists-make-billions-of-atoms-flash-in-perfect-quantum-harmony/"
         }
       ]
     },
@@ -139,14 +139,14 @@
       "cards": [
         {
           "id": "env-1",
-          "title": "Data centers' power linked to hundreds of US deaths",
-          "image": "https://images.unsplash.com/photo-1564457461758-8ff96e439e83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8OHx8ZGF0YSUyMGNlbnRlcnxlbnwxfDB8fHwxNzk1NjcwMTYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "United States",
-          "time": "Nov 26, 2026",
-          "content": "According to an MIT analysis, the electricity needed to power America's data centers contributed to hundreds of premature deaths in 2023, with rural populations facing higher health risks. The study found that air pollution from data center electricity consumption led to approximately 650 premature deaths across the United States, with Iowa, Nevada, South Dakota, and Kansas being the most affected. The researchers used a model to track electricity production and transmission on an hourly basis, taking into account the different mixes of power plants across regions. The study highlights the need for data center operators to consider air quality impacts beyond the immediate surroundings when deciding where to build and how to power their facilities.",
+          "title": "Glaciers Ending in Lakes Losing Ice Faster Than Others",
+          "image": "https://images.pexels.com/photos/28283858/pexels-photo-28283858.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Global",
+          "time": "Nov 28, 2026",
+          "content": "A team of international researchers has found that glaciers that end in lakes are losing ice at a faster rate than those that end on land or in the sea. Between 2000 and 2020, the number of lakes in direct contact with glaciers worldwide increased by about 35%, with a significant expansion seen in Alaska and the southern Andes. The study, published in Nature Climate Change, found that glaciers that end in lakes lose an average of 66 centimeters of water equivalent annually, compared to 40 centimeters for those that end on land and 36 centimeters for those that end in the sea. The researchers used artificial intelligence to map glacial lakes from satellite images taken over the 20-year period and found that the expansion of lakes has consequences for the remaining ice. The study's findings can help improve estimates of future glacier changes and assess the risks posed by glacial lakes in the event of potential outbursts.",
           "theme": "#E7F4EF",
           "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/americas-data-centers-have-a-hidden-death-toll-mit-researchers-warn/"
+          "url": "https://scitechdaily.com/glaciers-are-melting-at-alarmingly-different-rates-and-climate-alone-cant-explain-why/"
         },
         {
           "id": "env-2",
@@ -225,14 +225,14 @@
       "cards": [
         {
           "id": "eb-3",
-          "title": "Fender Sues Thomann Over Stratocaster Sales",
-          "image": "https://images.pexels.com/photos/10680436/pexels-photo-10680436.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Treppendorf, Germany",
-          "time": "Nov 26, 2026",
-          "content": "Hans Thomann, the leader of Thomann, one of the world's largest online retailers of musical instruments, is facing an intense copyright dispute over the design of the iconic Fender Stratocaster electric guitar. Fender has begun a new campaign to defend its right to the guitar's sinuous shape, following a court decision in Germany that granted Fender copyright protection of the Stratocaster design. Thomann received a cease-and-desist letter from Fender, asking him to stop manufacturing and selling Strat-style guitars, which he believes is an extreme action. Thomann has started legal action against Fender, filing an",
+          "title": "Oil prices surge to $96 amid Middle East tensions",
+          "image": "https://images.unsplash.com/photo-1648369000096-109763c11e8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8M3x8b2lsJTIwcHJpY2VzfGVufDF8MHx8fDE3OTU4NDc4MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Middle East",
+          "time": "Nov 28, 2026",
+          "content": "The Middle East's fresh flare-up in tensions has caused oil prices to surge, with Brent crude futures reaching $96 a barrel and the global oil benchmark set to record its first weekly gain this month. The price hike follows a dip below $90 earlier in the week, and comes amid ongoing attacks on tankers and refineries. Despite global oil consumption having fallen dramatically, the recent attacks have led to a rise in oil prices, with the US-traded West Texas Intermediate oil futures also climbing.",
           "theme": "#F7ECEE",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqd01l9x8k48o"
+          "source": "CNN",
+          "url": "https://edition.cnn.com/2026/11/27/business/oil-prices-rising-intl"
         },
         {
           "id": "eb-2",

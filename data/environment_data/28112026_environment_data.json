@@ -1,0 +1,67 @@
+[
+    {
+        "id": "st-3",
+        "source": "SciTechDaily",
+        "category": "environment",
+        "title": "",
+        "date": "2026-11-28 04:24",
+        "content": "Where a glacier ends can influence how quickly it disappears, with implications for communities that depend on mountain meltwater or face the threat of flooding. Between 2000 and 2020, the number of lakes in direct contact with glaciers worldwide grew by about 35 percent. Their expansion has consequences for the ice that remains. Lake water can melt glaciers from underneath, while chunks of ice can break away and fall into the water. Until recently, scientists had struggled to determine how much these processes contribute to glacier loss worldwide. An international research team, including Tobias Bolch from the Institute of Geodesy at Graz University of Technology (TU Graz), used artificial intelligence to map glacial lakes from satellite images taken in 2000 and 2020. The researchers manually checked the results, distinguishing lakes that touched glaciers from those already separated from the ice. Their findings were published in Nature Climate Change . Over the 20-year period, glaciers ending in lakes lost an average of 66 centimeters (26 inches) of water equivalent annually, meaning the lost ice would produce a layer of water that deep. By comparison, glaciers ending on land lost 40 centimeters (16 inches), and those ending in the sea lost 36 centimeters (14 inches). “Our research has shown that contact with a lake further accelerates the loss of ice from a glacier,” says Tobias Bolch. “While the climate and the topography of the glacier are the most significant factors influencing glacial mass loss, lakes significantly exacerbate it.” The number of lakes touching glaciers increased by more than 3,500, with particularly pronounced expansion in Alaska and the southern Andes. Their combined area grew by around 600 square kilometers (232 square miles). They also gained an estimated 66 cubic kilometers of water, enough to submerge the entire city of Vienna under approximately 160 meters (525 feet) of water Using machine learning models, the researchers found that glacier characteristics such as elevation and slope accounted for 46 percent of the explained influence on ice gains and losses. Temperature, precipitation, and other climatic factors accounted for around 43 percent, while glacial lakes contributed approximately 11 percent. “The findings from this study will help us to estimate future changes to the glaciers more accurately,” says Tobias Bolch. “This is particularly important for mountainous regions and their forelands, where meltwater is a significant source of water. Such findings are also relevant when assessing the risks posed by glacial lakes in the event of potential outbursts.” Reference: “Climate and glacier geometry dominate global glacier–lake interactions” by Shaochun Zhao, Guoqing Zhang, Matthias Huss, Georg Veh, Jonathan L. Carrivick, Tobias Bolch, David R. Rounce, Qian Tang, Yifan Bu, Yan Song, Menger Peng, Xue Wang, Xinhai Zeng, Danni Huang, Mengjie Zhu, Tao Zhou and Jie Cheng, 20 November 2026, Nature Climate Change . DOI: 10.1038/s41558-026-02808-5 This work was supported by grants from the Basic Excellent Research Group for Tibetan Plateau Earth System, National Natural Science Foundation of China (NSFC ERGTPES project no. 42588201), the National Key Research and Development Project of China (2024YFF0809104), the National Natural Science Foundation of China (grant no. 42571153), the Second Tibetan Plateau Scientific Expedition and Research Program (STEP, 2024QZKK0301), the Department of Science and Technology of the Tibet Autonomous Region (XZ202502JD0025, XZ202403ZY0028) and the High-Level Talent Program of Xizang University (XZDXDR202501). Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "url": "https://scitechdaily.com/glaciers-are-melting-at-alarmingly-different-rates-and-climate-alone-cant-explain-why/",
+        "rank": 1,
+        "ranking_score": 9.05,
+        "ranking_reason": "The study provides new insights into the role of glacial lakes in glacier loss, which can have significant consequences for mountainous regions and their forelands.",
+        "ranking": {
+            "rank": 1,
+            "score": 9.05,
+            "base_score": 8.45,
+            "event_multiplier": 1.05,
+            "severity_multiplier": 1.0,
+            "freshness_multiplier": 1.02,
+            "source_multiplier": 1.0,
+            "source_count": 1,
+            "cluster_size": 1,
+            "analysis": {
+                "everyday_impact": 0,
+                "dont_miss": 0,
+                "human_consequence": 0,
+                "economic_impact": 0,
+                "political_significance": 0,
+                "health_significance": 0,
+                "scientific_significance": 80,
+                "entertainment_significance": 0,
+                "remarkability": 0,
+                "global_reach": 3,
+                "urgency": 0,
+                "severity_tier": 3,
+                "events": {
+                    "major_disaster": false,
+                    "mass_casualties": false,
+                    "pandemic": false,
+                    "election": false,
+                    "major_political_change": false,
+                    "major_economic_event": false,
+                    "major_award": false,
+                    "celebrity_death": false,
+                    "record_breaking": false,
+                    "unprecedented_event": false,
+                    "major_scientific_discovery": true,
+                    "major_technology_event": false
+                },
+                "reason": "The study provides new insights into the role of glacial lakes in glacier loss, which can have significant consequences for mountainous regions and their forelands.",
+                "editorial_relevance": 80,
+                "publishable": true,
+                "rejection_reason": "",
+                "public_impact": 0,
+                "public_need_to_know": 0,
+                "public_concern": 0,
+                "technology_significance": 0
+            },
+            "selection_method": "llm_pairwise_top_k",
+            "representative_selection_method": "llm_pairwise_comparison",
+            "final_quality": {
+                "passed": true,
+                "reason": "This article reports new insights into the role of glacial lakes in glacier loss, which can have significant consequences for mountainous regions and their forelands. The findings are based on a study published in Nature Climate Change, providing evidence-based information on the topic."
+            }
+        }
+    }
+]

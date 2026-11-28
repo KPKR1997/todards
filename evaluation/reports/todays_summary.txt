@@ -1,17 +1,14 @@
-TODARDS LLM PIPELINE EVALUATION — 26112026
-Execution timestamp: 2026-11-26T11:23:25.726855
-Pipeline duration: 105.6 minutes
+TODARDS LLM PIPELINE EVALUATION — 28112026
+Execution timestamp: 2026-11-28T13:12:44.576336
+Pipeline duration: 204.0 minutes
 
-Here is the evaluation:
+LLM evaluation unavailable: Ollama did not return an evaluation.
+Reason: TimeoutError: timed out
 
-**Overall Run Health:** The pipeline run appears healthy, with no major issues reported. The duration is slightly longer than the previous recorded run (+8.7%), but this change is not alarming.
-
-**Scrape Volume:** The scraped article volume has decreased by 13.7% compared to the previous recorded run, from 127 to 110. This change is not significant enough to raise concerns.
-
-**Semantic Deduplication:** The deduplication process removed 0 duplicate articles from the 110 scraped articles, which is a relatively low percentage (0.0%) of the scraped volume. This suggests that the deduplication process is working effectively.
-
-**Source/Category Ingestion Anomalies:** There are no reported ingestion anomalies or rejections.
-
-**LLM Performance:** The LLM performance metrics are strong, with no failures reported and an average response time of 1.0 seconds. The total time spent in LLM calls is 327.91 seconds, which is a relatively short duration.
-
-**Next Practical Check:** Review the category validation status and rejected count to ensure that the pipeline is correctly categorizing and rejecting articles. Additionally, monitor the scraped article volume and deduplication process to ensure that they remain stable and effective.
+Metrics-based observations (not an LLM-generated assessment):
+- Pipeline duration: 204.0 minutes.
+- Semantic deduplication removed 0 duplicate articles from 102 scraped articles (0.0% of scraped volume; the count is relative to total scraped articles).
+- Pipeline duration changed +93.2% versus the previous recorded run.
+- Scraped article volume changed from 110 to 102 versus the previous recorded run.
+- Duplicates removed changed from 0 to 0 versus the previous recorded run.
+- Check that Ollama is running and TODARDS_OLLAMA_MODEL names an installed model.

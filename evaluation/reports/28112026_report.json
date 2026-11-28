@@ -1,0 +1,165 @@
+{
+    "date": "28112026",
+    "timestamp": "2026-11-28T13:12:44.576336",
+    "duration_seconds": 12237.05,
+    "stages_duration_seconds": {
+        "scrape": 1104.38,
+        "guardrails": 123.29,
+        "deduplication": 12.12,
+        "category_validation": 198.73,
+        "ranking": 336.79,
+        "processing": 10461.61,
+        "assembly": 0.06
+    },
+    "volume": {
+        "scraped_by_category": {
+            "Health": 0,
+            "Tech": 26,
+            "People": 47,
+            "Environment": 3,
+            "Economy": 3,
+            "Entertainment": 23
+        },
+        "total_scraped": 102,
+        "guardrail_passed": 102,
+        "guardrail_rejected": 0,
+        "dedup_removed": 0,
+        "category_reassignments": 0,
+        "final_articles": 8,
+        "final_categories": 4
+    },
+    "guardrail_rejections": [],
+    "article_safety": {
+        "files_seen": 5,
+        "articles_seen": 102,
+        "classified_safe": 84,
+        "classified_unsafe": 18,
+        "unsafe_removed": 0,
+        "unsafe_would_remove": 18,
+        "unclassified": 0,
+        "unclassified_retained": 0,
+        "model_errors": 0,
+        "file_errors": 0,
+        "dry_run": true
+    },
+    "deduplication": {},
+    "category_validation": {
+        "status": "completed",
+        "total_checked": 100,
+        "rejected_count": 14,
+        "rejected_articles": [
+            {
+                "title": "These 1-inch frogs are in danger of disappearing. Conservationists are scrambling to save them",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on Caleb Ofori-Boateng, a conservation biologist, and his efforts to save the Afia Birago's puddle frog, with a strong emphasis on his personal story and motivations."
+            },
+            {
+                "title": "New satellite data shows how fast some African cities are sinking",
+                "from": "people",
+                "detected_category": "earth and environment",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the environmental issue of subsidence in African cities, which is a significant environmental concern, rather than a people-focused topic."
+            },
+            {
+                "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.9,
+                "reason": "The article reports on a tanker capsizing and the potential environmental impact, which is a health-related concern."
+            },
+            {
+                "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the impact of the storms on people's daily lives, including power outages, travel disruptions, and emergency measures, which are all related to public health and well-being."
+            },
+            {
+                "title": "Two missed Olympics, two devastating injuries, one world title: Skye Blakely’s long road back",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about Skye Blakely's personal story, her journey, and her experiences, which makes it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "Tyson Fury’s wife clarifies that he has not been diagnosed with schizophrenia",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses Tyson Fury's personal life, mental health, and struggles, which is more relevant to the 'people' category than 'entertainment', even though it is a celebrity-related story."
+            },
+            {
+                "title": "‘Could you send me some nude photos?’: Soccer players accuse coach of abuse, urge FIFA to act in lightning rod case",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily focused on the personal stories and experiences of soccer players and their allegations of abuse, which is more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "The little Welsh town that transformed a Strictly star's career",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the personal and professional life of actor Layton Williams, which falls under the 'people' category, even though it also touches on his career and shows."
+            },
+            {
+                "title": "Alun Wyn Jones urges men to talk about hair loss after transplant",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on Alun Wyn Jones, a former rugby player, and his personal experience with hair loss, making it more relevant to the 'people' category."
+            },
+            {
+                "title": "'We have no interest in hearing from Huw Edwards', Downing Street says",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses a news development related to a public figure's controversy and its societal implications, making it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "Mogging to whimsy: 10 of the most popular Gen Z and Gen Alpha slang words of 2026 - and what they mean",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily focused on the language and slang used by Gen Z and Gen Alpha, which is a topic of interest in the 'people' category, rather than 'entertainment' alone."
+            },
+            {
+                "title": "The little Welsh town that transformed a Strictly star's career",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article is primarily about the personal life and career of Strictly Come Dancing star Layton Williams, making it more relevant to the 'people' category."
+            },
+            {
+                "title": "The little Welsh town that transformed a Strictly star's career",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the personal life and career of Strictly Come Dancing star Layton Williams, making 'people' a more relevant category than 'entertainment'."
+            },
+            {
+                "title": "'We have no interest in hearing from Huw Edwards', Downing Street says",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the public reaction and controversy surrounding Huw Edwards' interviews, which is a people-focused topic."
+            }
+        ]
+    },
+    "llm_performance": {
+        "total_calls": 304,
+        "total_failures": 0,
+        "total_time_seconds": 319.29,
+        "prompt_tokens": 424332,
+        "response_tokens": 8206,
+        "total_tokens": 432538,
+        "usage_responses": 304,
+        "prompt_eval_seconds": 80.772,
+        "generation_seconds": 187.846,
+        "load_seconds": 20.216,
+        "server_total_seconds": 310.395,
+        "avg_response_time": 1.05
+    }
+}
