@@ -1,0 +1,67 @@
+[
+    {
+        "id": "env-1",
+        "source": "Down To Earth",
+        "category": "environment",
+        "title": "Pulling the emergency brake on warming: Inside COP31’s breakthrough push on super pollutants",
+        "date": "2026-11-28T05:57:49.961Z",
+        "content": "With warming set to breach 1.5°C around 2030, COP31’s voluntary track highlighted cutting super pollutants — methane, black carbon, HFCs, and ground-level ozone — as the fastest way to slow near-term heating alongside long-term CO₂ cuts. Every US $1 invested in 25 proven clean-air and climate solutions returns $4 to markets and $15 to society — adding up to US$10 trillion in health gains by 2040 and 4.5% to global GDP by 2050, while eliminating 75% of fossil-fuelmethane at little to no net cost. While COP31 mobilised additional funding in philanthropy and more to expand the CCAC’s Country Action Accelerator to 14 nations, scaling private investment requires de-risking projects and accounting for health and other gains in national budgets. While formal negotiations inside the negotiation rooms of COP31 in Antalya faced an impasse, a different story unfolded on the voluntary action track outside. There was a strong focus on tackling short-lived climate pollutants (SLCPs) — often called super pollutants — which include methane, black carbon, hydrofluorocarbons (HFCs), tropospheric ozone, and nitrous oxide. For years, super pollutants were treated as a secondary concern behind long-term carbon dioxide (CO2) reductions. This framing is changing now. With the world projected to overshoot the 1.5°C warming threshold around 2030, UNEP’s Limiting Overshoot report warned that higher peak temperatures and prolonged overshoot pose serious risks to people and ecosystems alike. While deep CO2 cuts remain indispensable, cutting super pollutants can slow down warming. As COP30 CEO Ana Toni described it, this acts as an “emergency brake,” curbing near-term warming and delaying climate tipping points. Leading this charge on super pollutants is the Climate and Clean Air Coalition (CCAC), a voluntary, government-led partnership of countries, intergovernmental bodies, scientists, civil society, and businesses. In Antalya, the coalition mobilised further backing from state partners, subnational leaders, and financial institutions around the \"co-benefit science\" of super pollutants. This is breaking down the old silos that once separated climate policy, air quality, waste management, and public health.",
+        "url": "https://www.downtoearth.org.in/climate-change/pulling-the-emergency-brake-on-warming-inside-cop31s-breakthrough-push-on-super-pollutants",
+        "rank": 1,
+        "ranking_score": 6.17,
+        "ranking_reason": "",
+        "ranking": {
+            "rank": 1,
+            "score": 6.17,
+            "base_score": 6.0,
+            "event_multiplier": 1.05,
+            "severity_multiplier": 1.0,
+            "freshness_multiplier": 0.98,
+            "source_multiplier": 1.0,
+            "source_count": 1,
+            "cluster_size": 1,
+            "analysis": {
+                "everyday_impact": 0,
+                "dont_miss": 0,
+                "human_consequence": 0,
+                "economic_impact": 0,
+                "political_significance": 0,
+                "health_significance": 0,
+                "scientific_significance": 60,
+                "entertainment_significance": 0,
+                "remarkability": 0,
+                "global_reach": 0,
+                "urgency": 0,
+                "severity_tier": 3,
+                "events": {
+                    "major_disaster": false,
+                    "mass_casualties": false,
+                    "pandemic": false,
+                    "election": false,
+                    "major_political_change": false,
+                    "major_economic_event": false,
+                    "major_award": false,
+                    "celebrity_death": false,
+                    "record_breaking": false,
+                    "unprecedented_event": false,
+                    "major_scientific_discovery": true,
+                    "major_technology_event": false
+                },
+                "reason": "",
+                "editorial_relevance": 80,
+                "publishable": true,
+                "rejection_reason": "",
+                "public_impact": 0,
+                "public_need_to_know": 0,
+                "public_concern": 0,
+                "technology_significance": 0
+            },
+            "selection_method": "llm_pairwise_top_k",
+            "representative_selection_method": "llm_pairwise_comparison",
+            "final_quality": {
+                "passed": true,
+                "reason": "Substantive, category-specific development on cutting super pollutants to slow near-term warming, with clear evidence-based explanations and potential health and economic gains."
+            }
+        }
+    }
+]

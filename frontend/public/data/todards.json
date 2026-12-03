@@ -2,11 +2,11 @@
   "publication": {
     "brand": "Todards.",
     "subtitle": "The global today cards",
-    "issue": "Issue No. 107",
+    "issue": "Issue No. 108",
     "tagline": "THREE STORIES A DAY",
     "heroTitle": "A clearer world in three cards",
     "heroDescription": "Essential science and technology news, simplified.",
-    "publishedAt": "28 November 2026",
+    "publishedAt": "03 December 2026",
     "footerLeft": "Journalism Automated",
     "footerRight": "Simple news. Deeper understanding."
   },
@@ -64,36 +64,36 @@
       "cards": [
         {
           "id": "st-1",
-          "title": "Eagles Hunt Adult Baboons in Sahara, Shaping Human Evolution",
-          "image": "https://images.pexels.com/photos/39470496/pexels-photo-39470496.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Ennedi Plateau, Chad",
-          "time": "Nov 28, 2026",
-          "content": "Researchers have found evidence of eagles hunting adult baboons in the Sahara Desert, challenging assumptions about early human evolution. The discovery of puncture marks and scrapes on baboon skulls and bones suggests that adult males, weighing up to 57 pounds, have been killed by eagles. The finding is significant because it suggests that aerial predators may have played a role in shaping human communication and cooperation. The research team from the University of St Andrews and Dartmouth College traveled to the Ennedi Plateau in northern Chad to study the isolated population of baboons. They found that the baboons responded to the presence of eagles by alarm calling and dropping to safety, indicating that the primates are specific about only responding to genuine threats. The study, published in the American Journal of Biological Anthropology, suggests that the threat of eagle predation may have driven early humans to develop communication and cooperation strategies to protect themselves. The researchers are eager to continue studying the isolated baboon population and exploring the implications of their findings for understanding human evolution.",
+          "title": "Researchers Discover Dynamic Charge Behavior in Superconductors",
+          "image": "https://images.unsplash.com/photo-1706257038615-2d80b92587b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8X1gtcmF5JTIwc3BlY3Ryb3Njb3B5fGVufDF8MHx8fDE3OTYyOTQxMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Zurich, Switzerland",
+          "time": "Dec 03, 2026",
+          "content": "A breakthrough discovery has been made in the study of superconducting materials. Researchers used advanced X-ray measurements to reveal that electrical charge in high-temperature superconductors behaves dynamically, not just statically. The study, published in The Innovation Physics, found that charge excitations, similar to magnetic excitations, are highly dispersive and exhibit collective dynamics. This discovery provides a key piece of evidence for understanding how these materials work and can help develop microscopic theories of high-temperature superconductivity. The findings also offer new insights into the interactions between charge and spin in superconductors.",
           "theme": "#EBF2FA",
           "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/eagles-hunting-human-sized-baboons-challenge-long-held-evolutionary-theory/"
+          "url": "https://scitechdaily.com/scientists-uncover-hidden-charge-waves-in-high-temperature-superconductors/"
         },
         {
           "id": "st-2",
-          "title": "BepiColombo Arrives at Mercury After Eight-Year Journey",
-          "image": "https://images.unsplash.com/photo-1710267224163-0ee7e0d7a7ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8TWVyY3VyeSUyMHNwYWNlY3JhZnR8ZW58MXwwfHx8MTc5NTg0NTYwOHww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Germany",
-          "time": "Nov 28, 2026",
-          "content": "A European Space Agency and Japan Aerospace Exploration Agency joint mission, BepiColombo, successfully arrived at Mercury last week after an eight-year journey, but its arrival was marked by a nail-biting and unexpected glitch. The spacecraft's thruster burn ended prematurely, causing it to enter a 75-hour orbit instead of the intended 58-hour orbit. Despite the issue, the probe is operating as expected, and engineers are now working to separate its two orbiters to begin their respective science missions. The mission's arrival at Mercury comes with its challenges, including the planet's intense heat and gravitational pull, making it difficult to explore. BepiColombo is expected to rewrite or improve scientists' understanding of how planets form close to their stars, shedding light on the evolution of Earth and the solar system.",
+          "title": "Ohio State develops cheaper hydrogen fuel from industrial waste",
+          "image": "https://images.unsplash.com/photo-1580234033313-184d6414b800?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8Y2FyYm9uJTIwY2FwdHVyZXxlbnwxfDB8fHwxNzk2Mjk0MjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Columbus, USA",
+          "time": "Dec 03, 2026",
+          "content": "Ohio State University researchers have developed a process to produce cheaper hydrogen fuel by using industrial waste products, such as steel slag and coal ash, and carbon dioxide, which is trapped in a solid mineral called calcite. The process, which uses less electricity than traditional methods, can achieve net negative emissions and potentially reduce overall carbon dioxide emissions by up to 550 million metric tons per year. The technology could also make valuable products and create a new source of carbon for making other materials and chemicals, all without relying on carbon credits or government subsidies. The researchers believe that this technology could be implemented widely across industries, making it a potentially significant step towards reducing our impact on the environment.",
           "theme": "#EBF2FA",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2026/11/27/science/bepicolombo-esa-jaxa-mercury"
+          "source": "SciTechDaily",
+          "url": "https://scitechdaily.com/chemists-discover-a-way-to-turn-industrial-waste-into-a-renewable-resource/"
         },
         {
           "id": "t-3",
-          "title": "Caltech makes breakthrough in superradiance technology",
-          "image": "https://images.unsplash.com/photo-1792995974533-51d21315a3af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8cXVhbnR1bSUyMGxhYm9yYXRvcnl8ZW58MXwwfHx8MTc5NTg0NjAzMXww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Pasadena, USA",
-          "time": "Nov 28, 2026",
-          "content": "Caltech scientists have made a breakthrough discovery in superradiance, a quantum phenomenon that enables billions of atoms in a crystal to emit light in perfect sync. This technology has the potential to create a frequency comb, a light source with evenly spaced frequencies, which can be used to create a shared field for quantum devices. The researchers, led by Andrei Faraon and Joonhee Choi, embedded ytterbium ions in a crystal and used a laser to energize them, causing them to emit microwaves and infrared light in sync. The team's work, published in Nature, suggests that this technology could be used to link superconducting circuits to optical fibers, potentially revolutionizing quantum communication.",
+          "title": "NASA's Europa Clipper spacecraft makes close pass by Earth on December 3",
+          "image": "https://images.unsplash.com/photo-1633984726552-3ed7296dc5c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8NHx8TkFTQSUyMHNwYWNlY3JhZnR8ZW58MXwwfHx8MTc5NjI5NDQ4MHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Washington, USA",
+          "time": "Dec 03, 2026",
+          "content": "NASA's Europa Clipper spacecraft is set to make a close pass by Earth on December 3, a crucial step in its journey to explore Jupiter's icy moon Europa. The spacecraft, the largest ever sent to deep space, will use Earth's gravity to gain speed and adjust its path for the remainder of its journey. During the flyby, the spacecraft's nine science instruments will collect data on Earth's magnetic field, atmosphere, and geocorona. The mission aims to investigate whether Europa's ocean, believed to be hidden beneath the moon's icy surface, could harbor conditions for life. The spacecraft will perform another gravity assist at Ganymede, another Jupiter moon, before entering orbit around Jupiter in April 2030. The mission's discoveries could significantly improve our understanding of potentially habitable worlds beyond Earth.",
           "theme": "#EBF2FA",
           "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/caltech-scientists-make-billions-of-atoms-flash-in-perfect-quantum-harmony/"
+          "url": "https://scitechdaily.com/nasas-largest-deep-space-spacecraft-is-about-to-slingshot-past-earth/"
         }
       ]
     },
@@ -182,36 +182,36 @@
       "cards": [
         {
           "id": "ent-1",
-          "title": "New TV Series Explores AI Consciousness, Existential Threats",
-          "image": "https://images.unsplash.com/photo-1737644467636-6b0053476bb2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8cm9ib3R8ZW58MXwwfHx8MTc5NTY3MjE5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Los Angeles",
-          "time": "Nov 26, 2026",
-          "content": "Blade Runner 2099, a new TV series, explores themes of artificial consciousness and existential threats, which remain relevant in today's world. The series is set 80 years after the original film and follows a human and a replicant as they navigate a world where replicants have taken over. The show's creators believe the themes of technological progress and the threats it poses are still timely and relevant, especially for young people. The series also touches on corporate greed and environmental damage, leaving viewers to ponder what the future might hold.",
+          "title": "Platforms Differ on Top Artist, Citing Demographics",
+          "image": "https://images.pexels.com/photos/23834128/pexels-photo-23834128.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Tokyo, Japan",
+          "time": "Dec 03, 2026",
+          "content": "The world's most-streamed artist varies depending on the music platform. Spotify named Bad Bunny as the most-played artist, while Apple Music chose Drake and Amazon Music selected Taylor Swift. The difference is partly due to demographics, with Spotify dominating the Latin American market where Bad Bunny is popular. Meanwhile, Amazon's audience skews towards older millennials who grew up with Taylor Swift's music. The disparity highlights the lack of consistency across platforms, with some artists enjoying success on one platform but not another. For instance, Japanese rock band Mrs Green Apple was a big hit on Amazon, but not on Spotify or Apple.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqpv9kjgy4jno"
+          "url": "https://www.bbc.com/news/articles/c6jrej28x8xro"
         },
         {
           "id": "ent-2",
-          "title": "Jungle to Headline Latitude Festival 2027, Promising Bolder Experience",
-          "image": "https://images.unsplash.com/photo-1493676304819-0d7a8d026dcf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8TGF0aXR1ZGUlMjBmZXN0aXZhbHxlbnwxfDB8fHwxNzk1NjcyNDA4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Suffolk, UK",
-          "time": "Nov 26, 2026",
-          "content": "Jungle, a British soul band, has been announced as the first headliner for the 2027 Latitude Festival, which will take place from July 22 to 25 at Henham Park in Suffolk. This marks a full circle moment for Jungle, who made their Latitude debut in 2014 and are now headlining. The festival's founder, Melvin Benn, promises that the 2027 event will be 'bolder than anything we've done', with a focus on backing artists early and bringing them back bigger. The full program, including comedy, theatre, and arts, will also be revealed. Two more headliners are yet to be announced. Latitude has always been about what comes next, and 2027 will be a step further in that direction, with a goal of creating something distinctive, ambitious, and full of surprises.",
+          "title": "Phoebe Bridgers' London Concert Hit by Entry Delays",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/BoygeniusKingstonEarly240823_%2829_of_45%29_%2853138924957%29_Cropped.jpg/500px-BoygeniusKingstonEarly240823_%2829_of_45%29_%2853138924957%29_Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+          "place": "London, UK",
+          "time": "Dec 03, 2026",
+          "content": "Phoebe Bridgers' fans were left frustrated after experiencing severe delays getting into her concert at London's O2 Arena, with some missing the beginning of the show. Long queues and wait times were reported, with fans like Nancy Charles and Guy Sherry waiting for over an hour to enter the venue. The O2 apologized for the issues, promising to work with partners to ensure a smoother entry experience for future shows. Despite the delays, fans praised Bridgers' no-phone policy, saying it allowed them to be more present in the moment. The exact cause of the queuing issues remains unclear, with some speculating it might be linked to the policy.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/ck7v2r1gr5z6o"
+          "url": "https://www.bbc.com/news/articles/ck1ew4vl5n1yo"
         },
         {
           "id": "ent-3",
-          "title": "Children's Booker Prize Shortlists Eight Young Reader Books",
-          "image": "https://images.pexels.com/photos/8923559/pexels-photo-8923559.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "UK",
-          "time": "Nov 25, 2026",
-          "content": "The first Children's Booker Prize has announced its shortlist of eight books, featuring novels, graphic novels, and an illustrated collection of short stories. The prize is aiming to promote reading among children aged 8-12. A new judging panel, including four child judges, including 12-year-old Ibrahim, will decide the winner. Ibrahim, who was chosen from over 4,000 entrants, is excited to be a part of the process. The shortlisted books are from the UK, Ireland, Australia, and Italy, and the judges are looking for books that convey hope and have different perspectives.",
+          "title": "Joel Foster's Debut Single Reaches UK Chart Milestone at Number 16",
+          "image": "https://images.unsplash.com/photo-1595971294624-80bcf0d7eb24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8c2luZ2VyJTIwc29uZ3dyaXRlcnxlbnwxfDB8fHwxNzk2Mjk1OTM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Burton-on-Trent, UK",
+          "time": "Dec 03, 2026",
+          "content": "Joel Foster, a 23-year-old singer-songwriter from Burton-on-Trent, has achieved a major milestone with his debut single 'Different Dream To Mine' reaching number 16 on the UK charts. The unsigned artist, who previously worked as an electrician, released the song on November 20 and saw it climb the charts to become a surprise hit. Foster credits his push to promote the song and connect with his audience for its success, and has even beaten established acts like Take That in the iTunes pop charts. This achievement has solidified his new direction in the music industry, with a debut EP set to be released in March.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c65y18gl23gko"
+          "url": "https://www.bbc.com/news/articles/c6kg7dw89lkwo"
         }
       ]
     },

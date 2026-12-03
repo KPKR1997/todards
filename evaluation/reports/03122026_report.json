@@ -1,0 +1,375 @@
+{
+    "date": "03122026",
+    "timestamp": "2026-12-03T16:35:42.981490",
+    "duration_seconds": 4748.16,
+    "stages_duration_seconds": {
+        "scrape": 1108.48,
+        "guardrails": 869.4,
+        "deduplication": 13.21,
+        "category_validation": 270.12,
+        "ranking": 431.36,
+        "processing": 2055.51,
+        "assembly": 0.02
+    },
+    "volume": {
+        "scraped_by_category": {
+            "Health": 0,
+            "Tech": 32,
+            "People": 58,
+            "Environment": 2,
+            "Economy": 12,
+            "Entertainment": 28
+        },
+        "total_scraped": 132,
+        "guardrail_passed": 132,
+        "guardrail_rejected": 0,
+        "dedup_removed": 0,
+        "category_reassignments": 0,
+        "final_articles": 6,
+        "final_categories": 2
+    },
+    "guardrail_rejections": [],
+    "article_safety": {
+        "files_seen": 5,
+        "articles_seen": 132,
+        "classified_safe": 82,
+        "classified_unsafe": 50,
+        "unsafe_removed": 0,
+        "unsafe_would_remove": 50,
+        "unclassified": 0,
+        "unclassified_retained": 0,
+        "model_errors": 0,
+        "file_errors": 0,
+        "dry_run": true
+    },
+    "deduplication": {},
+    "category_validation": {
+        "status": "completed",
+        "total_checked": 127,
+        "rejected_count": 44,
+        "rejected_articles": [
+            {
+                "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on Jensen Huang's testimony and statements, which is more relevant to the 'people' category than 'science and technology'."
+            },
+            {
+                "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the personal and professional connections of Nvidia's CEO and general counsel, rather than any specific science or technology advancements or discoveries."
+            },
+            {
+                "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the financial performance and future guidance of Salesforce, a cloud software vendor, making it more relevant to the 'economy and business' category than 'science and technology'."
+            },
+            {
+                "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article discusses the CEO of Amazon-owned Twitch, Dan Clancy, and his plans to leave the company, which is a personnel news story fitting the 'people' category."
+            },
+            {
+                "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about the scrutiny of Nvidia's accounting practices and sales, which involves government officials and senators, making it more relevant to the 'people' category."
+            },
+            {
+                "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about a public Senate hearing and testimony by Commerce Secretary Howard Lutnick, which is a political and governmental issue rather than a scientific or technological one."
+            },
+            {
+                "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the personal life and scandals of Jensen Huang, Nvidia's CEO, rather than any specific scientific or technological developments."
+            },
+            {
+                "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses the CEO of Nvidia, Tim Teter, and the company's involvement in a congressional probe, which is more relevant to the 'people' category than 'science and technology'."
+            },
+            {
+                "title": "5 Things to Know",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily focused on the death of Warren Buffett, a well-known investor, and his impact on the business world, which falls under the 'people' category."
+            },
+            {
+                "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses a CEO's testimony and national security concerns, which falls under the 'people' category."
+            },
+            {
+                "title": "",
+                "from": "science and technology",
+                "detected_category": "health",
+                "confidence": 0.8,
+                "reason": "The article discusses a scientific discovery in the field of developmental biology, specifically in the ovaries, which has potential implications for fertility disorders and ovarian cancer."
+            },
+            {
+                "title": "A wrong cut can delete a language: How brain surgeons save their patients' speech",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses the intersection of brain surgery, language, and human experience, making it more relevant to the 'people' category than the current 'science and technology' category, despite the scientific and technological aspects of the story."
+            },
+            {
+                "title": "Tech companies issue urgent call for advanced security over AI threat",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the threat posed by advanced AI to cryptographic systems, which is a scientific and technological development rather than a people-related story."
+            },
+            {
+                "title": "Record-breaking El Niño pushes global temperatures to new heights",
+                "from": "people",
+                "detected_category": "earth and environment",
+                "confidence": 1.0,
+                "reason": "The article primarily discusses the impact of the El Niño phenomenon on global temperatures and weather patterns, making 'earth and environment' the most relevant category."
+            },
+            {
+                "title": "I thought I was going mad after cancer drugs triggered severe menopausal symptoms",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 1.0,
+                "reason": "The article is primarily about a personal experience with menopausal symptoms caused by cancer treatment, which falls under the health category."
+            },
+            {
+                "title": "Got the winter itch? Here's why - and how to treat it",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.8,
+                "reason": "The article discusses a common skin condition (winter itch) and provides information on its causes and treatments, making it most relevant to the 'health' category."
+            },
+            {
+                "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.8,
+                "reason": "The article discusses a recall of vehicles due to a potential carbon monoxide leak, which can lead to health issues, making it more relevant to the 'health' category than the 'people' category."
+            },
+            {
+                "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the impact of water pump failure on elephant health and conservation, which is a health-related issue."
+            },
+            {
+                "title": "Tech companies issue urgent call for advanced security over AI threat",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses AI-related security threats and the urgent need for encryption updates, which is a science and technology topic."
+            },
+            {
+                "title": "Record-breaking El Niño pushes global temperatures to new heights",
+                "from": "people",
+                "detected_category": "earth and environment",
+                "confidence": 0.9,
+                "reason": "The article is primarily about the El Niño phenomenon, its impacts on global temperatures, and its potential effects on the environment, making it a better fit for the 'earth and environment' category."
+            },
+            {
+                "title": "The risks of selling your gold in 'Wild West' market",
+                "from": "people",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article discusses the gold market and the risks of selling gold, which is a financial topic that fits better in the 'economy and business' category."
+            },
+            {
+                "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.8,
+                "reason": "The article discusses the government's plans to tackle cybercrime in the healthcare sector, which is a critical aspect of healthcare and medical research, making it relevant to the 'health' category."
+            },
+            {
+                "title": "Singer's debut single breaks into UK chart",
+                "from": "people",
+                "detected_category": "entertainment",
+                "confidence": 1.0,
+                "reason": "The article is primarily about a singer's debut single breaking into the UK chart, which is a topic that falls under the entertainment category."
+            },
+            {
+                "title": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
+                "from": "people",
+                "detected_category": "entertainment",
+                "confidence": 0.8,
+                "reason": "The article discusses music streaming trends and statistics, which is a clear fit for the 'entertainment' category."
+            },
+            {
+                "title": "China tested a new space weapon, Pentagon says",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on China's test of a new space weapon, a development that highlights the country's efforts to build capabilities that threaten US national security interests, making it more relevant to the 'science and technology' category than the current 'people' category."
+            },
+            {
+                "title": "Tech companies issue urgent call for advanced security over AI threat",
+                "from": "economy and business",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses AI-related threats to encryption standards, which is a scientific and technological topic."
+            },
+            {
+                "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article focuses on Jensen Huang, the CEO of Nvidia, and his public hearing, which is more related to people than economy and business, although it may have some tangential connections to business."
+            },
+            {
+                "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses a leadership and management issue in the tech industry, which falls under the 'people' category."
+            },
+            {
+                "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article primarily focuses on Matt Handbury's resignation from board roles and his offensive comments about Australian child sex abuse survivor Grace Tame, which falls under the 'people' category."
+            },
+            {
+                "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the personal and entrepreneurial journey of Jamie Laing, with a focus on building his brand and reputation, which is more relevant to the 'people' category than 'economy and business', although it does touch on his business ventures and entrepreneurial efforts."
+            },
+            {
+                "title": "Where will Warren Buffett's billions go?",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the personal and philanthropic aspects of Warren Buffett's life and legacy, making 'people' a more relevant category than 'economy and business'."
+            },
+            {
+                "title": "Warren Buffett pledged to give away most of his fortune. Other billionaires aren’t eager to follow",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the philanthropic efforts and decisions of billionaires, which falls under the 'people' category"
+            },
+            {
+                "title": "Taylor Swift speaks out against AI — and the internet?",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on Taylor Swift's personal thoughts and opinions, making it more relevant to the 'people' category than 'entertainment', although it does touch on her career and music."
+            },
+            {
+                "title": "Hugh Jackman 'on verge of Norwich City investment'",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about Hugh Jackman's potential investment in Norwich City Football Club, which falls under the 'people' category, specifically in the context of celebrity news."
+            },
+            {
+                "title": "How Sir Michael Caine had the last laugh with his film flops",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the life and career of Sir Michael Caine, a renowned actor, and his approach to film choices, rather than the films themselves, making it more relevant to the 'people' category."
+            },
+            {
+                "title": "Trump condemns decision to strip John Wayne's name from California airport",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article primarily discusses the controversy surrounding John Wayne's name being removed from a California airport, which is a human-interest story that fits well within the 'people' category."
+            },
+            {
+                "title": "How Sir Michael Caine had the last laugh with his film flops",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article focuses on the life and career of Sir Michael Caine, including his film choices and flops, which is a human-interest story that belongs to the 'people' category."
+            },
+            {
+                "title": "Ex-top civil servant to chair review of BBC coverage of Israeli-Palestinian conflict",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article discusses a review of BBC coverage of the Israeli-Palestinian conflict, which is a matter of public interest and governance, making it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "Ex-top civil servant to chair review of BBC coverage of Israeli-Palestinian conflict",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article discusses a review of the BBC's coverage of the Israeli-Palestinian conflict, which is a people-oriented topic rather than an entertainment one."
+            },
+            {
+                "title": "'Defiant joy': How Stevie Wonder's album Songs in the Key of Life hit back against 1970s political despair",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about Stevie Wonder's album and its significance, which is more related to the 'people' category as it focuses on human experiences, social commentary, and personal stories."
+            },
+            {
+                "title": "'Huw Edwards used his power to start our relationship - why is he being given a platform'",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the personal life and controversy surrounding Huw Edwards, a former BBC News presenter, which falls under the 'people' category."
+            },
+            {
+                "title": "How Sir Michael Caine had the last laugh with his film flops",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the life and career of Sir Michael Caine, including his film choices and legacy, which makes it most relevant to the 'people' category."
+            },
+            {
+                "title": "Harry Potter actor pays tribute to Sir Michael Caine",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the tribute from David Bradley to Sir Michael Caine, discussing their professional relationship and Caine's life and career, which is more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "When Sir Michael Caine filmed a thriller in Hereford",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily about Sir Michael Caine's life and interactions with fans, which falls under the 'people' category."
+            }
+        ]
+    },
+    "llm_performance": {
+        "total_calls": 391,
+        "total_failures": 0,
+        "total_time_seconds": 549.22,
+        "prompt_tokens": 533492,
+        "response_tokens": 10563,
+        "total_tokens": 544055,
+        "usage_responses": 391,
+        "prompt_eval_seconds": 137.835,
+        "generation_seconds": 264.955,
+        "load_seconds": 26.992,
+        "server_total_seconds": 464.999,
+        "avg_response_time": 1.4
+    }
+}
