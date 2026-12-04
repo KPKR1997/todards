@@ -1,0 +1,326 @@
+{
+    "date": "04122026",
+    "timestamp": "2026-12-04T13:55:55.156813",
+    "duration_seconds": 6198.99,
+    "stages_duration_seconds": {
+        "scrape": 1198.72,
+        "guardrails": 322.2,
+        "deduplication": 11.24,
+        "category_validation": 231.82,
+        "ranking": 439.06,
+        "processing": 3995.57,
+        "assembly": 0.31
+    },
+    "volume": {
+        "scraped_by_category": {
+            "Health": 0,
+            "Tech": 29,
+            "People": 52,
+            "Environment": 4,
+            "Economy": 12,
+            "Entertainment": 26
+        },
+        "total_scraped": 123,
+        "guardrail_passed": 123,
+        "guardrail_rejected": 0,
+        "dedup_removed": 0,
+        "category_reassignments": 0,
+        "final_articles": 10,
+        "final_categories": 4
+    },
+    "guardrail_rejections": [],
+    "article_safety": {
+        "files_seen": 5,
+        "articles_seen": 123,
+        "classified_safe": 83,
+        "classified_unsafe": 40,
+        "unsafe_removed": 0,
+        "unsafe_would_remove": 40,
+        "unclassified": 0,
+        "unclassified_retained": 0,
+        "model_errors": 0,
+        "file_errors": 0,
+        "dry_run": true
+    },
+    "deduplication": {},
+    "category_validation": {
+        "status": "completed",
+        "total_checked": 120,
+        "rejected_count": 37,
+        "rejected_articles": [
+            {
+                "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on Jensen Huang's public testimony and his company's actions regarding national security, which falls under the 'people' category."
+            },
+            {
+                "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article is primarily about the stock market and the inclusion of Anthropic in the Nasdaq-100 Index, making it more relevant to the economy and business category."
+            },
+            {
+                "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about Jensen Huang, the CEO of Nvidia, and his appearance before the Senate, which is a political and human-interest story, making it more relevant to the 'people' category than 'science and technology'."
+            },
+            {
+                "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily reports on a business dispute between co-founders and CEO, which falls under the 'people' category, despite some technical details about the startup and its financial struggles."
+            },
+            {
+                "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.7,
+                "reason": "The article primarily discusses the public hearing of Nvidia CEO Jensen Huang, focusing on the political and social aspects, rather than the scientific or technological developments."
+            },
+            {
+                "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "Although the article primarily discusses the financial implications of a security scare on cryptocurrency, it also touches on the technological aspect of quantum computing and its potential impact on bitcoin's value."
+            },
+            {
+                "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses the intersection of politics and technology, highlighting the connections between cryptocurrency and the Trump administration, making it more relevant to the 'people' category than 'science and technology'."
+            },
+            {
+                "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses European AI development, highlighting the competition between European and American companies, which is more relevant to the 'people' category than 'science and technology' since it focuses on international relations and competition rather than specific scientific or technological advancements."
+            },
+            {
+                "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the business and financial aspects of Nvidia, including the company's stock performance and CEO Jensen Huang's testimony before a Senate committee."
+            },
+            {
+                "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.8,
+                "reason": "The article reports on a specific news development related to NASA's Volatiles Investigating Polar Exploration Rover (VIPER) program, making it more relevant to the 'science and technology' category than 'people' despite the involvement of a former NASA contractor."
+            },
+            {
+                "title": "Your go-to hangover foods could be making you feel worse - try these swaps instead",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 1.0,
+                "reason": "The article primarily discusses the effects of hangovers and suggests food swaps to alleviate symptoms, which falls under the 'health' category."
+            },
+            {
+                "title": "What is the threat to online security and how worried should we be?",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses encryption, quantum computers, and post-quantum cryptography, which are all technical topics that fall under the 'science and technology' category."
+            },
+            {
+                "title": "The Late Late Toy Show is back... to the future",
+                "from": "people",
+                "detected_category": "entertainment",
+                "confidence": 0.9,
+                "reason": "The article focuses on the return of the Late Late Toy Show, a television program, and its theme, which is a form of entertainment."
+            },
+            {
+                "title": "What is the threat to online security and how worried should we be?",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the threat to online security and the development of quantum computers, which is a scientific and technological topic."
+            },
+            {
+                "title": "Tech companies issue urgent call for advanced security over AI threat",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the threat posed by AI discoveries to encryption systems, which is more relevant to the 'science and technology' category than 'people'."
+            },
+            {
+                "title": "What we learned from Jensen Huang's tense Senate hearing",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article focuses on Jensen Huang, the CEO of Nvidia, and his Senate hearing, which is a people-related topic rather than an economic or business one."
+            },
+            {
+                "title": "Why people see totally different social media comments",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses how social media platforms rank comments differently for different users, which is more relevant to the 'people' category than 'economy and business' as it explores human behavior and psychology."
+            },
+            {
+                "title": "Tech companies issue urgent call for advanced security over AI threat",
+                "from": "economy and business",
+                "detected_category": "science and technology",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the potential threat to encryption systems from AI advancements and the urgent call for organizations to update their security systems, which is a scientific and technological issue."
+            },
+            {
+                "title": "Three pairs of scissors? How to win at Secret Santa gifting",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on social dynamics and gift-giving strategies in a workplace or social setting, which falls under the 'people' category."
+            },
+            {
+                "title": "‘Do not ignore this’: World’s biggest tech, AI firms urge adoption of advanced encryption",
+                "from": "economy and business",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article's primary focus is on the technological advancements in AI and its potential impact on cybersecurity, making 'science and technology' the most relevant category."
+            },
+            {
+                "title": "Famed NFL announcer team Troy Aikman and Joe Buck to break up after Super Bowl LXI, agent says",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the departure of Troy Aikman from ESPN, a notable figure in the sports industry, rather than being about a specific entertainment event or industry development."
+            },
+            {
+                "title": "The NFL playoff race is about to hit high gear. Here’s what to watch this week",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses NFL teams, players, and games, which falls under the 'people' category, as it focuses on human-interest stories and sports-related news."
+            },
+            {
+                "title": "LSU and SEC avoid a messy divorce after months of bickering",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article is primarily about a controversy involving a university president and a sports league, which falls under the people category."
+            },
+            {
+                "title": "I had chemo in a room with a picture of me on the wall, says comedian Rhod Gilbert",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article is primarily about comedian Rhod Gilbert's personal experience with cancer, which is a human-interest story that falls under the 'people' category."
+            },
+            {
+                "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily about Russell Brand's legal appeal and conviction, which is a matter of public interest and falls under the 'people' category."
+            },
+            {
+                "title": "King Charles and Idris Elba to appear as double act for charity film",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on King Charles and Idris Elba's involvement in a charity film, highlighting their personal experiences and connections to the Prince's Trust, which is a people-related topic."
+            },
+            {
+                "title": "Licence fee decision will be made with cost of living in mind, PM says",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the Prime Minister's views on the BBC licence fee, which falls under the 'people' category, rather than 'entertainment', despite mentioning TV and streaming services."
+            },
+            {
+                "title": "David Jason says online allegations of being sexual predator are 'nasty and false'",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article primarily focuses on Sir David Jason's personal life and response to allegations, which is a people-oriented topic."
+            },
+            {
+                "title": "David Jason says online allegations of being sexual predator are 'nasty and false'",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about Sir David Jason's personal life and a response to allegations, which falls under the 'people' category."
+            },
+            {
+                "title": "Weather presenter Tomasz Schafernaker to leave BBC after 25 years",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on a news development about a weather presenter leaving the BBC, which falls under the 'people' category, as it is a human-interest story."
+            },
+            {
+                "title": "Weather presenter Tomasz Schafernaker to leave BBC after 25 years",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily reports on the departure of a BBC weather presenter, which is a human-interest story, making it more relevant to the 'people' category."
+            },
+            {
+                "title": "Damon Albarn could face ban for speeding at 95mph",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about a celebrity, Damon Albarn, and his legal troubles, which falls under the 'people' category."
+            },
+            {
+                "title": "Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the life and career of actor Chi McBride, with tributes from his colleagues and co-stars, making it more relevant to the 'people' category."
+            },
+            {
+                "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article's focus on government and international relations makes it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "Licence fee decision will be made with cost of living in mind, PM says",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article primarily discusses a government decision and its potential impact on the public, which is more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "David Jason says online allegations of being sexual predator are 'nasty and false'",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article is primarily about Sir David Jason's personal life and career, which falls under the 'people' category."
+            },
+            {
+                "title": "Weather presenter Tomasz Schafernaker to leave BBC after 25 years",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the career and personal life of BBC weather presenter Tomasz Schafernaker, making it more relevant to the 'people' category than the current 'entertainment' category."
+            }
+        ]
+    },
+    "llm_performance": {
+        "total_calls": 366,
+        "total_failures": 0,
+        "total_time_seconds": 474.49,
+        "prompt_tokens": 475199,
+        "response_tokens": 9742,
+        "total_tokens": 484941,
+        "usage_responses": 366,
+        "prompt_eval_seconds": 103.612,
+        "generation_seconds": 216.327,
+        "load_seconds": 24.66,
+        "server_total_seconds": 372.126,
+        "avg_response_time": 1.3
+    }
+}

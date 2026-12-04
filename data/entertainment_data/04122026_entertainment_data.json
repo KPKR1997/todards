@@ -1,0 +1,67 @@
+[
+    {
+        "id": "entertainment-26",
+        "source": "BBC",
+        "category": "entertainment",
+        "title": "Tributes paid to Hawaii Five-0 actor Chi McBride after his death aged 65",
+        "date": "2026-12-03 10:08",
+        "content": "US actor Chi McBride, known for roles in TV shows including Hawaii Five-0, Boston Public and Pushing Daisies, has died at the age of 65.\nMcBride also had memorable supporting roles in films including Gone in 60 Seconds, The Terminal and I, Robot.\nHis son Courtney McBride confirmed the news of his death to CBS News, the BBC's US media partner.\nPushing Daisies creator Bryan Fuller led tributes to the actor, describing him as the \"epitome of professionalism and comedic genius\".\n\"This big beautiful man charmed so effortlessly,\" Fuller wrote on Instagram. \"Chi McBride changed the molecules in the air when he walked into a room and filled it with his light.\"\nMcBride played private investigator Emerson Cod in the ABC fantasy comedy, which ran from 2007 to 2009.\nThat role followed McBride's major TV breakthrough as high school principal Steven Harper in Boston Public from 2000 to 2004.\nThe actor went on to play Captain Lou Grover on the remake of police drama Hawaii Five-0, joining in 2013 and becoming one of the show's most popular stars.\nMichelle Hurd, who played his wife on the show, wrote on social media: \"Oh Chi... what a big, beautiful, wonderful man you are, such a huge heart, such a glorious smile and a laugh that could fill a room!!\n\"We had such a good time, I loved playing your TV wife. You spoiled me the moment I touched down in Hawaii, you made me feel like family. And that didn't stop when the cameras turned off.\n\"You, sir, will be missed by so many. You cut a huge silhouette in this world, every person that was lucky enough to have spent one moment with you, was forever gifted with your grace. I love you Chi... rest now, my friend.\"\nMcBride was also known for TV credits in season one of House, alongside Hugh Laurie, and featured in two episodes of legal drama Suits.\nSuits creator Aaron Korsh wrote: \"I was a big fan of his before, during and after Suits. He was kind, talented, funny and an utter pleasure to work with. My heart goes out to his family.\"\nEarlier this year, McBride was seen as a police officer in Netflix drama I Will Find You, adapted from the novel by Harlan Coben.\nThe best-selling author also paid tribute, writing that he was \"heartbroken over the loss of our friend Chi McBride\".\n\"He brought warmth, humor, compassion, gravitas, strength, edge, soul to every moment - on and off screen.\"",
+        "url": "https://www.bbc.com/news/articles/cr3wgzeq9pzeo",
+        "rank": 1,
+        "ranking_score": 8.45,
+        "ranking_reason": "Tributes paid to actor Chi McBride after his death at 65",
+        "ranking": {
+            "rank": 1,
+            "score": 8.45,
+            "base_score": 8.45,
+            "event_multiplier": 1.0,
+            "severity_multiplier": 1.0,
+            "freshness_multiplier": 1.0,
+            "source_multiplier": 1.0,
+            "source_count": 1,
+            "cluster_size": 1,
+            "analysis": {
+                "everyday_impact": 0,
+                "dont_miss": 0,
+                "human_consequence": 0,
+                "economic_impact": 0,
+                "political_significance": 0,
+                "health_significance": 0,
+                "scientific_significance": 0,
+                "entertainment_significance": 80,
+                "remarkability": 0,
+                "global_reach": 3,
+                "urgency": 0,
+                "severity_tier": 1,
+                "events": {
+                    "major_disaster": false,
+                    "mass_casualties": false,
+                    "pandemic": false,
+                    "election": false,
+                    "major_political_change": false,
+                    "major_economic_event": false,
+                    "major_award": false,
+                    "celebrity_death": true,
+                    "record_breaking": false,
+                    "unprecedented_event": false,
+                    "major_scientific_discovery": false,
+                    "major_technology_event": false
+                },
+                "reason": "Tributes paid to actor Chi McBride after his death at 65",
+                "editorial_relevance": 50,
+                "publishable": true,
+                "rejection_reason": "",
+                "public_impact": 0,
+                "public_need_to_know": 0,
+                "public_concern": 0,
+                "technology_significance": 0
+            },
+            "selection_method": "llm_pairwise_top_k",
+            "representative_selection_method": "llm_pairwise_comparison",
+            "final_quality": {
+                "passed": true,
+                "reason": "Substantive development in the entertainment category, with tributes from notable figures in the industry. The article provides a clear reason for readers to care, as it highlights the impact of Chi McBride's work and the outpouring of support from his colleagues."
+            }
+        }
+    }
+]

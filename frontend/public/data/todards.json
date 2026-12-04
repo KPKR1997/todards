@@ -2,11 +2,11 @@
   "publication": {
     "brand": "Todards.",
     "subtitle": "The global today cards",
-    "issue": "Issue No. 108",
+    "issue": "Issue No. 109",
     "tagline": "THREE STORIES A DAY",
     "heroTitle": "A clearer world in three cards",
     "heroDescription": "Essential science and technology news, simplified.",
-    "publishedAt": "03 December 2026",
+    "publishedAt": "04 December 2026",
     "footerLeft": "Journalism Automated",
     "footerRight": "Simple news. Deeper understanding."
   },
@@ -21,36 +21,36 @@
       "cards": [
         {
           "id": "pp-1",
-          "title": "US Court to Consider Banning Semi-Automatic Weapons",
-          "image": "https://images.pexels.com/photos/5202418/pexels-photo-5202418.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Washington, USA",
-          "time": "Nov 28, 2026",
-          "content": "Fourteen years after the Sandy Hook Elementary School shooting, the US Supreme Court is set to consider the legality of banning certain semi-automatic weapons, including the AR-15. The case stems from state and local bans enacted in response to mass shootings, with gun safety groups arguing that these weapons are uniquely dangerous and pose a significant threat to public safety. On the other hand, gun rights groups argue that the AR-15 is a popular and widely used rifle, with many Americans owning one, and that the government's attempts to ban it are an overreach. The court's conservative justices have previously expanded the scope of the Second Amendment, and the case is seen as a test of their commitment to gun rights. The outcome could have significant implications for gun control laws across the country.",
+          "title": "Nvidia CEO Jensen Huang's Nuclear Secrets Clearance Revoked",
+          "image": "https://images.unsplash.com/photo-1662947683280-3be5bfc47075?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8M3x8TnZpZGlhJTIwbG9nb3xlbnwxfDB8fHwxNzk2MzY5NTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Los Alamos, USA",
+          "time": "Dec 04, 2026",
+          "content": "Nvidia CEO Jensen Huang was granted a highly restricted security clearance by the Department of Energy in 2019, allowing him access to the nation's nuclear secrets. Huang's clearance was revoked recently, although it's unclear what led to the revocation. As a Q-level clearance holder, Huang had access to highly classified information about America's nuclear program. The clearance is typically valid for five years before requiring reinvestigation, but Huang's clearance status was reevaluated in March 2026 when he was appointed to President Donald Trump's Council of Advisors on Science and Technology. Huang's clearance was no longer active by March this year, although he maintained a top-level clearance until then. It's unclear what led to the revocation of his clearance, but Huang's relationship with Chinese businesswoman Alice Huang, with whom he had an affair, has raised concerns about potential foreign influence.",
           "theme": "#F7ECEE",
           "source": "CNN",
-          "url": "https://edition.cnn.com/2026/11/27/politics/supreme-court-ar-15-ban-second-amendment"
+          "url": "https://edition.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019"
         },
         {
           "id": "pp-2",
-          "title": "China offers Uyghur exiles incentives to share network information",
-          "image": "https://images.unsplash.com/photo-1544449566-dee13645ade8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8Q2hpbmVzZSUyMGZsYWd8ZW58MXwwfHx8MTc5NTg0Njc1NHww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Germany",
-          "time": "Nov 28, 2026",
-          "content": "Uyghur activist Dolkun Isa has lived in exile in Germany for nearly three decades, witnessing the decline of international attention on China's human rights violations. In 2018, thousands protested against Beijing's internment camps in Xinjiang, but today, the movement faces stiff competition from economic interests and geopolitical calculations. Few corners of the world remain untouched by China's rise, and its immense economic clout has given it the power to drown out voices critical of its human rights record. Beijing is now offering incentives, such as family reunions and safety, to Uyghur exiles in exchange for information about their networks and pro-party narratives, leading to a movement with fewer voices and less trust. The activists' claims have been dismissed by the Chinese embassy, but the dissidents are deeply worried about the weakening of their networks and international pressure.",
+          "title": "Democrats Win Historic House and Senate Majority",
+          "image": "https://images.pexels.com/photos/12505005/pexels-photo-12505005.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Washington, USA",
+          "time": "Dec 04, 2026",
+          "content": "The Democrats have secured a significant victory in the House, securing a 260-175 majority, with the Senate also favoring the party 56-44. This marks a historic election, with the Democratic majority being the largest in decades. The win is significant as it indicates a fracturing of the Trump coalition, potentially creating a battle within the Republican Party to determine its future direction. The Democratic Party, while not having an overwhelming affirmation of its brand, now has the power to drive its agenda, including the ability to issue subpoenas, guide spending bills, and block Trump's appointees. This gives Democrats leverage to investigate the Trump administration, pass legislation, and potentially negotiate with Republicans on key issues, such as immigration and tariffs.",
           "theme": "#F7ECEE",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cme3d4y094x7o"
+          "source": "CNN",
+          "url": "https://edition.cnn.com/2026/12/03/politics/democrats-history-house-2026-election"
         },
         {
           "id": "pp-1",
-          "title": "Supreme Court Upholds Quebec's Religious Symbol Ban",
-          "image": "https://images.pexels.com/photos/39432210/pexels-photo-39432210.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Quebec, Canada",
-          "time": "Nov 28, 2026",
-          "content": "One of Canada's most significant court decisions was made recently, regarding a Quebec law that bans public sector workers from wearing religious symbols. The law, known as Bill 21, has been challenged by various groups, including female Muslim, Sikh, and Catholic teachers, who argue it violates their fundamental rights. The Supreme Court largely upheld the law, but ruled that it infringes on democratic rights by banning Quebec's elected officials from wearing face coverings for religious reasons. The court also confirmed that Quebec's use of the 'notwithstanding clause' to override certain rights is valid, but not in this case. The decision has sparked reactions from Prime Minister Mark Carney and civil liberty groups, with some criticizing the law as 'discriminatory' and 'baring' certain groups from employment sectors. The ruling has significant implications for both Quebec and Canada.",
+          "title": "Nvidia CEO Faces Congressional Questions on Chip Diversion",
+          "image": "https://images.unsplash.com/photo-1682096101368-e97a285f9c72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8NXx8TnZpZGlhJTIwbG9nb3xlbnwxfDB8fHwxNzk2MzY5NTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Washington, USA",
+          "time": "Dec 04, 2026",
+          "content": "Nvidia boss Jensen Huang is facing questions from congressional committees over his alleged affair with Chinese spy Alice Huang and potential chip diversion to China. According to top lawyer Tim Teter, Alice Huang requested a government relations job at Nvidia in China, which Teter urged Huang to decline. The committees are investigating whether Nvidia's chips were diverted to China, a concern amid the US-China rivalry in artificial intelligence. Huang has acknowledged chip diversion exists, but denied involvement of Alice Huang's firm Megaspeed. His next appearance before the Senate Banking Committee will be livestreamed.",
           "theme": "#F7F1DE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cq3dgpy9lem3o"
+          "url": "https://www.bbc.com/news/articles/ckqx5ywn9r5lo"
         }
       ]
     },
@@ -64,36 +64,36 @@
       "cards": [
         {
           "id": "st-1",
-          "title": "Researchers Discover Dynamic Charge Behavior in Superconductors",
-          "image": "https://images.unsplash.com/photo-1706257038615-2d80b92587b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8X1gtcmF5JTIwc3BlY3Ryb3Njb3B5fGVufDF8MHx8fDE3OTYyOTQxMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Zurich, Switzerland",
-          "time": "Dec 03, 2026",
-          "content": "A breakthrough discovery has been made in the study of superconducting materials. Researchers used advanced X-ray measurements to reveal that electrical charge in high-temperature superconductors behaves dynamically, not just statically. The study, published in The Innovation Physics, found that charge excitations, similar to magnetic excitations, are highly dispersive and exhibit collective dynamics. This discovery provides a key piece of evidence for understanding how these materials work and can help develop microscopic theories of high-temperature superconductivity. The findings also offer new insights into the interactions between charge and spin in superconductors.",
+          "title": "Ancient Hunters Were Selective in Diet Choices, Australian Study Finds",
+          "image": "https://images.unsplash.com/photo-1545063914-a1a6ec821c88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8d2lsZGxpZmUlMjBhbmltYWxzfGVufDF8MHx8fDE3OTYzNjkxMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Western Australia, Australia",
+          "time": "Dec 04, 2026",
+          "content": "Archaeologists have long believed that ancient humans were forced to eat a wider variety of foods when their preferred prey became scarce. However, new findings from northwestern Australia suggest that ancient hunters were actually being selective and strategic in their diet choices, rather than simply settling for whatever they could find. The research, which examined ancient animal bones from two sites, reveals that people living nearly 50,000 years ago were able to adapt to changing environmental conditions and adjust their diets accordingly. This flexibility, rather than a reliance on a few staple foods, was the smartest way to survive in an unpredictable climate. The findings challenge traditional assumptions about prehistoric diets and could have implications for how archaeologists understand the dietary choices of ancient humans around the world.",
           "theme": "#EBF2FA",
           "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/scientists-uncover-hidden-charge-waves-in-high-temperature-superconductors/"
+          "url": "https://scitechdaily.com/50000-year-old-bones-challenge-long-held-beliefs-about-ancient-human-diets/"
         },
         {
           "id": "st-2",
-          "title": "Ohio State develops cheaper hydrogen fuel from industrial waste",
-          "image": "https://images.unsplash.com/photo-1580234033313-184d6414b800?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8Y2FyYm9uJTIwY2FwdHVyZXxlbnwxfDB8fHwxNzk2Mjk0MjcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Columbus, USA",
-          "time": "Dec 03, 2026",
-          "content": "Ohio State University researchers have developed a process to produce cheaper hydrogen fuel by using industrial waste products, such as steel slag and coal ash, and carbon dioxide, which is trapped in a solid mineral called calcite. The process, which uses less electricity than traditional methods, can achieve net negative emissions and potentially reduce overall carbon dioxide emissions by up to 550 million metric tons per year. The technology could also make valuable products and create a new source of carbon for making other materials and chemicals, all without relying on carbon credits or government subsidies. The researchers believe that this technology could be implemented widely across industries, making it a potentially significant step towards reducing our impact on the environment.",
+          "title": "Scientists Propose Existence of New Planet, Planet X2",
+          "image": "https://images.unsplash.com/photo-1769255119722-4537443e3ba3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8RGlzdGFudCUyMFBsYW5ldHN8ZW58MXwwfHx8MTc5NjM2OTM0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Japan",
+          "time": "Dec 04, 2026",
+          "content": "A team of researchers, led by Adjunct Associate Professor Patryk Sofia Lykawka, has proposed the existence of a new planet, nicknamed Planet X2 (PX2), which could be orbiting beyond Neptune. The hypothetical planet, with up to twice the mass of Earth, could be influencing the paths of distant icy objects in the Solar System, which have been difficult to explain using only the known planets. The researchers used computer simulations to investigate how PX2's gravity might affect the distant Solar System, and their findings suggest that PX2 could be responsible for some of the unusual orbital patterns observed among distant icy objects. If PX2 exists, it could change our understanding of the history of the Solar System and how its most distant objects came to follow such unusual orbits.",
           "theme": "#EBF2FA",
           "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/chemists-discover-a-way-to-turn-industrial-waste-into-a-renewable-resource/"
+          "url": "https://scitechdaily.com/scientists-uncover-new-clues-to-a-mysterious-planet-hiding-at-the-edge-of-our-solar-system/"
         },
         {
           "id": "t-3",
-          "title": "NASA's Europa Clipper spacecraft makes close pass by Earth on December 3",
-          "image": "https://images.unsplash.com/photo-1633984726552-3ed7296dc5c9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8NHx8TkFTQSUyMHNwYWNlY3JhZnR8ZW58MXwwfHx8MTc5NjI5NDQ4MHww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Washington, USA",
-          "time": "Dec 03, 2026",
-          "content": "NASA's Europa Clipper spacecraft is set to make a close pass by Earth on December 3, a crucial step in its journey to explore Jupiter's icy moon Europa. The spacecraft, the largest ever sent to deep space, will use Earth's gravity to gain speed and adjust its path for the remainder of its journey. During the flyby, the spacecraft's nine science instruments will collect data on Earth's magnetic field, atmosphere, and geocorona. The mission aims to investigate whether Europa's ocean, believed to be hidden beneath the moon's icy surface, could harbor conditions for life. The spacecraft will perform another gravity assist at Ganymede, another Jupiter moon, before entering orbit around Jupiter in April 2030. The mission's discoveries could significantly improve our understanding of potentially habitable worlds beyond Earth.",
+          "title": "Amazon and Nvidia Release Open-Weight AI Models",
+          "image": "https://images.unsplash.com/photo-1662947683395-1ce33bdcd094?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8TnZpZGlhJTIwbG9nb3xlbnwxfDB8fHwxNzk2MzY5NTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "United States",
+          "time": "Dec 04, 2026",
+          "content": "Amazon and Nvidia are releasing open-weight artificial intelligence models to attract developers in the US. This move is seen as a response to Chinese models gaining popularity, and could benefit both companies through increased use of their services and hardware. While downloads and aggregator activity can provide a partial picture of AI adoption, experts caution that no single metric is enough to measure its influence. The US push into open-weight AI may also be driven by the desire to compete with leading US labs, such as Anthropic and OpenAI, which focus on high-performance models. The strategy could bring more businesses into AI and keep computing demand high, but does not necessarily translate into proportionately higher spending. Experts suggest that a stronger measure of influence is the number of independent developers and companies building applications or specialized models on top of the released models.",
           "theme": "#EBF2FA",
-          "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/nasas-largest-deep-space-spacecraft-is-about-to-slingshot-past-earth/"
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
         }
       ]
     },
@@ -139,25 +139,25 @@
       "cards": [
         {
           "id": "env-1",
-          "title": "Glaciers Ending in Lakes Losing Ice Faster Than Others",
-          "image": "https://images.pexels.com/photos/28283858/pexels-photo-28283858.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Global",
-          "time": "Nov 28, 2026",
-          "content": "A team of international researchers has found that glaciers that end in lakes are losing ice at a faster rate than those that end on land or in the sea. Between 2000 and 2020, the number of lakes in direct contact with glaciers worldwide increased by about 35%, with a significant expansion seen in Alaska and the southern Andes. The study, published in Nature Climate Change, found that glaciers that end in lakes lose an average of 66 centimeters of water equivalent annually, compared to 40 centimeters for those that end on land and 36 centimeters for those that end in the sea. The researchers used artificial intelligence to map glacial lakes from satellite images taken over the 20-year period and found that the expansion of lakes has consequences for the remaining ice. The study's findings can help improve estimates of future glacier changes and assess the risks posed by glacial lakes in the event of potential outbursts.",
+          "title": "IMD Predicts Rain, Snow, and Gusty Winds in Northern India",
+          "image": "https://images.unsplash.com/photo-1619260584294-8a4e63f5ade5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8SW5kaWFuJTIwd2VhdGhlciUyMGZvcmVjYXN0fGVufDF8MHx8fDE3OTYzNzEwMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "India",
+          "time": "Dec 04, 2026",
+          "content": "The India Meteorological Department (IMD) has issued a forecast that a western disturbance will bring widespread rain, snowfall, and gusty winds to parts of northern India, while heavy rainfall is expected in the south. The weather department has also predicted a drop in minimum temperatures in north-western India over the coming days. The IMD's December 4, 2026 bulletin includes these forecasts.",
           "theme": "#E7F4EF",
-          "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/glaciers-are-melting-at-alarmingly-different-rates-and-climate-alone-cant-explain-why/"
+          "source": "Down To Earth",
+          "url": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-heavy-snowfall-warning-in-kashmir-tamil-nadu-and-puducherry-face-heavy-rainfall-warnings"
         },
         {
           "id": "env-2",
-          "title": "Congress Tackles Climate Change and Ecological Degradation",
-          "image": "https://images.unsplash.com/photo-1612441804231-77a36b284856?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8NHx8TW91bnRhaW4lMjBMYW5kc2NhcGV8ZW58MXwwfHx8MTc5NTY3MDY5MXww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Wayanad, India",
-          "time": "Nov 26, 2026",
-          "content": "The Mountain Ecology Congress, scheduled to take place in Wayanad, Kerala, from December 10 to 12, 2026, aims to address pressing issues like climate change, ecological degradation, and development pressures faced by mountain regions in India and neighboring countries. The three-day event, attended by around 500 delegates, including researchers, policymakers, and indigenous community representatives, will explore ways to strengthen disaster preparedness and inform mountain development policies. Indigenous knowledge, community rights, and sustainable livelihoods will be central themes, as organizers seek to bring together scientific understanding, community knowledge, and public policy to mitigate ecological warnings before they turn into human tragedies. The congress, titled Processual Mountains 2026, will examine the challenges facing India's mountain regions, including recurring landslides in the Western Ghats and glacier retreat in the Himalayas.",
+          "title": "UN Chief Urges Strategic Climate Cooperation After COP31 Failure",
+          "image": "https://images.pexels.com/photos/33984563/pexels-photo-33984563.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Antalya, Türkiye",
+          "time": "Dec 04, 2026",
+          "content": "Following the failure of the 31st United Nations Climate Change Conference (COP31) to agree on an overarching political declaration, UN Framework Convention on Climate Change (UNFCCC) Executive Secretary Simon Stiell has called for a more strategic and continuous system of international climate cooperation. Stiell emphasized the need for greater trust, transparency, and urgency in delivering the goals of the Paris Agreement, outlining five priorities for strengthening climate diplomacy. The failure to agree on the proposed Antalya Pact at COP31 was due to divisions over the transition away from fossil fuels, climate finance, and the response to the 1.5°C warming limit. Despite the impasse, governments reached agreements on several other issues, including adaptation, just transition, climate finance, and technology, advancing implementation across several negotiating tracks.",
           "theme": "#E7F4EF",
           "source": "Down To Earth",
-          "url": "https://www.downtoearth.org.in/climate-change/wayanad-to-host-indias-first-mountain-ecology-congress"
+          "url": "https://www.downtoearth.org.in/climate-change/after-cop31-failure-un-climate-chief-calls-for-overhaul-of-climate-diplomacy"
         },
         {
           "id": "env-3",
@@ -225,25 +225,25 @@
       "cards": [
         {
           "id": "eb-3",
-          "title": "Oil prices surge to $96 amid Middle East tensions",
-          "image": "https://images.unsplash.com/photo-1648369000096-109763c11e8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8M3x8b2lsJTIwcHJpY2VzfGVufDF8MHx8fDE3OTU4NDc4MDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Middle East",
-          "time": "Nov 28, 2026",
-          "content": "The Middle East's fresh flare-up in tensions has caused oil prices to surge, with Brent crude futures reaching $96 a barrel and the global oil benchmark set to record its first weekly gain this month. The price hike follows a dip below $90 earlier in the week, and comes amid ongoing attacks on tankers and refineries. Despite global oil consumption having fallen dramatically, the recent attacks have led to a rise in oil prices, with the US-traded West Texas Intermediate oil futures also climbing.",
+          "title": "Neso Chief Fintan Slye Resigns Amid Operational Concerns",
+          "image": "https://images.pexels.com/photos/13183836/pexels-photo-13183836.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "London, UK",
+          "time": "Dec 04, 2026",
+          "content": "The government has backed a change in leadership at the National Energy System Operator (Neso), with its chief executive Fintan Slye resigning amid concerns over operational issues and stress among engineers. Neso's board believes",
           "theme": "#F7ECEE",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2026/11/27/business/oil-prices-rising-intl"
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/cr20vzlgq2z5o"
         },
         {
           "id": "eb-2",
-          "title": "US Billionaire Leads Lukoil International Acquisition",
-          "image": "https://images.pexels.com/photos/13377858/pexels-photo-13377858.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Washington, USA",
-          "time": "Nov 26, 2026",
-          "content": "US billionaire Todd Boehly is leading a consortium to acquire Lukoil International, a vast portfolio of international energy assets, from Russia's second-largest oil producer, Lukoil. The deal will secure critical global energy assets under American and allied ownership, and will result in the US government receiving an equity stake in Lukoil. The portfolio includes oil and gas fields, refineries, retail gas stations, and an international trading business, and will be acquired via a share swap. The transaction is subject to conditional approval from the US Treasury Department's Office of Foreign Assets Control. The deal is part of a long and tumultuous sale process, and is seen by some as a demonstration of the efficiency of sanctions.",
+          "title": "China Proposes Robot Regulation to Prevent Emotional Companionship",
+          "image": "https://images.pexels.com/photos/40049040/pexels-photo-40049040.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "China",
+          "time": "Dec 04, 2026",
+          "content": "China has proposed new rules to regulate the growing trend of people forming emotional connections with humanoid robots. The new guidelines aim to prevent excessive emotional companionship by requiring robots to remind users they are not human and seeking consent before physical contact. The rules also aim to regulate robots that service everyday, platonic interactions, such as elderly care and childminding. The proposals come as China's largest producer of humanoid machines, which expects to produce over 100,000 units this year, seeks to establish a unified set of ethical standards to address concerns about the potential impact on individual dignity and wellbeing. The regulations also aim to protect children, banning under-18s from accessing virtual partners or intimate relationships.",
           "theme": "#F7F1DE",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2026/11/25/business/lukoil-sale-todd-boehly-intl"
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/ckpdwyxg0nn7o"
         },
         {
           "id": "eb-1",
