@@ -2,11 +2,11 @@
   "publication": {
     "brand": "Todards.",
     "subtitle": "The global today cards",
-    "issue": "Issue No. 109",
+    "issue": "Issue No. 110",
     "tagline": "THREE STORIES A DAY",
     "heroTitle": "A clearer world in three cards",
     "heroDescription": "Essential science and technology news, simplified.",
-    "publishedAt": "04 December 2026",
+    "publishedAt": "05 December 2026",
     "footerLeft": "Journalism Automated",
     "footerRight": "Simple news. Deeper understanding."
   },
@@ -21,36 +21,36 @@
       "cards": [
         {
           "id": "pp-1",
-          "title": "Nvidia CEO Jensen Huang's Nuclear Secrets Clearance Revoked",
-          "image": "https://images.unsplash.com/photo-1662947683280-3be5bfc47075?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8M3x8TnZpZGlhJTIwbG9nb3xlbnwxfDB8fHwxNzk2MzY5NTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Los Alamos, USA",
-          "time": "Dec 04, 2026",
-          "content": "Nvidia CEO Jensen Huang was granted a highly restricted security clearance by the Department of Energy in 2019, allowing him access to the nation's nuclear secrets. Huang's clearance was revoked recently, although it's unclear what led to the revocation. As a Q-level clearance holder, Huang had access to highly classified information about America's nuclear program. The clearance is typically valid for five years before requiring reinvestigation, but Huang's clearance status was reevaluated in March 2026 when he was appointed to President Donald Trump's Council of Advisors on Science and Technology. Huang's clearance was no longer active by March this year, although he maintained a top-level clearance until then. It's unclear what led to the revocation of his clearance, but Huang's relationship with Chinese businesswoman Alice Huang, with whom he had an affair, has raised concerns about potential foreign influence.",
+          "title": "UK Government Demands Stricter Loot Box Controls",
+          "image": "https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8Z2FtaW5nJTIwaW5kdXN0cnl8ZW58MXwwfHx8MTc5NjQ2NzY5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "UK",
+          "time": "Dec 05, 2026",
+          "content": "The UK government has told the gaming industry to take more action to protect children from loot boxes, which allow players to buy random mystery items with real or virtual currency. The government wants firms to monitor and report on their sale, enhance age checks, make information clearer, and improve awareness of potential risks. According to research, 45% of children have spent money on loot boxes, and while parental awareness of these features is generally high, one-third of parents are unaware of their risks. Experts are calling for robust, enforceable safeguards to prevent children under 18 from buying these items. The government has agreed a four-point plan with the gaming industry, including introducing new rules for game ratings and parental permission.",
           "theme": "#F7ECEE",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/03/politics/jensen-huang-high-level-security-clearance-2019"
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/cq98xjre6jeno"
         },
         {
           "id": "pp-2",
-          "title": "Democrats Win Historic House and Senate Majority",
-          "image": "https://images.pexels.com/photos/12505005/pexels-photo-12505005.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Washington, USA",
-          "time": "Dec 04, 2026",
-          "content": "The Democrats have secured a significant victory in the House, securing a 260-175 majority, with the Senate also favoring the party 56-44. This marks a historic election, with the Democratic majority being the largest in decades. The win is significant as it indicates a fracturing of the Trump coalition, potentially creating a battle within the Republican Party to determine its future direction. The Democratic Party, while not having an overwhelming affirmation of its brand, now has the power to drive its agenda, including the ability to issue subpoenas, guide spending bills, and block Trump's appointees. This gives Democrats leverage to investigate the Trump administration, pass legislation, and potentially negotiate with Republicans on key issues, such as immigration and tariffs.",
+          "title": "Father Seeks Justice for Daughter's Methanol Poisoning Death",
+          "image": "https://images.unsplash.com/photo-1624021097773-306e8dce6684?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8bWV0aGFub2wlMjBwb2lzb25pbmd8ZW58MXwwfHx8MTc5NjQ2NzkyMHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Hoi An, Vietnam",
+          "time": "Dec 05, 2026",
+          "content": "Paul Otteson, the father of a 33-year-old woman who died from methanol poisoning on Christmas Day two years ago, is still seeking answers about the tragedy. His daughter, Greta, and her fiancé, Arno, drank limoncello made at a Vietnamese restaurant in Hoi An, which contained methanol, a chemical used for de-icing and thinning paint. Otteson and his wife had bought the limoncello as a Christmas present for their daughter and son-in-law, and within 48 hours of drinking it, the couple was dead. The Vietnamese authorities have been unable to provide Otteson with answers about the case, but a new BBC documentary has uncovered new evidence, including unpublished police reports that suggest the methanol may have come from the limoncello. Otteson is calling for those responsible to be held accountable, and is still seeking justice for his daughter's tragic death. }",
           "theme": "#F7ECEE",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/03/politics/democrats-history-house-2026-election"
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/cx987p44lrdgo"
         },
         {
           "id": "pp-1",
-          "title": "Nvidia CEO Faces Congressional Questions on Chip Diversion",
-          "image": "https://images.unsplash.com/photo-1682096101368-e97a285f9c72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8NXx8TnZpZGlhJTIwbG9nb3xlbnwxfDB8fHwxNzk2MzY5NTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Washington, USA",
-          "time": "Dec 04, 2026",
-          "content": "Nvidia boss Jensen Huang is facing questions from congressional committees over his alleged affair with Chinese spy Alice Huang and potential chip diversion to China. According to top lawyer Tim Teter, Alice Huang requested a government relations job at Nvidia in China, which Teter urged Huang to decline. The committees are investigating whether Nvidia's chips were diverted to China, a concern amid the US-China rivalry in artificial intelligence. Huang has acknowledged chip diversion exists, but denied involvement of Alice Huang's firm Megaspeed. His next appearance before the Senate Banking Committee will be livestreamed.",
+          "title": "US Supreme Court Denies Request to Halt Hasan Execution",
+          "image": "https://images.unsplash.com/photo-1618420138990-25842589a7c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8QW1lcmljYW4lMjBmbGFnfGVufDF8MHx8fDE3OTY0NjgwODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Fort Hood, USA",
+          "time": "Dec 05, 2026",
+          "content": "The US Supreme Court has denied a request to pause the execution by firing squad of Nidal Hasan, who carried out the 2009 Fort Hood attack that killed 13 unarmed soldiers and injured dozens. President Donald Trump had approved the execution, which is set to take place on Saturday at the same Texas military base where the attack occurred. Hasan's legal team made a last-ditch effort to halt the execution by filing an emergency motion, but the Supreme Court denied their application without explanation. The American Civil Liberties Union (ACLU) is representing Hasan and argues that he has a right to a federal habeas review before his execution. This would allow a court to consider constitutional and other legal challenges to his sentencing. The ACLU has condemned the Supreme Court's decision, calling it a 'devastating blow to the rule of law and the integrity of our justice system'. This would be the first execution by firing squad in the US military since World War Two.",
           "theme": "#F7F1DE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/ckqx5ywn9r5lo"
+          "url": "https://www.bbc.com/news/articles/ckr5g7840j06o"
         }
       ]
     },
@@ -64,36 +64,36 @@
       "cards": [
         {
           "id": "st-1",
-          "title": "Ancient Hunters Were Selective in Diet Choices, Australian Study Finds",
-          "image": "https://images.unsplash.com/photo-1545063914-a1a6ec821c88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8d2lsZGxpZmUlMjBhbmltYWxzfGVufDF8MHx8fDE3OTYzNjkxMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Western Australia, Australia",
-          "time": "Dec 04, 2026",
-          "content": "Archaeologists have long believed that ancient humans were forced to eat a wider variety of foods when their preferred prey became scarce. However, new findings from northwestern Australia suggest that ancient hunters were actually being selective and strategic in their diet choices, rather than simply settling for whatever they could find. The research, which examined ancient animal bones from two sites, reveals that people living nearly 50,000 years ago were able to adapt to changing environmental conditions and adjust their diets accordingly. This flexibility, rather than a reliance on a few staple foods, was the smartest way to survive in an unpredictable climate. The findings challenge traditional assumptions about prehistoric diets and could have implications for how archaeologists understand the dietary choices of ancient humans around the world.",
+          "title": "Newly discovered wasp may combat disease-spreading insects naturally",
+          "image": "https://images.unsplash.com/photo-1584709059376-7931ff34cdf6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8cGFyYXNpdGljJTIwd2FzcHxlbnwxfDB8fHwxNzk2NDY3MDAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Québec, Canada",
+          "time": "Dec 05, 2026",
+          "content": "A newly discovered parasitic wasp, Gonatopus quebecensis, could help farmers combat disease-spreading insects while reducing their reliance on chemical pesticides. This wasp, which develops on leafhoppers, can potentially contribute to sustainable pest management in Quebec and beyond. Researchers at Université Laval discovered the wasp while studying leafhopper ecology in Quebec and are now investigating its biology, including how it subdues its host, to determine its potential to protect crops.",
           "theme": "#EBF2FA",
           "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/50000-year-old-bones-challenge-long-held-beliefs-about-ancient-human-diets/"
+          "url": "https://scitechdaily.com/newly-discovered-wasp-could-help-farmers-break-their-dependence-on-pesticides/"
         },
         {
           "id": "st-2",
-          "title": "Scientists Propose Existence of New Planet, Planet X2",
-          "image": "https://images.unsplash.com/photo-1769255119722-4537443e3ba3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8RGlzdGFudCUyMFBsYW5ldHN8ZW58MXwwfHx8MTc5NjM2OTM0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Japan",
-          "time": "Dec 04, 2026",
-          "content": "A team of researchers, led by Adjunct Associate Professor Patryk Sofia Lykawka, has proposed the existence of a new planet, nicknamed Planet X2 (PX2), which could be orbiting beyond Neptune. The hypothetical planet, with up to twice the mass of Earth, could be influencing the paths of distant icy objects in the Solar System, which have been difficult to explain using only the known planets. The researchers used computer simulations to investigate how PX2's gravity might affect the distant Solar System, and their findings suggest that PX2 could be responsible for some of the unusual orbital patterns observed among distant icy objects. If PX2 exists, it could change our understanding of the history of the Solar System and how its most distant objects came to follow such unusual orbits.",
+          "title": "GlpT Protein Helps Arsenic Enter Bacteria",
+          "image": "https://images.unsplash.com/photo-1638258581353-0ab658542e73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8cHJvdGVpbiUyMHN0cnVjdHVyZXxlbnwxfDB8fHwxNzk2NDY3MTkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Umeå, Sweden",
+          "time": "Dec 05, 2026",
+          "content": "Scientists at Umeå University discovered that a protein called GlpT, which helps bacteria feed, can also let arsenate, a toxic form of arsenic, into bacterial cells. This finding offers a potential way to turn bacterial survival mechanisms against them, making bacteria more susceptible to antibiotics. The researchers identified another entry route through GlpT, which normally helps bacteria absorb glycerol-3-phosphate, and found that removing GlpT reduced arsenate accumulation inside cells by around 100-fold. The same principle applies to many other bacterial species, and understanding what controls these gateways could help researchers find better ways to exploit them and develop new treatments for bacterial infections.",
           "theme": "#EBF2FA",
           "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/scientists-uncover-new-clues-to-a-mysterious-planet-hiding-at-the-edge-of-our-solar-system/"
+          "url": "https://scitechdaily.com/a-deadly-toxin-has-exposed-a-hidden-weakness-in-bacteria/"
         },
         {
           "id": "t-3",
-          "title": "Amazon and Nvidia Release Open-Weight AI Models",
-          "image": "https://images.unsplash.com/photo-1662947683395-1ce33bdcd094?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8TnZpZGlhJTIwbG9nb3xlbnwxfDB8fHwxNzk2MzY5NTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "United States",
-          "time": "Dec 04, 2026",
-          "content": "Amazon and Nvidia are releasing open-weight artificial intelligence models to attract developers in the US. This move is seen as a response to Chinese models gaining popularity, and could benefit both companies through increased use of their services and hardware. While downloads and aggregator activity can provide a partial picture of AI adoption, experts caution that no single metric is enough to measure its influence. The US push into open-weight AI may also be driven by the desire to compete with leading US labs, such as Anthropic and OpenAI, which focus on high-performance models. The strategy could bring more businesses into AI and keep computing demand high, but does not necessarily translate into proportionately higher spending. Experts suggest that a stronger measure of influence is the number of independent developers and companies building applications or specialized models on top of the released models.",
+          "title": "310-Million-Year-Old Scorpion Fossil Found in Alabama",
+          "image": "https://images.pexels.com/photos/13309319/pexels-photo-13309319.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Alabama, USA",
+          "time": "Dec 05, 2026",
+          "content": "A tiny fossil of a scorpion that lived over 310 million years ago, during the Carboniferous Period, has been discovered in Alabama, shedding light on the evolution of modern scorpions. The fossil, which is remarkably similar to species found in Australia today, suggests that modern scorpions developed their familiar appearance millions of years before dinosaurs roamed the Earth. According to researchers, the fossil may have belonged to an evolutionary group distantly related to modern species, and its proportions offer clues about how the prehistoric animal may have hunted and defended itself. The discovery highlights the importance of amateur fossil hunters in uncovering evolutionary history, particularly when their finds are shared with museum collections.",
           "theme": "#EBF2FA",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/aws-nvidia-open-weight-ai.html"
+          "source": "SciTechDaily",
+          "url": "https://scitechdaily.com/tiny-310-million-year-old-fossil-reveals-the-ancient-origins-of-modern-scorpions/"
         }
       ]
     },
@@ -139,25 +139,25 @@
       "cards": [
         {
           "id": "env-1",
-          "title": "IMD Predicts Rain, Snow, and Gusty Winds in Northern India",
-          "image": "https://images.unsplash.com/photo-1619260584294-8a4e63f5ade5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8SW5kaWFuJTIwd2VhdGhlciUyMGZvcmVjYXN0fGVufDF8MHx8fDE3OTYzNzEwMzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "India",
-          "time": "Dec 04, 2026",
-          "content": "The India Meteorological Department (IMD) has issued a forecast that a western disturbance will bring widespread rain, snowfall, and gusty winds to parts of northern India, while heavy rainfall is expected in the south. The weather department has also predicted a drop in minimum temperatures in north-western India over the coming days. The IMD's December 4, 2026 bulletin includes these forecasts.",
+          "title": "WMO declares strongest El Niño since 1950, predicts persistent impacts",
+          "image": "https://images.unsplash.com/photo-1740560516658-5a94b0b715ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8JTQwdGVtcGVyYXR1cmUlMjByZWNvcmR8ZW58MXwwfHx8MTc5NjQ2ODIzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Geneva, Switzerland",
+          "time": "Dec 05, 2026",
+          "content": "The World Meteorological Organization (WMO) has declared that the current El Niño event is the strongest since at least 1950. The organization predicts that El Niño conditions will persist through March 2027, with severe impacts on global temperatures, rainfall, and marine ecosystems. The phenomenon is already linked to extreme weather events such as heatwaves, droughts, floods, and wildfires worldwide. WMO has stated that even after El Niño weakens, it will still affect temperatures, rainfall, and marine ecosystems. UN Secretary-General António Guterres has warned that the event's impacts will be felt well into next year, bringing more extreme heat and shifts in rainfall.",
           "theme": "#E7F4EF",
           "source": "Down To Earth",
-          "url": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-heavy-snowfall-warning-in-kashmir-tamil-nadu-and-puducherry-face-heavy-rainfall-warnings"
+          "url": "https://www.downtoearth.org.in/climate-change/planetary-pressure-cooker-strongest-el-niño-since-1950-to-drive-extreme-weather-well-into-2027"
         },
         {
           "id": "env-2",
-          "title": "UN Chief Urges Strategic Climate Cooperation After COP31 Failure",
-          "image": "https://images.pexels.com/photos/33984563/pexels-photo-33984563.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Antalya, Türkiye",
-          "time": "Dec 04, 2026",
-          "content": "Following the failure of the 31st United Nations Climate Change Conference (COP31) to agree on an overarching political declaration, UN Framework Convention on Climate Change (UNFCCC) Executive Secretary Simon Stiell has called for a more strategic and continuous system of international climate cooperation. Stiell emphasized the need for greater trust, transparency, and urgency in delivering the goals of the Paris Agreement, outlining five priorities for strengthening climate diplomacy. The failure to agree on the proposed Antalya Pact at COP31 was due to divisions over the transition away from fossil fuels, climate finance, and the response to the 1.5°C warming limit. Despite the impasse, governments reached agreements on several other issues, including adaptation, just transition, climate finance, and technology, advancing implementation across several negotiating tracks.",
+          "title": "IPCC Reaches Agreement on 2027 Budget, Clears Way for Climate Reports",
+          "image": "https://images.unsplash.com/photo-1624324378932-68e20f332982?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8Y2xpbWF0ZSUyMGNoYW5nZXxlbnwxfDB8fHwxNzk2NDY4NTExfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Geneva, Switzerland",
+          "time": "Dec 05, 2026",
+          "content": "The Intergovernmental Panel on Climate Change (IPCC) reached a long-awaited agreement on its 2027 budget and budget approval on December 4 in Geneva. The decision clears the way for the IPCC to work on all planned reports in its seventh assessment cycle, but the publication timetable for the Working Group contributions to the Seventh Assessment Report remains uncertain. The agreement ends months of disagreement among member countries over budget approval and the scope and timing of the reports. According to IPCC chair Jim Skea, the constructive tone of the deliberations among member governments contributed to the consensus on the 2027 budget and the continuation of the IPCC's work. The dispute over the publication schedule of the reports, however, remains unresolved and will be discussed further at the IPCC's next in-person plenary session.",
           "theme": "#E7F4EF",
           "source": "Down To Earth",
-          "url": "https://www.downtoearth.org.in/climate-change/after-cop31-failure-un-climate-chief-calls-for-overhaul-of-climate-diplomacy"
+          "url": "https://www.downtoearth.org.in/climate-change/ipcc-breaks-budget-deadlock-but-impasse-over-its-report-timeline-continues"
         },
         {
           "id": "env-3",
@@ -182,36 +182,36 @@
       "cards": [
         {
           "id": "ent-1",
-          "title": "Platforms Differ on Top Artist, Citing Demographics",
-          "image": "https://images.pexels.com/photos/23834128/pexels-photo-23834128.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Tokyo, Japan",
-          "time": "Dec 03, 2026",
-          "content": "The world's most-streamed artist varies depending on the music platform. Spotify named Bad Bunny as the most-played artist, while Apple Music chose Drake and Amazon Music selected Taylor Swift. The difference is partly due to demographics, with Spotify dominating the Latin American market where Bad Bunny is popular. Meanwhile, Amazon's audience skews towards older millennials who grew up with Taylor Swift's music. The disparity highlights the lack of consistency across platforms, with some artists enjoying success on one platform but not another. For instance, Japanese rock band Mrs Green Apple was a big hit on Amazon, but not on Spotify or Apple.",
+          "title": "Fearsome Winter Figures from Around the World",
+          "image": "https://images.pexels.com/photos/35208871/pexels-photo-35208871.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "London, UK",
+          "time": "Dec 05, 2026",
+          "content": "While Father Christmas brings joy and cheer to many, there are numerous mythical winter characters that evoke fear. Dr. Ceri Houlbrook, a senior lecturer in folklore, explains that winter folklore in the northern hemisphere is characterized by darkness, cold, and anxiety. As a result, there are many fearsome figures associated with the winter season, including Krampus, a devil-like figure from Alpine folklore who punishes naughty children; the Nuckelavee, a sea-dwelling monster from Scottish folklore that can repel with fresh water; the Windigo, a cannibalistic spirit entity from Canadian and US folklore that can imbue humans with selfish qualities; Yuki Onna, a beautiful but deadly Japanese snow woman who freezes travelers; Mari Lwyd, a Welsh house-visiting custom featuring a horse skull on a pole; Frau Perchta, a white-robed pagan goddess from Alpine folklore who enforces fasting days and yarn spinning; the Cailleach, a Gaelic goddess of winter and storms; and La Befana, an Italian witch-like figure who leaves gifts and punishments on the eve of Epiphany. These characters reflect the darkness, cold, and anxiety of the winter season and serve as a reminder of the importance of being good.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6jrej28x8xro"
+          "url": "https://www.bbc.com/culture/article/20261203-nine-most-terrifying-figures-from-winter-folklore"
         },
         {
           "id": "ent-2",
-          "title": "Phoebe Bridgers' London Concert Hit by Entry Delays",
-          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/BoygeniusKingstonEarly240823_%2829_of_45%29_%2853138924957%29_Cropped.jpg/500px-BoygeniusKingstonEarly240823_%2829_of_45%29_%2853138924957%29_Cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+          "title": "Celine Dion returns to UK stages after 8-year absence",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/C%C3%A9line_Dion_2012.jpg/500px-C%C3%A9line_Dion_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
           "place": "London, UK",
-          "time": "Dec 03, 2026",
-          "content": "Phoebe Bridgers' fans were left frustrated after experiencing severe delays getting into her concert at London's O2 Arena, with some missing the beginning of the show. Long queues and wait times were reported, with fans like Nancy Charles and Guy Sherry waiting for over an hour to enter the venue. The O2 apologized for the issues, promising to work with partners to ensure a smoother entry experience for future shows. Despite the delays, fans praised Bridgers' no-phone policy, saying it allowed them to be more present in the moment. The exact cause of the queuing issues remains unclear, with some speculating it might be linked to the policy.",
+          "time": "Dec 05, 2026",
+          "content": "Celine Dion is making her first UK concert appearance in eight years, with two nights at the BST Hyde Park concert series in London on July 8 and 9, 2027. The 58-year-old singer took an extended break due to health issues, specifically stiff person syndrome diagnosed in 2022. She recently made her comeback to huge acclaim with a residency in Paris. Celine Dion expressed her excitement to return to BST Hyde Park, sharing two summer nights with fans in London, and looks forward to singing with them again. Ticket pre-sale starts on Friday at 13:00 GMT, with the general sale beginning on Friday, December 11, at 10:00.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/ck1ew4vl5n1yo"
+          "url": "https://www.bbc.com/news/articles/cm702lg869j1o"
         },
         {
           "id": "ent-3",
-          "title": "Joel Foster's Debut Single Reaches UK Chart Milestone at Number 16",
-          "image": "https://images.unsplash.com/photo-1595971294624-80bcf0d7eb24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8c2luZ2VyJTIwc29uZ3dyaXRlcnxlbnwxfDB8fHwxNzk2Mjk1OTM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Burton-on-Trent, UK",
-          "time": "Dec 03, 2026",
-          "content": "Joel Foster, a 23-year-old singer-songwriter from Burton-on-Trent, has achieved a major milestone with his debut single 'Different Dream To Mine' reaching number 16 on the UK charts. The unsigned artist, who previously worked as an electrician, released the song on November 20 and saw it climb the charts to become a surprise hit. Foster credits his push to promote the song and connect with his audience for its success, and has even beaten established acts like Take That in the iTunes pop charts. This achievement has solidified his new direction in the music industry, with a debut EP set to be released in March.",
+          "title": "Harewood House stars as Pemberley in Netflix Pride and Prejudice adaptation",
+          "image": "https://images.unsplash.com/photo-1604256808679-93d4ee85af71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8SGFyZXdvb2QlMjBIb3VzZXxlbnwxfDB8fHwxNzk2NDcwMDQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Leeds, UK",
+          "time": "Dec 05, 2026",
+          "content": "a famous English estate, Harewood House in Leeds, has been featured in a new Netflix adaptation of Jane Austen's Pride and Prejudice. The six-part series, which stars Jack Lowden and Emma Corrin, used the estate as the iconic Pemberley, Fitzwilliam Darcy's country home. The filming, which took place in the summer of 2025, was a significant event for the estate, with the crew closing the public areas to film. The estate's collections manager, Jocelyn Anderson-Wood, described the experience as",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6kg7dw89lkwo"
+          "url": "https://www.bbc.com/news/articles/cr0qj4xk9y57o"
         }
       ]
     },
@@ -225,25 +225,25 @@
       "cards": [
         {
           "id": "eb-3",
-          "title": "Neso Chief Fintan Slye Resigns Amid Operational Concerns",
-          "image": "https://images.pexels.com/photos/13183836/pexels-photo-13183836.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "London, UK",
-          "time": "Dec 04, 2026",
-          "content": "The government has backed a change in leadership at the National Energy System Operator (Neso), with its chief executive Fintan Slye resigning amid concerns over operational issues and stress among engineers. Neso's board believes",
+          "title": "US Senators Investigate Trump Admin's Venezuela Oil Deal",
+          "image": "https://images.pexels.com/photos/32386654/pexels-photo-32386654.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Texas",
+          "time": "Dec 05, 2026",
+          "content": "Six Democratic Senators, including Elizabeth Warren, Richard Blumenthal, and Adam Schiff, are demanding answers from top Trump administration officials about a deal that allowed 1 million barrels of Venezuelan oil to be delivered to Texas just before the midterm elections. The senators want to know more about the financial arrangement, which was initially reported as a free 'gift' to US taxpayers, but was later revealed to involve a complex deal where the US government would pay more for subsequent oil shipments. The senators are questioning the legality and potential corruption surrounding the deal, which involves a company owned by a controversial international businessman with ties to the Trump administration.",
           "theme": "#F7ECEE",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cr20vzlgq2z5o"
+          "source": "CNN",
+          "url": "https://edition.cnn.com/2026/12/04/business/venezuelan-oil-trump-investigation"
         },
         {
           "id": "eb-2",
-          "title": "China Proposes Robot Regulation to Prevent Emotional Companionship",
-          "image": "https://images.pexels.com/photos/40049040/pexels-photo-40049040.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "China",
-          "time": "Dec 04, 2026",
-          "content": "China has proposed new rules to regulate the growing trend of people forming emotional connections with humanoid robots. The new guidelines aim to prevent excessive emotional companionship by requiring robots to remind users they are not human and seeking consent before physical contact. The rules also aim to regulate robots that service everyday, platonic interactions, such as elderly care and childminding. The proposals come as China's largest producer of humanoid machines, which expects to produce over 100,000 units this year, seeks to establish a unified set of ethical standards to address concerns about the potential impact on individual dignity and wellbeing. The regulations also aim to protect children, banning under-18s from accessing virtual partners or intimate relationships.",
+          "title": "US Stock Exchanges to Open Around the Clock, Five Days a Week",
+          "image": "https://images.pexels.com/photos/30915372/pexels-photo-30915372.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "USA",
+          "time": "Dec 05, 2026",
+          "content": "The US stock exchanges, including the Nasdaq, will start operating around the clock, five days a week, this Sunday. The change is expected to meet international demand, increase liquidity, and minimize volatility. The extended hours will allow overseas investors to trade US equities during their own working day without having to wait for US markets to open. However, the change may also lead to thinner liquidity, making it harder to determine the value of shares, and could result in impulsive investment decisions. The US stock market has experienced volatility recently, and experts suggest that managing risks is crucial when investing.",
           "theme": "#F7F1DE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/ckpdwyxg0nn7o"
+          "url": "https://www.bbc.com/news/articles/c94gnlype6g8o"
         },
         {
           "id": "eb-1",

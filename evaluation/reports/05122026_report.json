@@ -1,0 +1,221 @@
+{
+    "date": "05122026",
+    "timestamp": "2026-12-05T16:57:37.488689",
+    "duration_seconds": 4922.0,
+    "stages_duration_seconds": {
+        "scrape": 873.42,
+        "guardrails": 142.89,
+        "deduplication": 10.52,
+        "category_validation": 205.61,
+        "ranking": 400.49,
+        "processing": 3289.01,
+        "assembly": 0.01
+    },
+    "volume": {
+        "scraped_by_category": {
+            "Health": 0,
+            "Tech": 25,
+            "People": 53,
+            "Environment": 2,
+            "Economy": 6,
+            "Entertainment": 27
+        },
+        "total_scraped": 113,
+        "guardrail_passed": 113,
+        "guardrail_rejected": 0,
+        "dedup_removed": 0,
+        "category_reassignments": 0,
+        "final_articles": 13,
+        "final_categories": 5
+    },
+    "guardrail_rejections": [],
+    "article_safety": {
+        "files_seen": 5,
+        "articles_seen": 113,
+        "classified_safe": 83,
+        "classified_unsafe": 30,
+        "unsafe_removed": 0,
+        "unsafe_would_remove": 30,
+        "unclassified": 0,
+        "unclassified_retained": 0,
+        "model_errors": 0,
+        "file_errors": 0,
+        "dry_run": true
+    },
+    "deduplication": {},
+    "category_validation": {
+        "status": "completed",
+        "total_checked": 97,
+        "rejected_count": 22,
+        "rejected_articles": [
+            {
+                "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article's primary focus is on the social and economic implications of AI development, rather than the technology itself, which makes 'science and technology' less relevant."
+            },
+            {
+                "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on Elon Musk's political donations and their impact on the election, which is a people-related topic, even though it also touches on science and technology"
+            },
+            {
+                "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article's primary focus is on the global economy's growth prospects and the potential risks of AI sell-off, which are more relevant to the 'economy and business' category than 'science and technology'."
+            },
+            {
+                "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses AI development and its potential risks, making 'science and technology' the most relevant category."
+            },
+            {
+                "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+                "from": "people",
+                "detected_category": "economy and business",
+                "confidence": 0.9,
+                "reason": "The article is primarily about Warren Buffett's approach to money and investing, which is more relevant to the economy and business category than the people category."
+            },
+            {
+                "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+                "from": "people",
+                "detected_category": "entertainment",
+                "confidence": 0.9,
+                "reason": "The article is primarily focused on pop culture moments and events, with no significant connection to the 'people' category."
+            },
+            {
+                "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the health impacts of air pollution on a specific family, highlighting the challenges they face in their daily lives due to toxic air conditions."
+            },
+            {
+                "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article discusses AI development and its potential risks, making it more relevant to the 'science and technology' category than the 'people' category."
+            },
+            {
+                "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+                "from": "people",
+                "detected_category": "entertainment",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on pop culture moments, celebrities, and viral trends, which aligns with the 'entertainment' category."
+            },
+            {
+                "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on Warren Buffett's personal life, investing strategies, and life lessons, which are more relevant to the 'people' category than 'economy and business'."
+            },
+            {
+                "title": "NFL and players’ union launch investigation into Jalen Hurts’ diagnosis",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on a sports-related news story, involving Jalen Hurts, a person, and the NFL and NFL Players Association, which is more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "NCAA creates new database to help athletes make an informed transfer portal choice",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article focuses on college athletes, transfer portal choices, and NCAA's efforts to provide guidance, which falls under the 'people' category."
+            },
+            {
+                "title": "The smallest school in major college football is on the verge of the biggest season in its history",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about Wake Forest University's football team and its fans, which makes it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "From farming in Paraguay to becoming the Premier League’s breakout star, meet Diego Gómez",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about Diego Gómez's personal story, including his childhood, his soccer journey, and his experiences as a Paraguayan player in the Premier League, which makes it more relevant to the 'people' category than the current 'entertainment' category."
+            },
+            {
+                "title": "Trump posthumously pardons jazz legend Billie Holiday",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article focuses on Billie Holiday's life, legacy, and significance, which is primarily a biographical piece about a person, rather than an entertainment news story."
+            },
+            {
+                "title": "GB News loses legal challenge over £100,000 Ofcom fine",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses a legal challenge related to a UK news channel, featuring a politician, and is therefore more relevant to the 'people' category than the current 'entertainment' category, despite some tangential connection to the media industry."
+            },
+            {
+                "title": "Designer Sir Paul Smith pledges estate to foundation",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article primarily focuses on the charitable foundation and Sir Paul Smith's philanthropic efforts, which is more relevant to the 'people' category than 'entertainment', despite the mention of fashion and design."
+            },
+            {
+                "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on a British film that explores issues facing working-class young people in Britain, which is a people-focused story."
+            },
+            {
+                "title": "Campaign to save renowned Notting Hill record shop",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article's focus on a campaign to save a record shop and its importance to the local community, as well as the personal stories of the shop's owners and staff, make it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "Trump posthumously pardons jazz legend Billie Holiday",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article primarily focuses on Billie Holiday's life, struggles, and legacy, making 'people' the most relevant category."
+            },
+            {
+                "title": "My four days of filming for three seconds of fame with Tom Hanks",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the personal experiences and interactions of the individuals involved in the filming of The Da Vinci Code, including Tom Hanks, making it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the themes and issues faced by working-class young people in Britain, which is more relevant to the 'people' category than 'entertainment' despite being a film."
+            }
+        ]
+    },
+    "llm_performance": {
+        "total_calls": 323,
+        "total_failures": 0,
+        "total_time_seconds": 340.89,
+        "prompt_tokens": 419094,
+        "response_tokens": 8408,
+        "total_tokens": 427502,
+        "usage_responses": 323,
+        "prompt_eval_seconds": 89.31,
+        "generation_seconds": 190.309,
+        "load_seconds": 22.575,
+        "server_total_seconds": 325.772,
+        "avg_response_time": 1.06
+    }
+}
