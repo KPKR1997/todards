@@ -1,0 +1,207 @@
+{
+    "date": "06122026",
+    "timestamp": "2026-12-06T07:49:28.277090",
+    "duration_seconds": 4706.94,
+    "stages_duration_seconds": {
+        "scrape": 756.38,
+        "guardrails": 95.97,
+        "deduplication": 9.76,
+        "category_validation": 209.84,
+        "ranking": 538.46,
+        "processing": 3096.47,
+        "assembly": 0.02
+    },
+    "volume": {
+        "scraped_by_category": {
+            "Health": 0,
+            "Tech": 7,
+            "People": 49,
+            "Environment": 4,
+            "Economy": 6,
+            "Entertainment": 13
+        },
+        "total_scraped": 79,
+        "guardrail_passed": 79,
+        "guardrail_rejected": 0,
+        "dedup_removed": 0,
+        "category_reassignments": 0,
+        "final_articles": 8,
+        "final_categories": 3
+    },
+    "guardrail_rejections": [],
+    "article_safety": {
+        "files_seen": 5,
+        "articles_seen": 79,
+        "classified_safe": 56,
+        "classified_unsafe": 23,
+        "unsafe_removed": 0,
+        "unsafe_would_remove": 23,
+        "unclassified": 0,
+        "unclassified_retained": 0,
+        "model_errors": 0,
+        "file_errors": 0,
+        "dry_run": true
+    },
+    "deduplication": {},
+    "category_validation": {
+        "status": "completed",
+        "total_checked": 71,
+        "rejected_count": 20,
+        "rejected_articles": [
+            {
+                "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article's focus on CEO Jensen Huang's testimony and its implications for the company's accounting and investor anxiety makes it more relevant to the 'people' category than 'science and technology', despite mentioning Nvidia's technology and AI trade."
+            },
+            {
+                "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the testimony of Nvidia CEO Jensen Huang and his interactions with Alice Huang, a suspected Chinese intelligence asset, which falls under the 'people' category."
+            },
+            {
+                "title": "Hits, misses and hidden gems - the games that made 2026",
+                "from": "people",
+                "detected_category": "entertainment",
+                "confidence": 0.8,
+                "reason": "The article focuses on video games, a topic primarily relevant to the 'entertainment' category, and does not contain any significant connections to the 'people' category."
+            },
+            {
+                "title": "The Disney star who turned Eurovision setback into pop success",
+                "from": "people",
+                "detected_category": "entertainment",
+                "confidence": 0.9,
+                "reason": "The article is primarily about the music career and personal life of Freya Skye, a Disney star, making it more relevant to the 'entertainment' category than the 'people' category, where it is currently assigned."
+            },
+            {
+                "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 1.0,
+                "reason": "The article primarily focuses on the discovery of weaknesses in encryption systems by AI models, which is a significant scientific and technological development."
+            },
+            {
+                "title": "Greece tax site temporarily taken offline over cyber-attack",
+                "from": "people",
+                "detected_category": "earth and environment",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses a cyber-attack on Greece's tax portal, which is a technological issue that falls under the 'earth and environment' category."
+            },
+            {
+                "title": "Hits, misses and hidden gems - the games that made 2026",
+                "from": "people",
+                "detected_category": "entertainment",
+                "confidence": 0.8,
+                "reason": "The article discusses video games and their impact on the gaming industry, making it a clear fit for the 'entertainment' category."
+            },
+            {
+                "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the discovery of weaknesses in encryption systems by OpenAI and Anthropic, which is a significant development in the field of science and technology."
+            },
+            {
+                "title": "Behind the magic: Theatre unveils pantomime photos",
+                "from": "people",
+                "detected_category": "entertainment",
+                "confidence": 0.8,
+                "reason": "The article is primarily about the behind-the-scenes aspects of a theatrical production, specifically a pantomime, which falls under the entertainment category."
+            },
+            {
+                "title": "Batman's bike from The Dark Knight sells for £567k",
+                "from": "people",
+                "detected_category": "entertainment",
+                "confidence": 0.9,
+                "reason": "The article is primarily about the sale of a motorcycle used in a superhero film, making it more relevant to the 'entertainment' category."
+            },
+            {
+                "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.8,
+                "reason": "The article discusses AI development and its potential risks, making it more relevant to the 'science and technology' category than 'people' despite the investor's warnings."
+            },
+            {
+                "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article's focus on Huang's testimony and his relationship with a suspected Chinese spy, as well as the potential implications for national security, make it more relevant to the 'people' category than 'economy and business'."
+            },
+            {
+                "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+                "from": "economy and business",
+                "detected_category": "science and technology",
+                "confidence": 1.0,
+                "reason": "The article discusses AI models and encryption weaknesses, which falls under the category of science and technology."
+            },
+            {
+                "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily focused on Warren Buffett's life, habits, and investment strategies, which are more relevant to the 'people' category than 'economy and business'."
+            },
+            {
+                "title": "Protesting fans block Man United bus and forced delayed kickoff in Premier League game",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on a social and human-interest story, with protesting fans and a crisis at Manchester United, which is a people-related issue."
+            },
+            {
+                "title": "Polish bare-knuckle fighter dies after bout, say fight organizers",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about the death of a person, a Polish bare-knuckle fighter, which makes it more relevant to the 'people' category than 'entertainment', despite the context of the fight."
+            },
+            {
+                "title": "Campaign to save renowned Notting Hill record shop",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article is primarily about the cultural significance and community impact of the record shop, which is a human-interest story fitting well into the 'people' category."
+            },
+            {
+                "title": "The Pakistani dramas winning fans in India – despite the divide",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses the cultural connection between India and Pakistan through Pakistani dramas, which is a significant human-interest story that fits well within the 'people' category."
+            },
+            {
+                "title": "The 'madness' of Muppet Christmas Carol film set",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the career and life experiences of Rebecca Nagan, a puppeteer, and her involvement in various Muppet films, making it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "My four days of filming for three seconds of fame with Tom Hanks",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily about the personal experiences of an extra who worked with Tom Hanks, making it more relevant to the 'people' category than 'entertainment'."
+            }
+        ]
+    },
+    "llm_performance": {
+        "total_calls": 229,
+        "total_failures": 0,
+        "total_time_seconds": 296.99,
+        "prompt_tokens": 287819,
+        "response_tokens": 5816,
+        "total_tokens": 293635,
+        "usage_responses": 229,
+        "prompt_eval_seconds": 64.022,
+        "generation_seconds": 129.583,
+        "load_seconds": 22.743,
+        "server_total_seconds": 235.529,
+        "avg_response_time": 1.3
+    }
+}
