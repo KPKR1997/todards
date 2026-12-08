@@ -1,0 +1,67 @@
+[
+    {
+        "id": "st-10",
+        "source": "SciTechDaily",
+        "category": "science and technology",
+        "title": "",
+        "date": "2026-12-08 01:02",
+        "content": "New mathematical research explores the hidden factors that may have shaped Alexander the Great’s military success. An army can have superior military strength and still undermine its chances of victory by demanding too many resources from the people it depends on. New mathematical research suggests that this delicate balance between military power, supplies, and civilian support may help explain the success of Alexander the Great. Researchers at Flinders University , working with Australia’s Defence Science and Technology Group (DSTG), developed a mathematical framework to investigate how competition for resources and relationships with civilian populations influence the outcome of warfare. They used Alexander’s campaign against the Persian Empire more than 2,300 years ago to illustrate the mechanisms identified by their model. Published in PLOS One , the study models the interactions between opposing armies, their available resources, and the civilian populations responsible for producing and distributing supplies. “Using operations research and dynamical systems theory, our research models show how military strength, available resources, and civilian support change over time,” says Associate Professor Sergiy Shelyag, from the College of Science and Engineering at Flinders University. “The findings highlight a counterintuitive problem. Demanding more resources does not necessarily make an army stronger. “Excessive demands can erode local support and reduce future supplies, while demanding too little may leave a force unable to sustain operations.” The model identifies conditions under which these competing pressures can produce victory, defeat, or a prolonged stalemate, even when neither army has lost its ability to fight. The researchers examined historical sieges at Thebes, Miletus, Halicarnassus, Tyre, and Gaza during Alexander’s military campaigns to illustrate how access to resources and cooperation with local populations could alter the course of a conflict. During the siege of Tyre in 332 BCE, Alexander initially lacked the naval capabilities needed to overcome the city’s defenses. His position improved when allied territories provided ships and crews, helping his forces bring the prolonged siege to an end. The mathematical model captures how an increase in available resources can break a stalemate and shift the balance toward victory. Other historical examples illustrate how diplomacy and relationships with civilian populations influenced the availability of military supplies. The researchers emphasize that these historical examples illustrate the principles underlying the model rather than provide precise mathematical reconstructions of ancient battles. “This study shows how operations research can connect military operations, resource distribution, and human behavior within a single mathematical framework,” says Shelyag. “Although deliberately simplified, the approach offers insights into resource competition and strategic decision-making. Above all, it demonstrates why decisions that appear beneficial in the short term may undermine success over time.” Reference: “From Thebes to Babylon: Resource distribution from noncombatants in complex conflicts” by Sergiy Shelyag, Jody C. McKerral, Yang Shi, Michael Francis, Timothy A. McLennan-Smith and Mathew Zuparic, 1 December 2026, PLOS ONE . DOI: 10.1371/journal.pone.0363679 Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "url": "https://scitechdaily.com/what-really-made-alexander-the-great-so-great-mathematicians-offer-a-new-clue-to-a-2300-year-old-military-mystery/",
+        "rank": 1,
+        "ranking_score": 9.05,
+        "ranking_reason": "New mathematical research explores the hidden factors that may have shaped Alexander the Great’s military success.",
+        "ranking": {
+            "rank": 1,
+            "score": 9.05,
+            "base_score": 8.45,
+            "event_multiplier": 1.05,
+            "severity_multiplier": 1.0,
+            "freshness_multiplier": 1.02,
+            "source_multiplier": 1.0,
+            "source_count": 1,
+            "cluster_size": 1,
+            "analysis": {
+                "everyday_impact": 0,
+                "dont_miss": 0,
+                "human_consequence": 0,
+                "economic_impact": 20,
+                "political_significance": 0,
+                "health_significance": 0,
+                "scientific_significance": 60,
+                "entertainment_significance": 0,
+                "remarkability": 0,
+                "global_reach": 3,
+                "urgency": 0,
+                "severity_tier": 3,
+                "events": {
+                    "major_disaster": false,
+                    "mass_casualties": false,
+                    "pandemic": false,
+                    "election": false,
+                    "major_political_change": false,
+                    "major_economic_event": false,
+                    "major_award": false,
+                    "celebrity_death": false,
+                    "record_breaking": false,
+                    "unprecedented_event": false,
+                    "major_scientific_discovery": true,
+                    "major_technology_event": false
+                },
+                "reason": "New mathematical research explores the hidden factors that may have shaped Alexander the Great’s military success.",
+                "editorial_relevance": 70,
+                "publishable": true,
+                "rejection_reason": "",
+                "public_impact": 0,
+                "public_need_to_know": 0,
+                "public_concern": 0,
+                "technology_significance": 20
+            },
+            "selection_method": "llm_pairwise_top_k",
+            "representative_selection_method": "llm_pairwise_comparison",
+            "final_quality": {
+                "passed": true,
+                "reason": "The article presents a novel application of mathematical modeling to historical warfare, providing new insights into the factors that contributed to Alexander the Great's military success. The study's findings and methodology are clearly explained, making it a significant contribution to the field of science and technology."
+            }
+        }
+    }
+]

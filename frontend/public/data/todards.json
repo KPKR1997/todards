@@ -2,11 +2,11 @@
   "publication": {
     "brand": "Todards.",
     "subtitle": "The global today cards",
-    "issue": "Issue No. 111",
+    "issue": "Issue No. 112",
     "tagline": "THREE STORIES A DAY",
     "heroTitle": "A clearer world in three cards",
     "heroDescription": "Essential science and technology news, simplified.",
-    "publishedAt": "06 December 2026",
+    "publishedAt": "08 December 2026",
     "footerLeft": "Journalism Automated",
     "footerRight": "Simple news. Deeper understanding."
   },
@@ -64,14 +64,14 @@
       "cards": [
         {
           "id": "st-1",
-          "title": "Otter.ai and Granola Face Class-Action Lawsuits Over Virtual Meeting Recordings",
-          "image": "https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8dmlydHVhbCUyMG1lZXRpbmdzfGVufDF8MHx8fDE3OTY1MjA5NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "California, USA",
-          "time": "Dec 06, 2026",
-          "content": "Two popular meeting transcription services, Otter.ai and Granola, are facing class-action lawsuits over allegations of recording and transcribing people in virtual meetings without consent. The lawsuits raise concerns about privacy and employment risks, especially in California where an all-party consent state means all participants must consent to the recording of a confidential conversation. Employers are advised to set clear policies on when AI notetakers can be used and to require affirmative consent from all participants before recording confidential conversations. The cases also highlight the potential risks of AI meeting notetakers training on sensitive and personally identifiable information, potentially violating biometric privacy laws.",
+          "title": "Mathematical model shows delicate balance in warfare outcomes",
+          "image": "https://images.unsplash.com/photo-1781726766501-40dbff6ec8f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8R3JlZWslMjBIZWxtZXR8ZW58MXwwfHx8MTc5NjY5NTEzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Adelaide, Australia",
+          "time": "Dec 08, 2026",
+          "content": "A team of researchers at Flinders University and Australia's Defence Science and Technology Group developed a mathematical framework to study how military power, resources, and civilian support influence the outcome of warfare. They used Alexander the Great's campaign against the Persian Empire to test their model, finding that demanding too many resources can undermine an army's chances of victory. The study, published in PLOS ONE, reveals that a delicate balance between military power, supplies, and civilian support is crucial for success. Historical examples, such as the siege of Tyre, illustrate how access to resources and cooperation with local populations can shift the balance of power. The researchers emphasize that their approach offers insights into resource competition and strategic decision-making, and demonstrates why short-term decisions may undermine success over time.",
           "theme": "#EBF2FA",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html"
+          "source": "SciTechDaily",
+          "url": "https://scitechdaily.com/what-really-made-alexander-the-great-so-great-mathematicians-offer-a-new-clue-to-a-2300-year-old-military-mystery/"
         },
         {
           "id": "st-2",
@@ -139,25 +139,25 @@
       "cards": [
         {
           "id": "env-1",
-          "title": "WMO declares strongest El Niño since 1950, predicts persistent impacts",
-          "image": "https://images.unsplash.com/photo-1740560516658-5a94b0b715ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8JTQwdGVtcGVyYXR1cmUlMjByZWNvcmR8ZW58MXwwfHx8MTc5NjQ2ODIzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Geneva, Switzerland",
-          "time": "Dec 05, 2026",
-          "content": "The World Meteorological Organization (WMO) has declared that the current El Niño event is the strongest since at least 1950. The organization predicts that El Niño conditions will persist through March 2027, with severe impacts on global temperatures, rainfall, and marine ecosystems. The phenomenon is already linked to extreme weather events such as heatwaves, droughts, floods, and wildfires worldwide. WMO has stated that even after El Niño weakens, it will still affect temperatures, rainfall, and marine ecosystems. UN Secretary-General António Guterres has warned that the event's impacts will be felt well into next year, bringing more extreme heat and shifts in rainfall.",
+          "title": "Snow Leopards' Populations to Decline 10% by 2050: Predictions",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Irbis4.JPG/500px-Irbis4.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+          "place": "Central Asia",
+          "time": "Dec 08, 2026",
+          "content": "Snow leopards are still considered Vulnerable, with their populations predicted to decrease by at least 10% over the next 24 years. Improved survey methods account for higher population estimates, not an actual increase in species numbers. Some countries, such as India, Mongolia, and Uzbekistan, report steady snow leopard populations, while others experience local declines. The threat of free-ranging dogs has become significant in certain areas. Climate change is expected to reduce suitable habitats for snow leopards by 9-30% by 2050.",
           "theme": "#E7F4EF",
           "source": "Down To Earth",
-          "url": "https://www.downtoearth.org.in/climate-change/planetary-pressure-cooker-strongest-el-niño-since-1950-to-drive-extreme-weather-well-into-2027"
+          "url": "https://www.downtoearth.org.in/wildlife-biodiversity/an-estimated-6118-mature-snow-leopards-remain-in-the-wild-population-projected-to-decline-further"
         },
         {
           "id": "env-2",
-          "title": "IPCC Reaches Agreement on 2027 Budget, Clears Way for Climate Reports",
-          "image": "https://images.unsplash.com/photo-1624324378932-68e20f332982?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8Y2xpbWF0ZSUyMGNoYW5nZXxlbnwxfDB8fHwxNzk2NDY4NTExfDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Geneva, Switzerland",
-          "time": "Dec 05, 2026",
-          "content": "The Intergovernmental Panel on Climate Change (IPCC) reached a long-awaited agreement on its 2027 budget and budget approval on December 4 in Geneva. The decision clears the way for the IPCC to work on all planned reports in its seventh assessment cycle, but the publication timetable for the Working Group contributions to the Seventh Assessment Report remains uncertain. The agreement ends months of disagreement among member countries over budget approval and the scope and timing of the reports. According to IPCC chair Jim Skea, the constructive tone of the deliberations among member governments contributed to the consensus on the 2027 budget and the continuation of the IPCC's work. The dispute over the publication schedule of the reports, however, remains unresolved and will be discussed further at the IPCC's next in-person plenary session.",
+          "title": "Rain and Snow Expected in Himalayas, Fog Hits North India Starting December 10",
+          "image": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8JTQwaGltYWxheWFzfGVufDF8MHx8fDE3OTY2OTc1Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "India",
+          "time": "Dec 08, 2026",
+          "content": "A fresh western disturbance is expected to bring rain and snowfall across the Himalayas starting from December 10, according to the India Meteorological Department. In addition, dense fog could disrupt travel across Delhi, Punjab, Haryana, and other northern states, while minimum temperatures in north-western India are likely to drop by 2-4°C until December 8. Meanwhile, a low-pressure system over the Bay of Bengal has intensified into a depression and is expected to bring strong winds over adjoining sea areas. The combination of these weather conditions means that northern India is bracing for another spell of rain, snowfall, and dense fog.",
           "theme": "#E7F4EF",
           "source": "Down To Earth",
-          "url": "https://www.downtoearth.org.in/climate-change/ipcc-breaks-budget-deadlock-but-impasse-over-its-report-timeline-continues"
+          "url": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-fresh-snowfall-forecast-in-himalayas-from-december-10-depression-forms-over-bay-of-bengal"
         },
         {
           "id": "env-3",
@@ -182,36 +182,36 @@
       "cards": [
         {
           "id": "ent-1",
-          "title": "York music students prepare for gig at Fulford Arms",
-          "image": "https://images.unsplash.com/photo-1509566393488-f7eb8dfc1a1f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8JTJCUmVoZWFyc2FsJTIwcm9vbXxlbnwxfDB8fHwxNzk2NTIyNzczfDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "York, UK",
-          "time": "Dec 06, 2026",
-          "content": "The White Rooms, a rehearsal space and recording studio in York, is home to music students from Tang Hall SMART, who work together to perfect their craft. Every Wednesday, the space is filled with students, including Freddie, who is a 19-year-old guitarist, and Laurie, a 16-year-old who creates electronic music. The students are preparing for their upcoming gig at The Fulford Arms in York, where they will take on various roles, from performing to running tech behind the scenes. The experience is designed to help students develop their skills, gain confidence, and open their eyes to the many careers available in the music industry. For Freddie, seeing the audience get involved while he plays is the highest compliment, motivating him to play even better.",
+          "title": "Banksy tributes Michael Caine with London graffiti art",
+          "image": "https://images.pexels.com/photos/3671140/pexels-photo-3671140.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "London, UK",
+          "time": "Dec 08, 2026",
+          "content": "A new Banksy artwork has appeared in central London as a tribute to Sir Michael Caine, who passed away at the age of 93. The graffiti features two security cameras as Caine's eyes and spray-painted lines for his mouth and nose. The artwork was posted on Banksy's Instagram account with the caption 'R.I.P. Michael Caine' and has gained over 250,000 likes within two hours. While some people appreciate the tribute, others have expressed less enthusiasm, with one person saying it's a simple smiley face on a wall. The artwork has appeared on the wall of Gwydyr House, the London headquarters of the Wales Office, and has attracted comments from fans and critics alike.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/ckge3x0j7wjpo"
+          "url": "https://www.bbc.com/news/articles/cqy7r1j3xxrro"
         },
         {
           "id": "ent-2",
-          "title": "Freya Skye Unveils New Single 'Crushed' with Interactive Concert Surprise",
-          "image": "https://images.unsplash.com/photo-1521270095464-30665cd41e6f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8cm9ja3xlbnwxfDB8fHwxNzk2NTIzMDMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Buckinghamshire, UK",
-          "time": "Dec 06, 2026",
-          "content": "Freya Skye, a 17-year-old singer, is known for her interactive concerts where she plays rock, paper, scissors with fans and grants their wishes. However, a recent game led to a surprise performance of her new single, Crushed, which she had been keeping under wraps. Fans quickly stitched the song together online, revealing the song's catchy country-adjacent sound. The song, which is part of her debut album, is about her secret infatuation with a boy who's trouble. Skye's music has gained massive popularity, amassing 3.3 billion streams, and she's been touring relentlessly, gaining new fans. In an interview, she revealed that her debut album will 'shock' her fans and that she's been hiding her own imperfections and mistakes in her songs.",
+          "title": "Selena Gomez films Only Murders in the Building in London",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_%28cropped%29.jpg/500px-Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+          "place": "London, UK",
+          "time": "Dec 08, 2026",
+          "content": "Selena Gomez discussed her experience filming the sixth series of Only Murders in the Building in London, a departure from the show's usual New York setting. The summer of 2026 was the hottest in the UK since 1884, but Gomez enjoyed her first-ever summer in London, exploring Hampstead and experiencing the city's culture, food, and architecture. The show's London-based filming also featured cameos from several British actors, including Olivia Colman, Jim Broadbent, and Jodie Whittaker. The series has been nominated for a sixth time at the Golden Globes and presents a whimsical and diverse version of London, which Gomez found enjoyable to film.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cj4gn0xwxqx9o"
+          "url": "https://www.bbc.com/news/articles/cm174v8q74dqo"
         },
         {
           "id": "ent-3",
-          "title": "BBC Drama 'Dragon Slayers' Tells Story of Sunday Times Editor Sir Harry Evans",
-          "image": "https://images.pexels.com/photos/14091140/pexels-photo-14091140.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "UK",
-          "time": "Dec 06, 2026",
-          "content": "BBC has announced a new six-part drama called Dragon Slayers, based on the life of Sir Harry Evans, a former editor of the Sunday Times. The series, set in the 1970s, follows Evans and his investigative journalists as they broke major stories in UK history, including exposing Kim Philby as a spy and fighting for the rights of Thalidomide victims. Emmy winner Matthew Rhys will star as Evans, with Anjana Vasan joining the cast as a letters editor. The drama will be written by Peter Bowker and is set to be based on research, published accounts, and interviews with those who knew and worked with Sir Harry. No premiere date has been announced yet. Rhys expressed his thrill to be a part of the show, while Evans' widow, Tina Brown, is also excited to see her husband's story come to life on screen.",
+          "title": "Wayne Rooney wins I'm A Celebrity... Get Me Out of Here!",
+          "image": "https://images.unsplash.com/photo-1599925730295-845b879fb8ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8M3x8QXVzdHJhbGlhbiUyMGp1bmdsZXxlbnwxfDB8fHwxNzk2Njk4OTczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Australia",
+          "time": "Dec 08, 2026",
+          "content": "Wayne Rooney, a former footballer, has won the latest series of I'm A Celebrity... Get Me Out of Here! He was crowned the king of the jungle in the Australian show, beating comedian Leigh Francis and presenter Chloe Burrows to the title. This is Rooney's first reality TV title, and he can now add it to his career honors, which include a Champions League and five Premier League winner's medals with Manchester United. His wife Coleen was a runner-up on the show two years ago. The win marks a personal achievement for Rooney, who said he was",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c804w1yykx2ko"
+          "url": "https://www.bbc.com/news/articles/cm8x07r10gd4o"
         }
       ]
     },
