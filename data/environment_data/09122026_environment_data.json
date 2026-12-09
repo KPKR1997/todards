@@ -1,0 +1,67 @@
+[
+    {
+        "id": "env-1",
+        "source": "Down To Earth",
+        "category": "environment",
+        "title": "UN Water Conference opens amid calls to turn funding pledges into action",
+        "date": "2026-12-08T10:43:54.490Z",
+        "content": "UN Water Conference opens in Abu Dhabi amid calls for stronger financial accountability. Experts urge governments to integrate water security into economic and industrial policies. National funding commitments continue to fall short of actual spending needs. Poorer communities face disproportionately high water costs. New financing initiatives aim to expand access to safe water and sanitation. Governments must make water security central to economic planning, industrial strategies and public investment, rather than treating it as a standalone sector, experts have urged as the 2026 United Nations Water Conference opens in Abu Dhabi. With competition for water intensifying across agriculture, energy, industry and emerging technologies such as artificial intelligence (AI), experts have called for greater accountability in delivering affordable water and sanitation services to vulnerable communities. Co-hosted by the United Arab Emirates and Senegal from December 8 to 10, the conference aims to accelerate progress towards Sustainable Development Goal 6 on water and sanitation for all. The scale of the challenge remains considerable. According to 2024 data published by the World Health Organization and UNICEF in 2025 , 2.1 billion people lack safely managed drinking water, 3.4 billion lack safely managed sanitation and 1.7 billion lack basic hygiene services. At a briefing ahead of the conference on December 1, Mariana Mazzucato, professor of economics of innovation and public value at University College London (UCL), said water security must inform economic and industrial decisions, including investments in data centres, lithium extraction and agriculture. Mazzucato, who also co-chairs the Global Commission on the Economics of Water, called for greater transparency in public and private investment, with subsidies, guarantees and partnerships tied to measurable public benefits. A UCL report , published on December 3 by Mazzucato and Lara Merling, highlights gaps between national water commitments and their implementation, drawing on evidence from eight countries. The national Water Compacts reviewed by the researchers made no reference to countries' International Monetary Fund programmes or fiscal frameworks. By mid-2026, Zambia had released just 38.7 per cent of its annual water, sanitation and hygiene budget. Ghana's water ministry had received only 22.7 per cent of its planned funding for 2022–2025 by early 2025. Water and sanitation also accounted for just 1.4 per cent of private finance mobilised through blended finance – which uses development funding to attract private investment – between 2012 and 2017. Muyatwa Sitali, acting chief executive of Sanitation and Water for All, called for greater political leadership and coordination across finance, planning, health and climate ministries. He cited Malawi's national Water Compact, informed partly by lessons from Cyclone Freddy in 2023, which aims to increase access to basic drinking water from 73 per cent to 85 per cent by 2030. Water insecurity is also a question of affordability. Families in informal settlements served by Kenyan community development organisation Shining Hope for Communities (SHOFCO) can spend around a fifth of their household income on water, paying three times the rate charged in wealthier neighbourhoods, according to Katherine Potaski, the organisation's chief advancement officer. In Nairobi's Kibera settlement, residents helped develop Sky Water, an overhead piping system that distributes treated borehole water to around 40,000 people through 53 kiosks run by women. The kiosks sell water at prices around 60 per cent lower than those charged by water cartels. An external evaluation in January 2024 found a 31 per cent reduction in diarrhoeal disease among children under five in families using the kiosks and participating in SHOFCO's hygiene programme. Potaski urged funders to support community engagement, education, maintenance and long-term operating costs alongside infrastructure development. Environmental degradation is also driving up the cost of securing reliable water supplies, said Clare Shakya, global managing director for climate at The Nature Conservancy . Forests, wetlands, rivers and aquifers help store, filter and regulate water, protecting communities against droughts and floods. Shakya called on water utilities and authorities to double the share of infrastructure investment directed towards nature, from an estimated 0.5 per cent to 1 per cent. The conference is expected to feature new financing initiatives. Water.org's Blue Access coalition is set to launch with the aim of mobilising $10 billion in financing and helping 100 million people access safe water and sanitation over five years. Meanwhile, First Abu Dhabi Bank has set a target of mobilising 100 billion UAE dirhams ($27.2 billion) in financing for sustainable water and marine-related activities between 2026 and 2035.",
+        "url": "https://www.downtoearth.org.in/water/un-water-conference-opens-amid-calls-to-turn-funding-pledges-into-action",
+        "rank": 1,
+        "ranking_score": 28.95,
+        "ranking_reason": "The conference is expected to feature new financing initiatives.",
+        "ranking": {
+            "rank": 1,
+            "score": 28.95,
+            "base_score": 28.95,
+            "event_multiplier": 1.0,
+            "severity_multiplier": 1.0,
+            "freshness_multiplier": 1.0,
+            "source_multiplier": 1.0,
+            "source_count": 1,
+            "cluster_size": 1,
+            "analysis": {
+                "everyday_impact": 40,
+                "dont_miss": 0,
+                "human_consequence": 30,
+                "economic_impact": 20,
+                "political_significance": 50,
+                "health_significance": 60,
+                "scientific_significance": 40,
+                "entertainment_significance": 0,
+                "remarkability": 20,
+                "global_reach": 3,
+                "urgency": 20,
+                "severity_tier": 2,
+                "events": {
+                    "major_disaster": false,
+                    "mass_casualties": false,
+                    "pandemic": false,
+                    "election": false,
+                    "major_political_change": false,
+                    "major_economic_event": false,
+                    "major_award": false,
+                    "celebrity_death": false,
+                    "record_breaking": false,
+                    "unprecedented_event": false,
+                    "major_scientific_discovery": false,
+                    "major_technology_event": false
+                },
+                "reason": "The conference is expected to feature new financing initiatives.",
+                "editorial_relevance": 80,
+                "publishable": true,
+                "rejection_reason": "",
+                "public_impact": 20,
+                "public_need_to_know": 30,
+                "public_concern": 20,
+                "technology_significance": 0
+            },
+            "selection_method": "llm_pairwise_top_k",
+            "representative_selection_method": "llm_pairwise_comparison",
+            "final_quality": {
+                "passed": true,
+                "reason": "The article reports a major category-specific development, specifically the UN Water Conference, which aims to accelerate progress towards Sustainable Development Goal 6 on water and sanitation for all. The article provides evidence-based statistics on the scale of the challenge, and expert opinions on the need for greater accountability and integration of water security into economic and industrial policies."
+            }
+        }
+    }
+]

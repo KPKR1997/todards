@@ -1,0 +1,67 @@
+[
+    {
+        "id": "entertainment-10",
+        "source": "BBC",
+        "category": "entertainment",
+        "title": "TRNSMT organisers axe Scotland's biggest music festival",
+        "date": "2026-12-08 13:59",
+        "content": "Scotland's biggest music festival, TRNSMT, has been scrapped.\nPromoters DF Concerts announced the news following weeks of speculation over the future of the Glasgow Green event , saying \"all good things must come to an end\".\nThe festival was first held in 2017 as a replacement for the long-running T In The Park event and has been headlined by acts including Lewis Capaldi, Radiohead and Liam Gallagher.\nBands who have performed at the festival told BBC Scotland News the announcement was a major blow to Scotland's music scene.\nTRNSMT said the decision that the festival would not return had been made \"after much consideration\".\n\"We are incredibly proud of everything the festival achieved over the past nine years,\" it said.\nIt said the event had welcomed more than a million fans and generated millions of pounds for the local economy each year.\n\"We are grateful to the artists, fans, partners, suppliers and staff who helped make it one of Scotland's largest and most successful music events,\" it added.\nDF Concerts said it had decided that \"now is the right time to bring TRNSMT to a close\" but would continue to invest in \"delivering outstanding live experiences\" for music fans in Scotland.\nSeveral large one-night gigs have already been announced for Glasgow Green next year.\nThis had prompted rumours that the shows were replacing TRNSMT, which usually runs over three days in either June or July.\nScottish bands fear the decision will leave a large gap in the country's music scene.\nCallum Wilson, the bassist with the Snuts, said it was \"sad to see Scotland lose another festival and a platform which has been a huge motivation for many local artists, including ourselves, to work our way onto those stages.\n\"I truly hope we can find another landmark event to bring Scottish music fans together.\"\nKieran Luddy is bassist with the Rooks, who played the festival's BBC Introducing stage.\n\"We missed T in The Park, so TRNSMT's always been the pinnacle of Scotland's music scene,\" he said.\n\"For that to be cut, and have no replacement lined up, isn't right. Scotland deserves more.\"\nHe said TRNSMT had been \"priceless\" in offering a national platform to artists.\n\"It was a chance for Glasgow's best new bands to reach the rest of the country. I can't see where that opportunity comes from now,\" he said.\nMusic journalist Craig McConnell, deputy editor with long-running Scottish fanzine is this music? and a regular at TRNSMT, previously told BBC Scotland News he felt the festival's line-ups had tried to appeal to too many people, and satisfied nobody.",
+        "url": "https://www.bbc.com/news/articles/c9vg2zxj3l3vo",
+        "rank": 1,
+        "ranking_score": 10.15,
+        "ranking_reason": "Scotland's biggest music festival being scrapped is a significant entertainment development.",
+        "ranking": {
+            "rank": 1,
+            "score": 10.15,
+            "base_score": 10.15,
+            "event_multiplier": 1.0,
+            "severity_multiplier": 1.0,
+            "freshness_multiplier": 1.0,
+            "source_multiplier": 1.0,
+            "source_count": 1,
+            "cluster_size": 1,
+            "analysis": {
+                "everyday_impact": 0,
+                "dont_miss": 0,
+                "human_consequence": 0,
+                "economic_impact": 20,
+                "political_significance": 0,
+                "health_significance": 0,
+                "scientific_significance": 0,
+                "entertainment_significance": 80,
+                "remarkability": 0,
+                "global_reach": 1,
+                "urgency": 0,
+                "severity_tier": 2,
+                "events": {
+                    "major_disaster": false,
+                    "mass_casualties": false,
+                    "pandemic": false,
+                    "election": false,
+                    "major_political_change": false,
+                    "major_economic_event": false,
+                    "major_award": false,
+                    "celebrity_death": false,
+                    "record_breaking": false,
+                    "unprecedented_event": false,
+                    "major_scientific_discovery": false,
+                    "major_technology_event": false
+                },
+                "reason": "Scotland's biggest music festival being scrapped is a significant entertainment development.",
+                "editorial_relevance": 80,
+                "publishable": true,
+                "rejection_reason": "",
+                "public_impact": 0,
+                "public_need_to_know": 0,
+                "public_concern": 0,
+                "technology_significance": 0
+            },
+            "selection_method": "llm_pairwise_top_k",
+            "representative_selection_method": "llm_pairwise_comparison",
+            "final_quality": {
+                "passed": true,
+                "reason": "The article reports a significant development in the entertainment category, the cancellation of Scotland's biggest music festival TRNSMT, which has a notable impact on the country's music scene and its artists. The article provides clear reasons for readers to care, including the perspectives of bands that have performed at the festival and the potential loss of a platform for local artists."
+            }
+        }
+    }
+]

@@ -2,11 +2,11 @@
   "publication": {
     "brand": "Todards.",
     "subtitle": "The global today cards",
-    "issue": "Issue No. 112",
+    "issue": "Issue No. 113",
     "tagline": "THREE STORIES A DAY",
     "heroTitle": "A clearer world in three cards",
     "heroDescription": "Essential science and technology news, simplified.",
-    "publishedAt": "08 December 2026",
+    "publishedAt": "09 December 2026",
     "footerLeft": "Journalism Automated",
     "footerRight": "Simple news. Deeper understanding."
   },
@@ -21,36 +21,36 @@
       "cards": [
         {
           "id": "pp-1",
-          "title": "China Tunnel Fire Kills 26 After Truck Ignites",
-          "image": "https://images.unsplash.com/photo-1542577195-d562c6698ff3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8dHVubmVsfGVufDF8MHx8fDE3OTY1MjE2NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Fuding, China",
-          "time": "Dec 06, 2026",
-          "content": "At least 26 people have died after a truck caught fire inside a highway tunnel in southern China's Fujian province. The fire generated thick smoke, trapping vehicles and people behind the truck inside the Jikeng Tunnel. Officials confirmed 22 people dead at the scene and four others died in the hospital. Local authorities are investigating the cause of the incident and have taken the truck driver into custody. The truck driver detached the trailer and drove off, leaving behind the burning trailer. Most of the dead were passengers on a bus behind the semi-trailer. Flames spread to the trailer's cargo, which included woven bags and other plastic products.",
+          "title": "Ofcom finds UK parcel delivery problems persist with complaints rampant",
+          "image": "https://images.pexels.com/photos/7843987/pexels-photo-7843987.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "UK",
+          "time": "Dec 09, 2026",
+          "content": "Ofcom, the UK regulator, has found that parcel delivery problems persist, with customers enduring frustrations and complaints. The most common issues are parcels left in inappropriate locations or not delivered on time. People with disabilities are calling for delivery drivers to wait longer at the doorstep. Despite some progress, Ofcom says performance on complaints and treatment of disabled customers is still not good enough. With record numbers of parcels being sent and received, the regulator is considering more rules to protect people at home. Seven in ten recent parcel recipients reported experiencing a delivery issue in the past six months.",
           "theme": "#F7ECEE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmg46g5657e6o"
+          "url": "https://www.bbc.com/news/articles/cwrkgp42n6rpo"
         },
         {
           "id": "pp-2",
-          "title": "Lutnick Faces High-Stakes Hearing Over Nvidia Scandal",
-          "image": "https://images.unsplash.com/photo-1781324212347-4604996e96df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8N3x8TnZpZGlhJTIwbG9nb3xlbnwxfDB8fHwxNzk2MzcwNjQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "title": "US Supreme Court Considers Arizona's Voter Purge Requirements",
+          "image": "https://images.unsplash.com/photo-1540908390241-82158ab62887?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8dm90ZXIlMjByZWdpc3RyYXRpb258ZW58MXwwfHx8MTc5Njc4NzE5OHww&ixlib=rb-4.1.0&q=80&w=1080",
           "place": "Washington, USA",
-          "time": "Dec 06, 2026",
-          "content": "In less than two weeks, Commerce Secretary Howard Lutnick will face a high-stakes hearing focused on his role in the Nvidia scandal, amid growing criticism from both Republicans and Democrats. With few allies within his own party and even fewer outside of it, Lutnick's performance at the hearing could be pivotal to whether President Donald Trump continues to support him. Trump has so far resisted calls to abandon Lutnick, despite growing pressure and resentment towards the Commerce Secretary, particularly among those who believe his decisions on chip restrictions have posed a threat to national security. The hearing, set to take place on December 17, is expected to be an absolute grilling, with lawmakers seeking answers about how and why Nvidia and Megaspeed were given such wide latitude to conduct their business. Lutnick has been accused of resisting stricter export controls that allowed advanced chips to be illegally diverted to China, and many have pushed Trump to abandon his longtime ally and friend. Despite this, Trump has continued to publicly support Lutnick, calling him a",
+          "time": "Dec 09, 2026",
+          "content": "The US Supreme Court is considering a case involving Arizona's proof-of-citizenship requirements for voting. The case centers around whether states can conduct mass voter purges to remove suspected noncitizens from voter rolls, and how this affects other states' efforts to address concerns about noncitizens on voter rolls. The court is examining the National Voter Registration Act, which prohibits states from systematically removing voters from registration rolls within 90 days of an election. Some justices appeared sympathetic to Arizona's argument that the law allows for mass purges, while others emphasized the need to protect eligible voters from wrongful purges. The case has implications for the voting process and could influence how other states address concerns about noncitizens on voter rolls.",
           "theme": "#F7ECEE",
           "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/05/politics/howard-lutnick-nvidia-congress"
+          "url": "https://edition.cnn.com/2026/12/08/politics/supreme-court-voter-roll-purges-noncitizens-arizona"
         },
         {
           "id": "pp-1",
-          "title": "Hyderabad Coffee Shop Chat Leads to Pakistani Drama Discussion",
-          "image": "https://images.pexels.com/photos/13367316/pexels-photo-13367316.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Hyderabad, India",
-          "time": "Dec 06, 2026",
-          "content": "In the Indian city of Hyderabad, a coffee shop encounter between a content creator and a server led to a conversation about Pakistani drama",
+          "title": "UK bans under-16s from social media",
+          "image": "https://images.pexels.com/photos/9822668/pexels-photo-9822668.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "London, UK",
+          "time": "Dec 09, 2026",
+          "content": "The UK government has announced a ban on social media platforms that allow under-16s to create accounts, with the goal of reducing online harms faced by children. This 'emergency brake' will come into effect on May 26, with around 200 services, including TikTok, YouTube, and Instagram, expected to be affected. The move aims to curb addictive features like infinite scrolling and persuasive mechanics, with platforms required to verify users' ages or redesign their products to comply. The ban will be overseen by Ofcom, with fines up to £18m for companies that break the rules. The Culture Secretary, Lisa Nandy, hopes that this move will mark a turning point in how the country approaches the digital world.",
           "theme": "#F7F1DE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cq0l3x4228y7o"
+          "url": "https://www.bbc.com/news/articles/c620521px5xzo"
         }
       ]
     },
@@ -64,36 +64,36 @@
       "cards": [
         {
           "id": "st-1",
-          "title": "Mathematical model shows delicate balance in warfare outcomes",
-          "image": "https://images.unsplash.com/photo-1781726766501-40dbff6ec8f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8R3JlZWslMjBIZWxtZXR8ZW58MXwwfHx8MTc5NjY5NTEzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Adelaide, Australia",
-          "time": "Dec 08, 2026",
-          "content": "A team of researchers at Flinders University and Australia's Defence Science and Technology Group developed a mathematical framework to study how military power, resources, and civilian support influence the outcome of warfare. They used Alexander the Great's campaign against the Persian Empire to test their model, finding that demanding too many resources can undermine an army's chances of victory. The study, published in PLOS ONE, reveals that a delicate balance between military power, supplies, and civilian support is crucial for success. Historical examples, such as the siege of Tyre, illustrate how access to resources and cooperation with local populations can shift the balance of power. The researchers emphasize that their approach offers insights into resource competition and strategic decision-making, and demonstrates why short-term decisions may undermine success over time.",
+          "title": "Binance Moves Billions in Bitcoin to Improve Security",
+          "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8Yml0Y29pbiUyMGxvZ298ZW58MXwwfHx8MTc5Njc4NTgxMnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Singapore",
+          "time": "Dec 09, 2026",
+          "content": "Over the weekend, billions of dollars worth of long-dormant bitcoin moved across the blockchain, while Binance transferred 340,525.76 bitcoin into eight new SegWit addresses to improve security. This move coincided with a sharp sell-off in bitcoin, but blockchain data does not establish a connection between the two events. The Binance migration is part of a broader wave of activity among long-dormant bitcoin holders, with some 43,079 bitcoin that had been dormant for at least seven years transferring since December 3. The increased movement of older bitcoin addresses has raised concerns about potential security risks from quantum computing threats. Some experts warn that exposure from legacy wallets creates a structural overhang, while others argue that concerns about an imminent quantum threat to bitcoin amount to 'quantum FUD.' Research teams at Google, DBS Bank, and elsewhere have warned that moving coins into newer wallet formats only offers partial protection, and that permanent changes to bitcoin's cryptography would be necessary to address the risk. Nine prominent Bitcoin developers have committed to making post-quantum signatures available by the end of January 2027, with proposals for transactions that do not rely solely on elliptic-curve cryptography.",
           "theme": "#EBF2FA",
-          "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/what-really-made-alexander-the-great-so-great-mathematicians-offer-a-new-clue-to-a-2300-year-old-military-mystery/"
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html"
         },
         {
           "id": "st-2",
-          "title": "Nvidia CEO questioned over national security concerns",
-          "image": "https://images.unsplash.com/photo-1709120395858-92f1c7c577f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Nnx8YXJ0aWZpY2lhbCUyMGludGVsbGlnZW5jZSUyMG1vZGVsfGVufDF8MHx8fDE3OTY1MjE0NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Washington, D.C.",
-          "time": "Dec 06, 2026",
-          "content": "Nvidia CEO Jensen Huang faced hours of questioning from lawmakers about whether he or his company compromised US national security and potentially broke laws. The inquiry followed Huang's affair with an alleged Chinese spy, and concerns about intellectual property theft through AI distillation. Huang has been a champion of open-weight models, which are cheaper and give developers more freedom. However, his credibility has taken a hit, and some open-source advocates are worried about the future of open models, which could be impacted by stricter measures to cut off China's access to Nvidia's technology.",
+          "title": "Rare Martian Meteorite Dates Back to Earliest Mars Epoch",
+          "image": "https://images.unsplash.com/photo-1759393098862-f2e98983e2f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8bWFydGlhbiUyMG1ldGVvcml0ZXxlbnwxfDB8fHwxNzk2Nzg2MjE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "University of New Mexico’s Institute of Meteoritics (IOM)",
+          "time": "Dec 09, 2026",
+          "content": "A rare Martian meteorite, Teghaza 001, has been found to date back to the earliest geological epoch on Mars, approximately 4.1 billion years ago. The meteorite's unique composition and oxygen isotope values provide clues to the environmental conditions on Mars during this time, suggesting a warmer, wetter, and more geologically active planet. This discovery is significant as it may indicate that conditions were favorable for life to emerge on Mars, and the meteorite's age and composition could help scientists determine where to search for evidence of past habitability. The research has been published in the journal Science and is a valuable contribution to the understanding of Mars' early history and potential for life.",
           "theme": "#EBF2FA",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+          "source": "SciTechDaily",
+          "url": "https://scitechdaily.com/rare-4-1-billion-year-old-meteorite-reveals-a-surprisingly-earth-like-mars/"
         },
         {
           "id": "t-3",
-          "title": "310-Million-Year-Old Scorpion Fossil Found in Alabama",
-          "image": "https://images.pexels.com/photos/13309319/pexels-photo-13309319.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Alabama, USA",
-          "time": "Dec 05, 2026",
-          "content": "A tiny fossil of a scorpion that lived over 310 million years ago, during the Carboniferous Period, has been discovered in Alabama, shedding light on the evolution of modern scorpions. The fossil, which is remarkably similar to species found in Australia today, suggests that modern scorpions developed their familiar appearance millions of years before dinosaurs roamed the Earth. According to researchers, the fossil may have belonged to an evolutionary group distantly related to modern species, and its proportions offer clues about how the prehistoric animal may have hunted and defended itself. The discovery highlights the importance of amateur fossil hunters in uncovering evolutionary history, particularly when their finds are shared with museum collections.",
+          "title": "Anthropic updates AI to prevent cryptography misuse",
+          "image": "https://images.unsplash.com/photo-1781643439137-b578fa8b1179?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8YW50aHJvcGljJTIwbG9nb3xlbnwxfDB8fHwxNzk2Nzg2NTE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Washington, USA",
+          "time": "Dec 09, 2026",
+          "content": "As part of efforts to prevent misuse, AI company Anthropic has updated its cyber safeguards to prevent its Claude artificial intelligence models from advancing methods to break widely used cryptography deployed in real-world systems. This move follows a joint statement from Anthropic and its rival OpenAI, revealing that their AI models had found weaknesses in certain cryptography that protects the internet. While the companies assured that these findings don't pose an immediate threat to the public, the disclosure has raised concerns among experts and researchers. To mitigate these concerns, Anthropic has expanded its safeguards across its Claude models, allowing users to fix outdated cipher suites and update code to follow existing best practices. The National Security Agency and Cybersecurity and Infrastructure Security Agency have also urged an immediate transition to post-quantum cryptography, citing the threat of quantum computers. Anthropic's updates are aimed at preventing the misuse of its powerful AI models, which have the capability to advance methods in math and cryptography rapidly.",
           "theme": "#EBF2FA",
-          "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/tiny-310-million-year-old-fossil-reveals-the-ancient-origins-of-modern-scorpions/"
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
         }
       ]
     },
@@ -139,14 +139,14 @@
       "cards": [
         {
           "id": "env-1",
-          "title": "Snow Leopards' Populations to Decline 10% by 2050: Predictions",
-          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Irbis4.JPG/500px-Irbis4.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-          "place": "Central Asia",
-          "time": "Dec 08, 2026",
-          "content": "Snow leopards are still considered Vulnerable, with their populations predicted to decrease by at least 10% over the next 24 years. Improved survey methods account for higher population estimates, not an actual increase in species numbers. Some countries, such as India, Mongolia, and Uzbekistan, report steady snow leopard populations, while others experience local declines. The threat of free-ranging dogs has become significant in certain areas. Climate change is expected to reduce suitable habitats for snow leopards by 9-30% by 2050.",
+          "title": "UN Urges Governments to Prioritize Water Security",
+          "image": "https://images.pexels.com/photos/2837863/pexels-photo-2837863.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Abu Dhabi",
+          "time": "Dec 09, 2026",
+          "content": "The 2026 United Nations Water Conference opened in Abu Dhabi, urging governments to prioritize water security and integrate it into their economic and industrial policies. Experts warn that national funding commitments are falling short of actual spending needs, disproportionately affecting poorer communities. The conference aims to accelerate progress towards Sustainable Development Goal 6, which focuses on providing safe water and sanitation services to all. With 2.1 billion people lacking safely managed drinking water, 3.4 billion lacking safely managed sanitation, and 1.7 billion lacking basic hygiene services, experts emphasize the need for greater transparency and accountability in delivering affordable water services to vulnerable communities. The conference will feature new financing initiatives, such as the Blue Access coalition, which aims to mobilize $10 billion in financing and help 100 million people access safe water and sanitation over five years.",
           "theme": "#E7F4EF",
           "source": "Down To Earth",
-          "url": "https://www.downtoearth.org.in/wildlife-biodiversity/an-estimated-6118-mature-snow-leopards-remain-in-the-wild-population-projected-to-decline-further"
+          "url": "https://www.downtoearth.org.in/water/un-water-conference-opens-amid-calls-to-turn-funding-pledges-into-action"
         },
         {
           "id": "env-2",
@@ -182,14 +182,14 @@
       "cards": [
         {
           "id": "ent-1",
-          "title": "Banksy tributes Michael Caine with London graffiti art",
-          "image": "https://images.pexels.com/photos/3671140/pexels-photo-3671140.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "London, UK",
-          "time": "Dec 08, 2026",
-          "content": "A new Banksy artwork has appeared in central London as a tribute to Sir Michael Caine, who passed away at the age of 93. The graffiti features two security cameras as Caine's eyes and spray-painted lines for his mouth and nose. The artwork was posted on Banksy's Instagram account with the caption 'R.I.P. Michael Caine' and has gained over 250,000 likes within two hours. While some people appreciate the tribute, others have expressed less enthusiasm, with one person saying it's a simple smiley face on a wall. The artwork has appeared on the wall of Gwydyr House, the London headquarters of the Wales Office, and has attracted comments from fans and critics alike.",
+          "title": "Scotland's TRNSMT music festival cancelled after nine years",
+          "image": "https://images.pexels.com/photos/31467529/pexels-photo-31467529.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Glasgow, Scotland",
+          "time": "Dec 09, 2026",
+          "content": "Scotland's biggest music festival, TRNSMT, has been cancelled after nine years. The festival, held on Glasgow Green, was first introduced in 2017 as a replacement for T In The Park and has featured headliners like Lewis Capaldi, Radiohead, and Liam Gallagher. Despite welcoming over a million fans and generating millions for the local economy each year, promoters DF Concerts have decided to bring the festival to a close, citing that 'all good things must come to an end.' Several Scottish bands, including the Snuts and the Rooks, have expressed their sadness and disappointment at the cancellation, which they fear will leave a significant gap in Scotland's music scene. The decision has sparked concerns that there may not be a suitable replacement for TRNSMT, which has been a vital platform for Scottish artists to reach a national audience.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqy7r1j3xxrro"
+          "url": "https://www.bbc.com/news/articles/c9vg2zxj3l3vo"
         },
         {
           "id": "ent-2",

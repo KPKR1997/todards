@@ -1,0 +1,228 @@
+{
+    "date": "09122026",
+    "timestamp": "2026-12-09T09:19:39.248535",
+    "duration_seconds": 10118.08,
+    "stages_duration_seconds": {
+        "scrape": 6018.2,
+        "guardrails": 378.18,
+        "deduplication": 11.81,
+        "category_validation": 292.05,
+        "ranking": 397.45,
+        "processing": 3020.32,
+        "assembly": 0.0
+    },
+    "volume": {
+        "scraped_by_category": {
+            "Health": 0,
+            "Tech": 23,
+            "People": 54,
+            "Environment": 3,
+            "Economy": 10,
+            "Entertainment": 21
+        },
+        "total_scraped": 111,
+        "guardrail_passed": 111,
+        "guardrail_rejected": 0,
+        "dedup_removed": 0,
+        "category_reassignments": 0,
+        "final_articles": 8,
+        "final_categories": 4
+    },
+    "guardrail_rejections": [],
+    "article_safety": {
+        "files_seen": 5,
+        "articles_seen": 111,
+        "classified_safe": 76,
+        "classified_unsafe": 35,
+        "unsafe_removed": 0,
+        "unsafe_would_remove": 35,
+        "unclassified": 0,
+        "unclassified_retained": 0,
+        "model_errors": 0,
+        "file_errors": 0,
+        "dry_run": true
+    },
+    "deduplication": {},
+    "category_validation": {
+        "status": "completed",
+        "total_checked": 102,
+        "rejected_count": 23,
+        "rejected_articles": [
+            {
+                "title": "",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the financial aspects of Marvell's planned acquisition of Lumentum, including the potential boost to long-term earnings and the expected closure of the deal."
+            },
+            {
+                "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article focuses on the partnership between Amazon and Kai Cenat, a popular streamer, and discusses its implications for the entertainment industry, which is more relevant to the 'people' category than 'science and technology'."
+            },
+            {
+                "title": "",
+                "from": "science and technology",
+                "detected_category": "health",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the association between unhealthy eating habits and academic performance in young people, which falls under the category of 'health'."
+            },
+            {
+                "title": "Britain’s lost rainforests could be a weapon against floods",
+                "from": "science and technology",
+                "detected_category": "earth and environment",
+                "confidence": 0.9,
+                "reason": "The article discusses the potential of restoring temperate rainforests to mitigate flooding, which is a clear connection to the earth and environment category."
+            },
+            {
+                "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.9,
+                "reason": "The article discusses the potential harm caused by using AI chatbots for health advice, and the role they played in two young men's deaths, which falls under the category of health."
+            },
+            {
+                "title": "World on borrowed time with AI safety, Microsoft warns",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the risks and potential harms posed by AI, which is a scientific and technological issue rather than a people-related one."
+            },
+            {
+                "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.8,
+                "reason": "The article discusses the potential harm of relying on AI for medical advice and the consequences of this for individuals' health, making it more relevant to the 'health' category than 'people'."
+            },
+            {
+                "title": "Louise Minchin says she had toe amputations after Arctic challenge",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 1.0,
+                "reason": "The article primarily discusses Louise Minchin's health experience with frostbite and subsequent toe amputations, which is a specific medical development that is more relevant to the 'health' category than the current 'people' category."
+            },
+            {
+                "title": "World on borrowed time with AI safety, Microsoft warns",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the potential risks and dangers of AI, which is a scientific and technological concern rather than a people-related issue."
+            },
+            {
+                "title": "Moment French billionaire is slapped in the face as he arrives at court",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the personal life of a wealthy individual, Vincent Bolloré, and his trial, which is more relevant to the 'people' category than 'economy and business'."
+            },
+            {
+                "title": "A new JonBenét Ramsey series arrives at a major milestone. Why has the case endured?",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses the JonBenét Ramsey case and its enduring popularity, exploring its cultural significance and the media's fascination with the story, which falls under the 'people' category."
+            },
+            {
+                "title": "How Declan Rice became a modern-day Arsenal legend",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the personal story and experiences of Declan Rice, an English footballer, rather than being about the entertainment industry or a specific form of entertainment."
+            },
+            {
+                "title": "Louise Minchin says she had toe amputations after Arctic challenge",
+                "from": "entertainment",
+                "detected_category": "health",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses Louise Minchin's health experience and the medical treatment she received after suffering frostbite, making it more relevant to the 'health' category than 'entertainment'."
+            },
+            {
+                "title": "Louise Minchin says she had toe amputations after Arctic challenge",
+                "from": "entertainment",
+                "detected_category": "health",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses Louise Minchin's medical condition and treatment, which is a specific news development, rather than being a entertainment news piece."
+            },
+            {
+                "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the life and work of Frank Miller, a well-known comic book writer and artist, which makes it relevant to the 'people' category."
+            },
+            {
+                "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the life and career of Frank Miller, a renowned cartoonist and comic book writer, which falls under the 'people' category."
+            },
+            {
+                "title": "Lauren Laverne to step down as Desert Island Discs host",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily about Lauren Laverne, the host of Desert Island Discs, and her decision to step down from the show, which is a significant personal and professional development."
+            },
+            {
+                "title": "Lauren Laverne to step down as Desert Island Discs host",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article is primarily about Lauren Laverne's career and personal life, which falls under the 'people' category."
+            },
+            {
+                "title": "Household levy being considered for BBC funding, minister confirms",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses a government decision and potential policy changes, which is a people-related topic."
+            },
+            {
+                "title": "Household levy being considered for BBC funding, minister confirms",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article discusses government plans and funding options for the BBC, which is a topic of interest for politicians and the public, and falls under the 'people' category."
+            },
+            {
+                "title": "MPs approve £450m towards Universal UK construction",
+                "from": "entertainment",
+                "detected_category": "economy and business",
+                "confidence": 0.9,
+                "reason": "The article primarily reports on the government's financial investment in the Universal UK theme park, highlighting its economic benefits and job creation, making it more relevant to the 'economy and business' category."
+            },
+            {
+                "title": "UB40 mourns 'beautiful soul' Lesley Travers",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about the personal life and death of Lesley Travers, wife of a founding member of the reggae group UB40, making it more relevant to the 'people' category."
+            },
+            {
+                "title": "James Bay remembers busking on Brighton streets",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily about James Bay's personal journey and experiences, including his early days busking in Brighton, which falls under the 'people' category."
+            }
+        ]
+    },
+    "llm_performance": {
+        "total_calls": 324,
+        "total_failures": 0,
+        "total_time_seconds": 556.44,
+        "prompt_tokens": 428410,
+        "response_tokens": 8392,
+        "total_tokens": 436802,
+        "usage_responses": 324,
+        "prompt_eval_seconds": 102.283,
+        "generation_seconds": 188.495,
+        "load_seconds": 32.848,
+        "server_total_seconds": 360.271,
+        "avg_response_time": 1.72
+    }
+}
