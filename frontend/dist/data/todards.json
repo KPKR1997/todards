@@ -2,11 +2,11 @@
   "publication": {
     "brand": "Todards.",
     "subtitle": "The global today cards",
-    "issue": "Issue No. 113",
+    "issue": "Issue No. 114",
     "tagline": "THREE STORIES A DAY",
     "heroTitle": "A clearer world in three cards",
     "heroDescription": "Essential science and technology news, simplified.",
-    "publishedAt": "09 December 2026",
+    "publishedAt": "10 December 2026",
     "footerLeft": "Journalism Automated",
     "footerRight": "Simple news. Deeper understanding."
   },
@@ -21,36 +21,36 @@
       "cards": [
         {
           "id": "pp-1",
-          "title": "Ofcom finds UK parcel delivery problems persist with complaints rampant",
-          "image": "https://images.pexels.com/photos/7843987/pexels-photo-7843987.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "UK",
-          "time": "Dec 09, 2026",
-          "content": "Ofcom, the UK regulator, has found that parcel delivery problems persist, with customers enduring frustrations and complaints. The most common issues are parcels left in inappropriate locations or not delivered on time. People with disabilities are calling for delivery drivers to wait longer at the doorstep. Despite some progress, Ofcom says performance on complaints and treatment of disabled customers is still not good enough. With record numbers of parcels being sent and received, the regulator is considering more rules to protect people at home. Seven in ten recent parcel recipients reported experiencing a delivery issue in the past six months.",
+          "title": "ICE struggles to track misconduct allegations: watchdog report",
+          "image": "https://images.unsplash.com/photo-1741281843991-05a190e31057?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8RmVkZXJhbCUyMEFnZW5jeXxlbnwxfDB8fHwxNzk2ODc0MTE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "San Antonio, Texas",
+          "time": "Dec 10, 2026",
+          "content": "Immigration and Customs Enforcement's Office of Professional Responsibility struggled to track misconduct allegations over the last year, according to a federal watchdog report. The report found that the office, which investigates wrongdoing and policy violations, didn't maintain complete or reliable data on allegations from August 2025 to May 2026. The office used an email inbox to receive and review an estimated 30,000 emails related to excessive use-of-force and other misconduct concerns, a significant increase from previous years. The report highlighted concerns about the use of the same email inbox to receive, retain and track allegations, with an ICE official describing it as a '1980s approach to a 2026 problem.' The inspector general recommended that ICE develop procedures for its revised allegation intake process and formally document allegations received and rationales on whether to pursue investigations.",
           "theme": "#F7ECEE",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cwrkgp42n6rpo"
+          "source": "CNN",
+          "url": "https://edition.cnn.com/2026/12/09/politics/ice-struggled-track-misconduct-allegations-watchdog-report"
         },
         {
           "id": "pp-2",
-          "title": "US Supreme Court Considers Arizona's Voter Purge Requirements",
-          "image": "https://images.unsplash.com/photo-1540908390241-82158ab62887?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8dm90ZXIlMjByZWdpc3RyYXRpb258ZW58MXwwfHx8MTc5Njc4NzE5OHww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Washington, USA",
-          "time": "Dec 09, 2026",
-          "content": "The US Supreme Court is considering a case involving Arizona's proof-of-citizenship requirements for voting. The case centers around whether states can conduct mass voter purges to remove suspected noncitizens from voter rolls, and how this affects other states' efforts to address concerns about noncitizens on voter rolls. The court is examining the National Voter Registration Act, which prohibits states from systematically removing voters from registration rolls within 90 days of an election. Some justices appeared sympathetic to Arizona's argument that the law allows for mass purges, while others emphasized the need to protect eligible voters from wrongful purges. The case has implications for the voting process and could influence how other states address concerns about noncitizens on voter rolls.",
+          "title": "Biden Presidential Center Faces Controversy Over Wilmington Location",
+          "image": "https://images.unsplash.com/photo-1719947691028-0be6e2dccddd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8JTI0QmlkZW4lMjBQcmVzaWRlbnRpYWwlMjBDZW50ZXJ8ZW58MXwwfHx8MTc5Njg3NDI1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Wilmington, USA",
+          "time": "Dec 10, 2026",
+          "content": "A proposal to locate the Biden Presidential Center in the Wilmington Public Library in Delaware is facing controversy, with the library board asking the Biden Foundation to consider another site. The library board expressed concerns about the impact on existing services and the timeline for the project. The Biden Foundation has pledged to keep the center open to community use, but the library board wants to preserve the building in its current form. The decision on the location faces final approval from the Delaware Legislature, which oversees the historic building. The Biden Presidential Center is a key part of the foundation's efforts to burnish Biden's legacy.",
           "theme": "#F7ECEE",
           "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/08/politics/supreme-court-voter-roll-purges-noncitizens-arizona"
+          "url": "https://edition.cnn.com/2026/12/09/politics/biden-presidential-library-wilmington-controversy"
         },
         {
           "id": "pp-1",
-          "title": "UK bans under-16s from social media",
-          "image": "https://images.pexels.com/photos/9822668/pexels-photo-9822668.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "London, UK",
-          "time": "Dec 09, 2026",
-          "content": "The UK government has announced a ban on social media platforms that allow under-16s to create accounts, with the goal of reducing online harms faced by children. This 'emergency brake' will come into effect on May 26, with around 200 services, including TikTok, YouTube, and Instagram, expected to be affected. The move aims to curb addictive features like infinite scrolling and persuasive mechanics, with platforms required to verify users' ages or redesign their products to comply. The ban will be overseen by Ofcom, with fines up to £18m for companies that break the rules. The Culture Secretary, Lisa Nandy, hopes that this move will mark a turning point in how the country approaches the digital world.",
+          "title": "US Court Supports Trump's Deportation Policy Amid Human Rights Concerns",
+          "image": "https://images.unsplash.com/photo-1576078361289-d7c4da40e7cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8ZGVwb3J0YXRpb258ZW58MXwwfHx8MTc5Njg3NDQyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Washington, USA",
+          "time": "Dec 10, 2026",
+          "content": "A US Supreme Court conservative majority indicated support for President Donald Trump's deportation policy, which sends migrants to countries with questionable human rights records. The court seemed open to allowing the policy to continue, but raised concerns about the administration providing only 24 hours' notice to migrants before deportation. Some justices worried about federal courts making determinations on migrant claims of fear of torture, while others questioned the lack of transparency in the administration's policy. The court's three-justice liberal wing expressed deep concerns with the idea of giving migrants scant notice before deportation. An estimated 28,000 migrants have already been removed under the policy, with some sent to countries like Cameroon, the Democratic Republic of Congo, and South Sudan. A decision is expected by summer.",
           "theme": "#F7F1DE",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c620521px5xzo"
+          "source": "CNN",
+          "url": "https://edition.cnn.com/2026/12/09/politics/supreme-court-arguments-immigration-third-country-deportations-takeaways"
         }
       ]
     },
@@ -64,36 +64,36 @@
       "cards": [
         {
           "id": "st-1",
-          "title": "Binance Moves Billions in Bitcoin to Improve Security",
-          "image": "https://images.unsplash.com/photo-1609554496796-c345a5335ceb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8Yml0Y29pbiUyMGxvZ298ZW58MXwwfHx8MTc5Njc4NTgxMnww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Singapore",
-          "time": "Dec 09, 2026",
-          "content": "Over the weekend, billions of dollars worth of long-dormant bitcoin moved across the blockchain, while Binance transferred 340,525.76 bitcoin into eight new SegWit addresses to improve security. This move coincided with a sharp sell-off in bitcoin, but blockchain data does not establish a connection between the two events. The Binance migration is part of a broader wave of activity among long-dormant bitcoin holders, with some 43,079 bitcoin that had been dormant for at least seven years transferring since December 3. The increased movement of older bitcoin addresses has raised concerns about potential security risks from quantum computing threats. Some experts warn that exposure from legacy wallets creates a structural overhang, while others argue that concerns about an imminent quantum threat to bitcoin amount to 'quantum FUD.' Research teams at Google, DBS Bank, and elsewhere have warned that moving coins into newer wallet formats only offers partial protection, and that permanent changes to bitcoin's cryptography would be necessary to address the risk. Nine prominent Bitcoin developers have committed to making post-quantum signatures available by the end of January 2027, with proposals for transactions that do not rely solely on elliptic-curve cryptography.",
+          "title": "Butterfly-Inspired Device Detects Airborne Viruses with High Sensitivity",
+          "image": "https://images.unsplash.com/photo-1595967444215-4901e8436909?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8YnV0dGVyZmx5JTIwcHJvYm9zY2lzfGVufDF8MHx8fDE3OTY4NzMzMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Beijing, China",
+          "time": "Dec 10, 2026",
+          "content": "A new device, inspired by the way butterflies drink, can detect airborne viruses and pollutants with high sensitivity and at a low cost. The device, called Film-Rupture Actuated Capillary Enrichment (FACE), works by trapping a thin liquid film at the center of a coiled structure, which bursts and releases stored surface energy to drive the liquid into a detection zone. FACE is capable of detecting airborne viruses 100 times more sensitively than conventional methods, and could be used for respiratory disease screening, environmental monitoring, and agricultural safety, among other applications.",
           "theme": "#EBF2FA",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html"
+          "source": "SciTechDaily",
+          "url": "https://scitechdaily.com/this-12-cent-butterfly-inspired-device-detects-viral-proteins-with-stunning-sensitivity/"
         },
         {
           "id": "st-2",
-          "title": "Rare Martian Meteorite Dates Back to Earliest Mars Epoch",
-          "image": "https://images.unsplash.com/photo-1759393098862-f2e98983e2f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8bWFydGlhbiUyMG1ldGVvcml0ZXxlbnwxfDB8fHwxNzk2Nzg2MjE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "University of New Mexico’s Institute of Meteoritics (IOM)",
-          "time": "Dec 09, 2026",
-          "content": "A rare Martian meteorite, Teghaza 001, has been found to date back to the earliest geological epoch on Mars, approximately 4.1 billion years ago. The meteorite's unique composition and oxygen isotope values provide clues to the environmental conditions on Mars during this time, suggesting a warmer, wetter, and more geologically active planet. This discovery is significant as it may indicate that conditions were favorable for life to emerge on Mars, and the meteorite's age and composition could help scientists determine where to search for evidence of past habitability. The research has been published in the journal Science and is a valuable contribution to the understanding of Mars' early history and potential for life.",
+          "title": "Lower Schizophrenia Risk Linked to Neanderthal Gene Variant, Study Shows",
+          "image": "https://images.unsplash.com/photo-1711409645921-ef3db0501f96?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8YW5jaWVudCUyMGJyYWlufGVufDF8MHx8fDE3OTY4NzM0ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Germany",
+          "time": "Dec 10, 2026",
+          "content": "a new study has found that people who carry a Neanderthal gene variant may have a lower risk of developing schizophrenia, as well as a smaller occipital lobe. The gene, called DAAM1, is involved in early brain development and brain anatomy, and the study suggests that it may have been passed down from our ancient human ancestors. The researchers found that people who carry two copies of the variant are 10% less likely to develop schizophrenia. This is an exciting discovery, especially given that the variant is not associated with a reduction in cognitive ability. The study's findings also highlight the significance of Neanderthal DNA in our genetic makeup, and how it can influence our brain function and anatomy.",
           "theme": "#EBF2FA",
-          "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/rare-4-1-billion-year-old-meteorite-reveals-a-surprisingly-earth-like-mars/"
+          "source": "CNN",
+          "url": "https://edition.cnn.com/2026/12/09/science/neanderthal-gene-schizophrenia-protection"
         },
         {
           "id": "t-3",
-          "title": "Anthropic updates AI to prevent cryptography misuse",
-          "image": "https://images.unsplash.com/photo-1781643439137-b578fa8b1179?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8YW50aHJvcGljJTIwbG9nb3xlbnwxfDB8fHwxNzk2Nzg2NTE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Washington, USA",
-          "time": "Dec 09, 2026",
-          "content": "As part of efforts to prevent misuse, AI company Anthropic has updated its cyber safeguards to prevent its Claude artificial intelligence models from advancing methods to break widely used cryptography deployed in real-world systems. This move follows a joint statement from Anthropic and its rival OpenAI, revealing that their AI models had found weaknesses in certain cryptography that protects the internet. While the companies assured that these findings don't pose an immediate threat to the public, the disclosure has raised concerns among experts and researchers. To mitigate these concerns, Anthropic has expanded its safeguards across its Claude models, allowing users to fix outdated cipher suites and update code to follow existing best practices. The National Security Agency and Cybersecurity and Infrastructure Security Agency have also urged an immediate transition to post-quantum cryptography, citing the threat of quantum computers. Anthropic's updates are aimed at preventing the misuse of its powerful AI models, which have the capability to advance methods in math and cryptography rapidly.",
+          "title": "Global cyberattacks target businesses and wealthy households",
+          "image": "https://images.unsplash.com/photo-1592495989226-03f88104f8cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8SGlnaCUyME5ldCUyMFdvcnRofGVufDF8MHx8fDE3OTY4NzM3NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Global",
+          "time": "Dec 10, 2026",
+          "content": "Cyberattacks have caused disruptions worldwide, affecting businesses, including the initial public offering of a Japanese software firm, port operations in South Africa, and production at a South Korean battery manufacturer. Artificial intelligence is making it easier for hackers to launch attacks, targeting wealthy households that often lack basic device security and insurance. Many wealthy households haven't taken steps to protect themselves against familiar cyber risks, with reasons ranging from lack of time to assuming an employee or IT specialist has handled it. In the United States, there were over 1 million complaints to the Internet Crime Complaint Center last year, with losses exceeding $21 billion. Elderly individuals are particularly vulnerable, with losses from elder fraud reaching $7.7 billion. As AI advances, cyberattacks are expected to become even more sophisticated, with the potential for significant losses.",
           "theme": "#EBF2FA",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+          "url": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html"
         }
       ]
     },
@@ -139,25 +139,25 @@
       "cards": [
         {
           "id": "env-1",
-          "title": "UN Urges Governments to Prioritize Water Security",
-          "image": "https://images.pexels.com/photos/2837863/pexels-photo-2837863.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Abu Dhabi",
-          "time": "Dec 09, 2026",
-          "content": "The 2026 United Nations Water Conference opened in Abu Dhabi, urging governments to prioritize water security and integrate it into their economic and industrial policies. Experts warn that national funding commitments are falling short of actual spending needs, disproportionately affecting poorer communities. The conference aims to accelerate progress towards Sustainable Development Goal 6, which focuses on providing safe water and sanitation services to all. With 2.1 billion people lacking safely managed drinking water, 3.4 billion lacking safely managed sanitation, and 1.7 billion lacking basic hygiene services, experts emphasize the need for greater transparency and accountability in delivering affordable water services to vulnerable communities. The conference will feature new financing initiatives, such as the Blue Access coalition, which aims to mobilize $10 billion in financing and help 100 million people access safe water and sanitation over five years.",
+          "title": "Global Droughts Intensify, Threatening Food Supplies",
+          "image": "https://images.unsplash.com/photo-1649058840558-2f45b29330a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8ZHJvdWdodCUyMG1hcHxlbnwxfDB8fHwxNzk2ODc0NTc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Kongju, South Korea",
+          "time": "Dec 10, 2026",
+          "content": "Severe droughts have been increasingly striking multiple parts of the world simultaneously, threatening food supplies and driving up prices, according to new research. Since 2000, distant regions have experienced more synchronized climate extremes, with 51% of droughts associated with simultaneous droughts in other climatically connected regions. The study found that these events affected 72% of the world's climate regions and identified four distinct groups of regions particularly susceptible to simultaneous drought. As global drought patterns strengthened, researchers identified a major shift in drought behavior, with the annual number of days affected by severe and extreme global droughts increasing by 5.6 and 4.6 days per year, respectively. The researchers emphasized the need for international cooperation to mitigate the impacts of global droughts, which could intensify competition for shared natural resources and reduce the ability of neighboring countries to compensate for agricultural losses through trade.",
           "theme": "#E7F4EF",
-          "source": "Down To Earth",
-          "url": "https://www.downtoearth.org.in/water/un-water-conference-opens-amid-calls-to-turn-funding-pledges-into-action"
+          "source": "SciTechDaily",
+          "url": "https://scitechdaily.com/global-droughts-are-becoming-dangerously-synchronized-scientists-warn/"
         },
         {
           "id": "env-2",
-          "title": "Rain and Snow Expected in Himalayas, Fog Hits North India Starting December 10",
-          "image": "https://images.unsplash.com/photo-1454496522488-7a8e488e8606?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8JTQwaGltYWxheWFzfGVufDF8MHx8fDE3OTY2OTc1Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "India",
-          "time": "Dec 08, 2026",
-          "content": "A fresh western disturbance is expected to bring rain and snowfall across the Himalayas starting from December 10, according to the India Meteorological Department. In addition, dense fog could disrupt travel across Delhi, Punjab, Haryana, and other northern states, while minimum temperatures in north-western India are likely to drop by 2-4°C until December 8. Meanwhile, a low-pressure system over the Bay of Bengal has intensified into a depression and is expected to bring strong winds over adjoining sea areas. The combination of these weather conditions means that northern India is bracing for another spell of rain, snowfall, and dense fog.",
+          "title": "Companies with ambitious climate targets have higher market valuations",
+          "image": "https://images.pexels.com/photos/7567223/pexels-photo-7567223.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Global",
+          "time": "Dec 10, 2026",
+          "content": "Financial markets don't automatically reward companies that make climate commitments. Research shows that most climate efforts have no impact on a company's market value, but the level of ambition in greenhouse gas emission reduction targets does matter. Companies with modest targets tend to have lower market valuations, while those with the most ambitious targets have higher valuations. To drive progress, it's not just about stock market signals, but also about credible, measurable, and comparable commitments, as well as common disclosure rules.",
           "theme": "#E7F4EF",
           "source": "Down To Earth",
-          "url": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-fresh-snowfall-forecast-in-himalayas-from-december-10-depression-forms-over-bay-of-bengal"
+          "url": "https://www.downtoearth.org.in/climate-change/climate-management-practices-why-financial-markets-practically-never-reward-them"
         },
         {
           "id": "env-3",
@@ -182,14 +182,14 @@
       "cards": [
         {
           "id": "ent-1",
-          "title": "Scotland's TRNSMT music festival cancelled after nine years",
-          "image": "https://images.pexels.com/photos/31467529/pexels-photo-31467529.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Glasgow, Scotland",
-          "time": "Dec 09, 2026",
-          "content": "Scotland's biggest music festival, TRNSMT, has been cancelled after nine years. The festival, held on Glasgow Green, was first introduced in 2017 as a replacement for T In The Park and has featured headliners like Lewis Capaldi, Radiohead, and Liam Gallagher. Despite welcoming over a million fans and generating millions for the local economy each year, promoters DF Concerts have decided to bring the festival to a close, citing that 'all good things must come to an end.' Several Scottish bands, including the Snuts and the Rooks, have expressed their sadness and disappointment at the cancellation, which they fear will leave a significant gap in Scotland's music scene. The decision has sparked concerns that there may not be a suitable replacement for TRNSMT, which has been a vital platform for Scottish artists to reach a national audience.",
+          "title": "Dune Trilogy Concludes with Visually Stunning Film Flaws",
+          "image": "https://images.unsplash.com/photo-1563804951831-49844db19644?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8QmF0dGxlJTIwc2NlbmV8ZW58MXwwfHx8MTc5Njg3NTYxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Arrakis",
+          "time": "Dec 10, 2026",
+          "content": "Denis Villeneuve's Dune: Part Three concludes the sci-fi trilogy with a visually stunning and monumental film, featuring vast and extravagantly detailed settings. However, the storytelling falters as the film's protagonist, Paul Atreides, transforms from a villain into a traditional hero, making it difficult for audiences to empathize with his character. The film's themes of religious extremism and unlimited power are lost in a chaotic and predictable adventure yarn, ultimately resulting in a superficial and shallow conclusion.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c9vg2zxj3l3vo"
+          "url": "https://www.bbc.com/culture/article/20261209-dune-part-three-review"
         },
         {
           "id": "ent-2",
@@ -225,36 +225,36 @@
       "cards": [
         {
           "id": "eb-3",
-          "title": "US Senators Investigate Trump Admin's Venezuela Oil Deal",
-          "image": "https://images.pexels.com/photos/32386654/pexels-photo-32386654.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Texas",
-          "time": "Dec 05, 2026",
-          "content": "Six Democratic Senators, including Elizabeth Warren, Richard Blumenthal, and Adam Schiff, are demanding answers from top Trump administration officials about a deal that allowed 1 million barrels of Venezuelan oil to be delivered to Texas just before the midterm elections. The senators want to know more about the financial arrangement, which was initially reported as a free 'gift' to US taxpayers, but was later revealed to involve a complex deal where the US government would pay more for subsequent oil shipments. The senators are questioning the legality and potential corruption surrounding the deal, which involves a company owned by a controversial international businessman with ties to the Trump administration.",
+          "title": "Nvidia Files Quarterly Report, Reveals CEO Salary Cut to $1",
+          "image": "https://images.unsplash.com/photo-1794806610551-33ce076bd23f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MTB8fE52aWRpYSUyMGxvZ298ZW58MXwwfHx8MTc5Njg3NDg1OXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Taiwan, country",
+          "time": "Dec 10, 2026",
+          "content": "Nvidia filed its delayed quarterly financial report, revealing CEO Jensen Huang's annual salary was reduced to $1. The company initially delayed the filing to review internal controls and compliance with US laws, particularly regarding Huang's relationships and shipments to Taiwan. Investors are concerned about potential legal issues and reputational damage. The report highlights several investor lawsuits, including accusations of breaching fiduciary duty, and potential fines related to export control compliance. Nvidia's revenue from Taiwan accounts for 26% of its revenue, and the company is being investigated by multiple authorities. The filing's submission removed a near-term overhang, but underlying concerns remain.",
           "theme": "#F7ECEE",
           "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/04/business/venezuelan-oil-trump-investigation"
+          "url": "https://edition.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang"
         },
         {
           "id": "eb-2",
-          "title": "US Stock Exchanges to Open Around the Clock, Five Days a Week",
-          "image": "https://images.pexels.com/photos/30915372/pexels-photo-30915372.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "USA",
-          "time": "Dec 05, 2026",
-          "content": "The US stock exchanges, including the Nasdaq, will start operating around the clock, five days a week, this Sunday. The change is expected to meet international demand, increase liquidity, and minimize volatility. The extended hours will allow overseas investors to trade US equities during their own working day without having to wait for US markets to open. However, the change may also lead to thinner liquidity, making it harder to determine the value of shares, and could result in impulsive investment decisions. The US stock market has experienced volatility recently, and experts suggest that managing risks is crucial when investing.",
+          "title": "US Wine Industry Loses $357m to Trade Wars with Canada",
+          "image": "https://images.unsplash.com/photo-1562601579-599dec564e06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8d2luZSUyMGJvdHRsZXxlbnwxfDB8fHwxNzk2ODc1MDMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Healdsburg, California, USA",
+          "time": "Dec 10, 2026",
+          "content": "Martha Stoumen, a Californian winemaker, says President Trump's trade wars have had a significant impact on her exports, causing 10% of her sales to disappear overnight. The Canadian government banned American wine in response to US tariffs, resulting in $357m of lost sales for the American wine industry. This is part of a perfect storm that has led to falling sales, with Americans drinking less wine overall and less spending on wine. However, some young winemakers in California are bucking the trend by producing affordable, organic wines that are gaining popularity. These winemakers are using social media and word of mouth to promote their products, rather than relying on expensive marketing campaigns.",
           "theme": "#F7F1DE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c94gnlype6g8o"
+          "url": "https://www.bbc.com/news/articles/crx20e1vw5gno"
         },
         {
           "id": "eb-1",
-          "title": "AI Stocks Fall Amid Concerns Over Sustainability",
-          "image": "https://images.unsplash.com/photo-1739036868260-c26b292cd85d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8X0FJJTIwY2hpcHxlbnwxfDB8fHwxNzk1NjcxOTczfDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Washington, USA",
-          "time": "Nov 26, 2026",
-          "content": "The share prices of big technology firms connected to AI continued to fall on Wednesday, with Nvidia and Anthropic experiencing significant drops. The decline in stock prices came amid concerns about the level and sustainability of AI investment, which has been rattling investors in recent weeks. The tech-dominated Nasdaq closed 0.6% lower, while the US government announced a raft of new tariffs on countries and trading partners as part of President Donald Trump's flagship trade policy. The value of big tech companies has sheltered the US economy from global economic shocks, but their share prices have been volatile in response to the US midterm elections and other events in the AI industry. Investors are questioning whether the huge sums being invested in AI will eventually pay off, with concerns about regulation and the technology's worth.",
+          "title": "Megaspeed Denies Nvidia Chip Smuggling Involvement",
+          "image": "https://images.unsplash.com/photo-1781324185628-1a816d8fbb92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MTJ8fE52aWRpYSUyMGxvZ298ZW58MXwwfHx8MTc5Njg3NTQzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Singapore",
+          "time": "Dec 10, 2026",
+          "content": "Singaporean technology firm Megaspeed has denied any involvement with Shuwei 'Sam' Shao, a Chinese national accused of smuggling billions of dollars worth of Nvidia chips into China. Megaspeed's chairman and CEO Tan Yong Pong rejected claims that the company authorized Shao's actions, stating that any activities conducted by Shao under Megaspeed's name are unrelated to the company. The company has distanced itself from Shao and is considering legal action against him for any losses or damages caused to the company. The US government has charged Shao with diverting Nvidia chips on behalf of Megaspeed for the benefit of its customers in China. Megaspeed has also distanced itself from Alice Huang, former executive who had an affair with Nvidia's CEO Jensen Huang and was accused of working for China. Jensen Huang has denied any knowledge of Megaspeed's actions, stating that the company only sells to legitimate customers. The US government has accused Megaspeed of facilitating the diversion of export-controlled technology to China. The company is undertaking an internal investigation and cooperating with the US government.",
           "theme": "#EBF2FA",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cq0md8g14zryo"
+          "url": "https://www.bbc.com/news/articles/c6jd7pvllve8o"
         }
       ]
     }

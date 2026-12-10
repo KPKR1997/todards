@@ -1,17 +1,17 @@
-TODARDS LLM PIPELINE EVALUATION — 09122026
-Execution timestamp: 2026-12-09T09:19:39.248535
-Pipeline duration: 168.6 minutes
+TODARDS LLM PIPELINE EVALUATION — 10122026
+Execution timestamp: 2026-12-10T09:36:52.379739
+Pipeline duration: 70.8 minutes
 
 Here is the evaluation:
 
-**Overall Run Health:** The pipeline duration is 168.6 minutes, which is 38.2% longer than the previous recorded run. This increase in duration may warrant further investigation.
+**Overall Run Health:** The pipeline duration is 70.8 minutes, which is a significant decrease (-58.0%) compared to the previous recorded run. This suggests that the pipeline is running efficiently.
 
-**Scrape Volume:** The total scraped volume is 111 articles, which is a decrease from the previous recorded run. This change in volume may not be significant, but it's worth monitoring.
+**Scrape Volume:** The total scraped articles have increased by 2 (from 111 to 113) compared to the previous recorded run. This is a minor change and does not raise any concerns.
 
-**Semantic Deduplication:** The deduplication process removed 0 duplicate articles from the 111 scraped articles, which is a 0.0% removal rate. This is a relatively low removal rate, and the count is relative to total scraped articles.
+**Semantic Deduplication:** The deduplication process removed 0 duplicate articles from the 113 scraped articles, which is a very low percentage (0.0%) of the scraped volume. This indicates that the deduplication process is effective in removing duplicates.
 
 **Source/Category Ingestion Anomalies:** There are no anomalies reported in the evidence-based observations.
 
-**LLM Performance:** The LLM performance metrics are generally healthy, with 0 failures, an average response time of 1.72 seconds, and a total processing time of 556.44 seconds. The LLM performance metrics support a healthy performance.
+**LLM Performance:** The LLM performance metrics are all within normal ranges, with no failures reported. The average response time is 1.24 seconds, which is acceptable.
 
-**Next Practical Check:** Investigate the increase in pipeline duration and scrape volume to identify any potential causes or bottlenecks.
+**Next Practical Check:** Given the efficient pipeline duration and the low percentage of duplicates removed, the next practical check would be to review the category validation status and the rejected count to ensure that the pipeline is accurately categorizing and rejecting articles.

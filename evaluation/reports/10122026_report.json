@@ -1,0 +1,249 @@
+{
+    "date": "10122026",
+    "timestamp": "2026-12-10T09:36:52.379739",
+    "duration_seconds": 4249.4,
+    "stages_duration_seconds": {
+        "scrape": 893.2,
+        "guardrails": 195.56,
+        "deduplication": 12.56,
+        "category_validation": 220.36,
+        "ranking": 427.35,
+        "processing": 2500.3,
+        "assembly": 0.02
+    },
+    "volume": {
+        "scraped_by_category": {
+            "Health": 0,
+            "Tech": 21,
+            "People": 56,
+            "Environment": 5,
+            "Economy": 13,
+            "Entertainment": 18
+        },
+        "total_scraped": 113,
+        "guardrail_passed": 113,
+        "guardrail_rejected": 0,
+        "dedup_removed": 0,
+        "category_reassignments": 0,
+        "final_articles": 12,
+        "final_categories": 5
+    },
+    "guardrail_rejections": [],
+    "article_safety": {
+        "files_seen": 5,
+        "articles_seen": 113,
+        "classified_safe": 80,
+        "classified_unsafe": 33,
+        "unsafe_removed": 0,
+        "unsafe_would_remove": 33,
+        "unclassified": 0,
+        "unclassified_retained": 0,
+        "model_errors": 0,
+        "file_errors": 0,
+        "dry_run": true
+    },
+    "deduplication": {},
+    "category_validation": {
+        "status": "completed",
+        "total_checked": 110,
+        "rejected_count": 26,
+        "rejected_articles": [
+            {
+                "title": "Nvidia prioritized growth over governance. Now it's paying the price",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses the leadership and governance of Nvidia, a company in the science and technology industry, and its impact on the company's stock and reputation, making it more relevant to the 'people' category."
+            },
+            {
+                "title": "Briefing Room",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the President's intervention in the Federal Reserve's interest rate decision, which is a matter of public policy and governance, rather than a scientific or technological development."
+            },
+            {
+                "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses Spotify's restructuring plans, including job cuts and changes to its operations, which are more relevant to the 'economy and business' category than 'science and technology'."
+            },
+            {
+                "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the meeting between government officials and private-sector executives, with a focus on AI security, rather than the technology itself."
+            },
+            {
+                "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about the executives of Megaspeed and their alleged connections to China's Ministry of State Security, which falls under the people category."
+            },
+            {
+                "title": "Embracing solitude can enhance your mental health",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the psychological and social implications of solitude, which falls under the 'people' category."
+            },
+            {
+                "title": "Why this super El Niño is raising new questions about our changing climate",
+                "from": "people",
+                "detected_category": "earth and environment",
+                "confidence": 0.9,
+                "reason": "The article discusses the unusual El Niño event and its potential connection to climate change, making it more relevant to the 'earth and environment' category."
+            },
+            {
+                "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+                "from": "people",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the Federal Reserve's interest rate hike and its potential impact on the US economy, making 'economy and business' the most relevant category."
+            },
+            {
+                "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses a vulnerability in Microsoft software, highlighting a critical issue in the tech industry, making it more relevant to the 'science and technology' category than the current 'people' category."
+            },
+            {
+                "title": "Elephant grave offers rare glimpse into life of early humans",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.9,
+                "reason": "The article discusses the discovery of ancient human behavior, which provides insights into the evolution of human health and diet."
+            },
+            {
+                "title": "Why this super El Niño is raising new questions about our changing climate",
+                "from": "people",
+                "detected_category": "earth and environment",
+                "confidence": 0.8,
+                "reason": "The article discusses the effects of El Niño on the environment and the potential connection to climate change, making it more relevant to the 'earth and environment' category than the current 'people' category."
+            },
+            {
+                "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses a critical vulnerability in Microsoft software, which is a technology-related issue, rather than a people-focused story."
+            },
+            {
+                "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+                "from": "economy and business",
+                "detected_category": "science and technology",
+                "confidence": 1.0,
+                "reason": "The article is primarily about a critical vulnerability in Microsoft software, which is a technical development in the field of computer science and technology."
+            },
+            {
+                "title": "Former NBA star Malik Beasley pleads  guilty in sports betting case",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily reports on a former NBA player's guilty plea in a sports betting case, which is more relevant to the 'people' category than the 'economy and business' category."
+            },
+            {
+                "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the cultural and historical significance of Princess Diana's dress, rather than any economic or business-related aspects."
+            },
+            {
+                "title": "Can $34,000 buy you a decent job in China? This family thought so",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the story of Xiao Shai, a young Chinese graduate, and his experiences in the job market, which is a people-related topic, rather than strictly an economic or business one."
+            },
+            {
+                "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the geopolitical implications of the Manchester City scandal on Abu Dhabi's reputation and national interests, which falls under the 'people' category."
+            },
+            {
+                "title": "82 not out – Uganda’s ‘cricket grannies’ prove age is just a number",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article focuses on the personal stories and experiences of the 'cricket grannies', highlighting their lives, struggles, and triumphs, making it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "Inside the BBC funding crisis: Could it still clinch the deal it wants?",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses the BBC's funding crisis and its impact on the public service broadcaster, which is a matter of public interest and falls under the 'people' category."
+            },
+            {
+                "title": "Inside the BBC funding crisis: Could it still clinch the deal it wants?",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the BBC's funding crisis, which involves politics, government, and societal issues, making it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "Family of 14-year-old girl found dead in D4vd's car drop lawsuit against singer",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the legal issues and criminal case surrounding the death of a 14-year-old girl, making 'people' a more relevant category than 'entertainment' despite the celebrity involved."
+            },
+            {
+                "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on Princess Diana's life and the cultural significance of the 'revenge dress', making it more relevant to the 'people' category."
+            },
+            {
+                "title": "Waterloo Road actor 'overwhelmed' by ADHD effects when he died",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the life and death of William Rush, an actor, and explores his struggles with mental health and ADHD, which is a human-interest story that fits well into the 'people' category."
+            },
+            {
+                "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the BBC and its funding, which is a matter of public interest and governance, making it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "How an LSD-fuelled killing revealed the dark underbelly of 1960s Swinging London",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article explores the dark underbelly of 1960s Swinging London, focusing on a murder case and the social dynamics of the era, which is more relevant to the 'people' category than 'entertainment' despite its connection to the King's Road and Chelsea's social scene."
+            },
+            {
+                "title": "Fleadh boosted Belfast economy by more than £100m, figures show",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article discusses the economic impact and cultural significance of the Fleadh event on Belfast, which falls under the category of 'people' as it involves human activity and community engagement."
+            }
+        ]
+    },
+    "llm_performance": {
+        "total_calls": 336,
+        "total_failures": 0,
+        "total_time_seconds": 415.27,
+        "prompt_tokens": 452007,
+        "response_tokens": 8972,
+        "total_tokens": 460979,
+        "usage_responses": 336,
+        "prompt_eval_seconds": 130.523,
+        "generation_seconds": 207.121,
+        "load_seconds": 55.806,
+        "server_total_seconds": 412.468,
+        "avg_response_time": 1.24
+    }
+}
