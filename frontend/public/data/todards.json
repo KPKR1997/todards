@@ -2,11 +2,11 @@
   "publication": {
     "brand": "Todards.",
     "subtitle": "The global today cards",
-    "issue": "Issue No. 114",
+    "issue": "Issue No. 115",
     "tagline": "THREE STORIES A DAY",
     "heroTitle": "A clearer world in three cards",
     "heroDescription": "Essential science and technology news, simplified.",
-    "publishedAt": "10 December 2026",
+    "publishedAt": "11 December 2026",
     "footerLeft": "Journalism Automated",
     "footerRight": "Simple news. Deeper understanding."
   },
@@ -21,36 +21,36 @@
       "cards": [
         {
           "id": "pp-1",
-          "title": "ICE struggles to track misconduct allegations: watchdog report",
-          "image": "https://images.unsplash.com/photo-1741281843991-05a190e31057?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8RmVkZXJhbCUyMEFnZW5jeXxlbnwxfDB8fHwxNzk2ODc0MTE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "San Antonio, Texas",
-          "time": "Dec 10, 2026",
-          "content": "Immigration and Customs Enforcement's Office of Professional Responsibility struggled to track misconduct allegations over the last year, according to a federal watchdog report. The report found that the office, which investigates wrongdoing and policy violations, didn't maintain complete or reliable data on allegations from August 2025 to May 2026. The office used an email inbox to receive and review an estimated 30,000 emails related to excessive use-of-force and other misconduct concerns, a significant increase from previous years. The report highlighted concerns about the use of the same email inbox to receive, retain and track allegations, with an ICE official describing it as a '1980s approach to a 2026 problem.' The inspector general recommended that ICE develop procedures for its revised allegation intake process and formally document allegations received and rationales on whether to pursue investigations.",
+          "title": "Gunmen attack Nigeria school, killing teacher, abducting 25 children",
+          "image": "https://images.unsplash.com/photo-1627423896085-e3e694d88e40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8TmlnZXJpYW4lMjBzY2hvb2wlMjBhdHRhY2t8ZW58MXwwfHx8MTc5Njk1OTIxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Nigeria",
+          "time": "Dec 11, 2026",
+          "content": "Gunmen attacked a secondary school in central Nigeria, killing a teacher and abducting at least 25 children. Three students have been rescued, but at least 12 girls and 10 boys remain in captivity. The motive behind the attack is unknown, and authorities are still working to establish the exact number of students taken. The incident adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted educational institutions. The attack is the latest in a series of kidnappings and attacks in the region, and authorities are urging residents to remain calm and vigilant.",
           "theme": "#F7ECEE",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/09/politics/ice-struggled-track-misconduct-allegations-watchdog-report"
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/cvlyjxkx377go"
         },
         {
           "id": "pp-2",
-          "title": "Biden Presidential Center Faces Controversy Over Wilmington Location",
-          "image": "https://images.unsplash.com/photo-1719947691028-0be6e2dccddd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8JTI0QmlkZW4lMjBQcmVzaWRlbnRpYWwlMjBDZW50ZXJ8ZW58MXwwfHx8MTc5Njg3NDI1Mnww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Wilmington, USA",
-          "time": "Dec 10, 2026",
-          "content": "A proposal to locate the Biden Presidential Center in the Wilmington Public Library in Delaware is facing controversy, with the library board asking the Biden Foundation to consider another site. The library board expressed concerns about the impact on existing services and the timeline for the project. The Biden Foundation has pledged to keep the center open to community use, but the library board wants to preserve the building in its current form. The decision on the location faces final approval from the Delaware Legislature, which oversees the historic building. The Biden Presidential Center is a key part of the foundation's efforts to burnish Biden's legacy.",
+          "title": "NYC Mayor Apologizes for Delayed Response to Deadly Subway Attack",
+          "image": "https://images.pexels.com/photos/18295129/pexels-photo-18295129.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "New York City, USA",
+          "time": "Dec 11, 2026",
+          "content": "New York City Mayor Zohran Mamdani apologized for his initial response to the deadly subway attack that killed Liang Jie Cai, a 42-year-old chef from China. Mamdani met with Asian-American community leaders who criticized his delayed response. He acknowledged the pain caused to the community and committed to meeting the group quarterly. The attack sparked widespread outrage and donations for Liang's family surpassed $10 million. Three young people, including a 12-year-old at the time of the attack, have been charged in connection with the fatal assault.",
           "theme": "#F7ECEE",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/09/politics/biden-presidential-library-wilmington-controversy"
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/c3y0x45nk08ro"
         },
         {
           "id": "pp-1",
-          "title": "US Court Supports Trump's Deportation Policy Amid Human Rights Concerns",
-          "image": "https://images.unsplash.com/photo-1576078361289-d7c4da40e7cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8ZGVwb3J0YXRpb258ZW58MXwwfHx8MTc5Njg3NDQyNnww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Washington, USA",
-          "time": "Dec 10, 2026",
-          "content": "A US Supreme Court conservative majority indicated support for President Donald Trump's deportation policy, which sends migrants to countries with questionable human rights records. The court seemed open to allowing the policy to continue, but raised concerns about the administration providing only 24 hours' notice to migrants before deportation. Some justices worried about federal courts making determinations on migrant claims of fear of torture, while others questioned the lack of transparency in the administration's policy. The court's three-justice liberal wing expressed deep concerns with the idea of giving migrants scant notice before deportation. An estimated 28,000 migrants have already been removed under the policy, with some sent to countries like Cameroon, the Democratic Republic of Congo, and South Sudan. A decision is expected by summer.",
+          "title": "Canada Creates Foreign Intelligence Network for Threat Protection",
+          "image": "https://images.unsplash.com/photo-1610141353646-14306dc6a9ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8Q2FuYWRhJTIwZmxhZ3xlbnwxfDB8fHwxNzk2OTU5NjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Ottawa, Canada",
+          "time": "Dec 11, 2026",
+          "content": "Canadian Prime Minister Mark Carney has announced the creation of a foreign intelligence network, aimed at protecting Canadians from threats abroad. This move is seen as a defensive measure, as Canada is the only G7 country without a dedicated foreign human intelligence service. The network has already begun gathering intelligence, and a bill to formally establish the service is expected to be introduced next year. The prime minister emphasized that the service will be governed by law and subject to independent scrutiny, with the goal of strengthening Canada's sovereignty and becoming a better partner for its allies. This development comes as Canada seeks to reduce its reliance on the US and develop its own independent perspective on intelligence.",
           "theme": "#F7F1DE",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/09/politics/supreme-court-arguments-immigration-third-country-deportations-takeaways"
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmqj51yddq10o"
         }
       ]
     },
@@ -64,36 +64,36 @@
       "cards": [
         {
           "id": "st-1",
-          "title": "Butterfly-Inspired Device Detects Airborne Viruses with High Sensitivity",
-          "image": "https://images.unsplash.com/photo-1595967444215-4901e8436909?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8YnV0dGVyZmx5JTIwcHJvYm9zY2lzfGVufDF8MHx8fDE3OTY4NzMzMjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Beijing, China",
-          "time": "Dec 10, 2026",
-          "content": "A new device, inspired by the way butterflies drink, can detect airborne viruses and pollutants with high sensitivity and at a low cost. The device, called Film-Rupture Actuated Capillary Enrichment (FACE), works by trapping a thin liquid film at the center of a coiled structure, which bursts and releases stored surface energy to drive the liquid into a detection zone. FACE is capable of detecting airborne viruses 100 times more sensitively than conventional methods, and could be used for respiratory disease screening, environmental monitoring, and agricultural safety, among other applications.",
+          "title": "Dinosaur Beak Found to Self-Replace Material",
+          "image": "https://images.unsplash.com/photo-1577680659932-c41452f00b47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8ZGlub3NhdXIlMjBiZWFrfGVufDF8MHx8fDE3OTY5NTgzNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Trieste, Italy",
+          "time": "Dec 11, 2026",
+          "content": "A team of international researchers has discovered that a plant-eating dinosaur, Tethyshadros insularis, had a remarkable birdlike beak that could continually replace material worn away as it fed on grit-covered vegetation. Using high-resolution X-rays, scientists found evidence of a much larger, deeper beak that may have helped the dinosaur feel its food and even cool itself down. The beak's intricate network of blood vessels and keratin-covered spikes formed a framework that allowed the dinosaur to grow new material quickly to replace what was lost. This unique feature may have given the plant-eating dinosaurs an evolutionary advantage. The researchers also found that fully grown Tethyshadros insularis individuals reached lengths of around 17 to 19 feet. The discovery is significant as it provides new insights into the biology and behavior of these fascinating creatures.",
           "theme": "#EBF2FA",
           "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/this-12-cent-butterfly-inspired-device-detects-viral-proteins-with-stunning-sensitivity/"
+          "url": "https://scitechdaily.com/x-rays-reveal-the-extraordinary-secret-inside-a-dinosaurs-beak/"
         },
         {
           "id": "st-2",
-          "title": "Lower Schizophrenia Risk Linked to Neanderthal Gene Variant, Study Shows",
-          "image": "https://images.unsplash.com/photo-1711409645921-ef3db0501f96?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8YW5jaWVudCUyMGJyYWlufGVufDF8MHx8fDE3OTY4NzM0ODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Germany",
-          "time": "Dec 10, 2026",
-          "content": "a new study has found that people who carry a Neanderthal gene variant may have a lower risk of developing schizophrenia, as well as a smaller occipital lobe. The gene, called DAAM1, is involved in early brain development and brain anatomy, and the study suggests that it may have been passed down from our ancient human ancestors. The researchers found that people who carry two copies of the variant are 10% less likely to develop schizophrenia. This is an exciting discovery, especially given that the variant is not associated with a reduction in cognitive ability. The study's findings also highlight the significance of Neanderthal DNA in our genetic makeup, and how it can influence our brain function and anatomy.",
+          "title": "Brain's Insular Cortex Shapes Perception of Pain",
+          "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8NHx8YnJhaW4lMjBzdHJ1Y3R1cmV8ZW58MXwwfHx8MTc5Njk1ODU2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Düsseldorf, Germany",
+          "time": "Dec 11, 2026",
+          "content": "New research into the brain's insular cortex has uncovered how emotions and expectations can influence our perception of pain. The study found that the insula, a structure deep beneath the brain's outer folds, contains four functionally distinct regions that work together to process bodily sensations, emotions, and attention. One of these regions, the insular pole, has a significant influence over the others, allowing thoughts and expectations to alter our physical experiences. The researchers found that the insular pole differs fundamentally from its sensory counterparts, and its connections with the frontal lobe and other brain regions suggest that it actively shapes how we experience pain and our own bodies. This discovery has potential implications for understanding how emotions and expectations can alter our perception of pain and other physical sensations, and may even shed light on the placebo effect.",
           "theme": "#EBF2FA",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/09/science/neanderthal-gene-schizophrenia-protection"
+          "source": "SciTechDaily",
+          "url": "https://scitechdaily.com/a-newly-mapped-brain-region-could-explain-why-anxiety-makes-pain-worse/"
         },
         {
           "id": "t-3",
-          "title": "Global cyberattacks target businesses and wealthy households",
-          "image": "https://images.unsplash.com/photo-1592495989226-03f88104f8cc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8SGlnaCUyME5ldCUyMFdvcnRofGVufDF8MHx8fDE3OTY4NzM3NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Global",
-          "time": "Dec 10, 2026",
-          "content": "Cyberattacks have caused disruptions worldwide, affecting businesses, including the initial public offering of a Japanese software firm, port operations in South Africa, and production at a South Korean battery manufacturer. Artificial intelligence is making it easier for hackers to launch attacks, targeting wealthy households that often lack basic device security and insurance. Many wealthy households haven't taken steps to protect themselves against familiar cyber risks, with reasons ranging from lack of time to assuming an employee or IT specialist has handled it. In the United States, there were over 1 million complaints to the Internet Crime Complaint Center last year, with losses exceeding $21 billion. Elderly individuals are particularly vulnerable, with losses from elder fraud reaching $7.7 billion. As AI advances, cyberattacks are expected to become even more sophisticated, with the potential for significant losses.",
+          "title": "US Nominee Warns of Unprecedented Cyber Threats",
+          "image": "https://images.pexels.com/photos/7172786/pexels-photo-7172786.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Washington, USA",
+          "time": "Dec 11, 2026",
+          "content": ". Kirsten Davies, the nominee for US Cyber Director, told the Senate that the country has never seen such a high level of cyber threats in its history. She made this statement while discussing the massive influx of artificial intelligence-driven cyberattacks that are targeting national security, the financial system, and other sectors. Davies, who has 20 years of experience in cybersecurity, warned that the threats are unlike anything the country has seen before. She also vowed to work with other agencies to assess the level of resources and budgeting needed to combat these threats. Davies' confirmation would replace Sean Cairncross, who was fired after a series of tech outages. If confirmed, Davies would bring a wealth of experience to the role, having previously served in various cybersecurity positions.",
           "theme": "#EBF2FA",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html"
+          "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html"
         }
       ]
     },
@@ -139,14 +139,14 @@
       "cards": [
         {
           "id": "env-1",
-          "title": "Global Droughts Intensify, Threatening Food Supplies",
-          "image": "https://images.unsplash.com/photo-1649058840558-2f45b29330a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8ZHJvdWdodCUyMG1hcHxlbnwxfDB8fHwxNzk2ODc0NTc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Kongju, South Korea",
-          "time": "Dec 10, 2026",
-          "content": "Severe droughts have been increasingly striking multiple parts of the world simultaneously, threatening food supplies and driving up prices, according to new research. Since 2000, distant regions have experienced more synchronized climate extremes, with 51% of droughts associated with simultaneous droughts in other climatically connected regions. The study found that these events affected 72% of the world's climate regions and identified four distinct groups of regions particularly susceptible to simultaneous drought. As global drought patterns strengthened, researchers identified a major shift in drought behavior, with the annual number of days affected by severe and extreme global droughts increasing by 5.6 and 4.6 days per year, respectively. The researchers emphasized the need for international cooperation to mitigate the impacts of global droughts, which could intensify competition for shared natural resources and reduce the ability of neighboring countries to compensate for agricultural losses through trade.",
+          "title": "Ganga River's perennial character lost due to groundwater extraction",
+          "image": "https://images.pexels.com/photos/39550372/pexels-photo-39550372.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "India",
+          "time": "Dec 11, 2026",
+          "content": "Experts warn that the Ganga River is losing its perennial character, with several stretches nearly drying up during summer due to excessive groundwater extraction for agriculture. Declining base flow, the contribution of groundwater to river discharge, is a major reason for this decline, with some sections of the river seeing a 75% decline in flow by 2050. Punjab and Haryana are among the regions facing severe groundwater depletion, with some areas seeing a 30-40 meter drop in groundwater levels. Researchers stress that without intervention, the Ganga could eventually face the same fate as ancient rivers that dried up, and that direct field measurements are needed to fully understand the extent of the problem.",
           "theme": "#E7F4EF",
-          "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/global-droughts-are-becoming-dangerously-synchronized-scientists-warn/"
+          "source": "Down To Earth",
+          "url": "https://www.downtoearth.org.in/rivers/ganga-is-no-longer-a-perennial-river-warn-scientists"
         },
         {
           "id": "env-2",
@@ -182,36 +182,36 @@
       "cards": [
         {
           "id": "ent-1",
-          "title": "Dune Trilogy Concludes with Visually Stunning Film Flaws",
-          "image": "https://images.unsplash.com/photo-1563804951831-49844db19644?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8QmF0dGxlJTIwc2NlbmV8ZW58MXwwfHx8MTc5Njg3NTYxNHww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Arrakis",
-          "time": "Dec 10, 2026",
-          "content": "Denis Villeneuve's Dune: Part Three concludes the sci-fi trilogy with a visually stunning and monumental film, featuring vast and extravagantly detailed settings. However, the storytelling falters as the film's protagonist, Paul Atreides, transforms from a villain into a traditional hero, making it difficult for audiences to empathize with his character. The film's themes of religious extremism and unlimited power are lost in a chaotic and predictable adventure yarn, ultimately resulting in a superficial and shallow conclusion.",
+          "title": "Justice Collaborates on Grand Theft Auto VI Score",
+          "image": "https://images.unsplash.com/photo-1795001974356-58c67f880dc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8R1RBJTIwZ2FtZSUyMHNjb3JlfGVufDF8MHx8fDE3OTY5NjA1NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "New York, USA",
+          "time": "Dec 11, 2026",
+          "content": "Justice, a popular dance act, worked secretly for two years to bring their electro-rock sound to the score of Grand Theft Auto VI, the latest edition of the crime-satire video game. The game's epic score features Justice's pulsing instrumentals and their hit single",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/culture/article/20261209-dune-part-three-review"
+          "url": "https://www.bbc.com/news/articles/c5n4e1vm3mx1o"
         },
         {
           "id": "ent-2",
-          "title": "Selena Gomez films Only Murders in the Building in London",
-          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_%28cropped%29.jpg/500px-Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-          "place": "London, UK",
-          "time": "Dec 08, 2026",
-          "content": "Selena Gomez discussed her experience filming the sixth series of Only Murders in the Building in London, a departure from the show's usual New York setting. The summer of 2026 was the hottest in the UK since 1884, but Gomez enjoyed her first-ever summer in London, exploring Hampstead and experiencing the city's culture, food, and architecture. The show's London-based filming also featured cameos from several British actors, including Olivia Colman, Jim Broadbent, and Jodie Whittaker. The series has been nominated for a sixth time at the Golden Globes and presents a whimsical and diverse version of London, which Gomez found enjoyable to film.",
+          "title": "Shirley Bassey returns to Cardiff's Côr World Choir event for 90th birthday",
+          "image": "https://images.pexels.com/photos/38857696/pexels-photo-38857696.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Cardiff, Wales",
+          "time": "Dec 11, 2026",
+          "content": "Dame Shirley Bassey is set to return to the Côr World Choir event in Cardiff, where she helped celebrate the Welsh musical heritage more than 30 years ago. As she prepares to mark her 90th birthday, the singer will be the guest of honour at the event, which takes place on May 9th at the Principality Stadium. This full circle moment comes as part of the Land of Song Festival, featuring world-renowned artists and choirs. Dame Shirley has spoken fondly of her time at the original World Choir concert in 1993 and is delighted to be part of the celebration, which includes performances by Andrea Bocelli, Cerys Matthews, and others, and will feature over 20,000 singers on stage.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm174v8q74dqo"
+          "url": "https://www.bbc.com/news/articles/cm9302n37j87o"
         },
         {
           "id": "ent-3",
-          "title": "Wayne Rooney wins I'm A Celebrity... Get Me Out of Here!",
-          "image": "https://images.unsplash.com/photo-1599925730295-845b879fb8ac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8M3x8QXVzdHJhbGlhbiUyMGp1bmdsZXxlbnwxfDB8fHwxNzk2Njk4OTczfDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Australia",
-          "time": "Dec 08, 2026",
-          "content": "Wayne Rooney, a former footballer, has won the latest series of I'm A Celebrity... Get Me Out of Here! He was crowned the king of the jungle in the Australian show, beating comedian Leigh Francis and presenter Chloe Burrows to the title. This is Rooney's first reality TV title, and he can now add it to his career honors, which include a Champions League and five Premier League winner's medals with Manchester United. His wife Coleen was a runner-up on the show two years ago. The win marks a personal achievement for Rooney, who said he was",
+          "title": "Bond exhibition at Drax Studio shows rare behind-the-scenes photos",
+          "image": "https://images.pexels.com/photos/8088382/pexels-photo-8088382.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Canford Cliffs, UK",
+          "time": "Dec 11, 2026",
+          "content": "An exhibition celebrating James Bond, held at Drax Studio in Canford Cliffs, Poole, features rare behind-the-scenes photographs taken by the late photographer Terry O'Neill. The collection includes on-set portraits and memorable moments from the Bond series, including images of Sean Connery alongside Honor Blackman. The exhibition runs until December 31st and is free to visit. The event comes weeks after Robert Pattinson was announced as the seventh actor to play 007.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm8x07r10gd4o"
+          "url": "https://www.bbc.com/news/articles/c5742rgejjrwo"
         }
       ]
     },
@@ -225,25 +225,25 @@
       "cards": [
         {
           "id": "eb-3",
-          "title": "Nvidia Files Quarterly Report, Reveals CEO Salary Cut to $1",
-          "image": "https://images.unsplash.com/photo-1794806610551-33ce076bd23f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MTB8fE52aWRpYSUyMGxvZ298ZW58MXwwfHx8MTc5Njg3NDg1OXww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Taiwan, country",
-          "time": "Dec 10, 2026",
-          "content": "Nvidia filed its delayed quarterly financial report, revealing CEO Jensen Huang's annual salary was reduced to $1. The company initially delayed the filing to review internal controls and compliance with US laws, particularly regarding Huang's relationships and shipments to Taiwan. Investors are concerned about potential legal issues and reputational damage. The report highlights several investor lawsuits, including accusations of breaching fiduciary duty, and potential fines related to export control compliance. Nvidia's revenue from Taiwan accounts for 26% of its revenue, and the company is being investigated by multiple authorities. The filing's submission removed a near-term overhang, but underlying concerns remain.",
+          "title": "Elton John urges Australia to reject AI copyright changes",
+          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg/500px-EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+          "place": "Australia",
+          "time": "Dec 11, 2026",
+          "content": "Sir Elton John has joined forces with other prominent musicians and industry experts to urge the Australian government to reject proposed changes to the country's copyright laws. The changes, if implemented, would make it easier for AI companies to use copyrighted material without permission, raising concerns that Australia could become a",
           "theme": "#F7ECEE",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang"
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/cq9vwjr4mrgko"
         },
         {
           "id": "eb-2",
-          "title": "US Wine Industry Loses $357m to Trade Wars with Canada",
-          "image": "https://images.unsplash.com/photo-1562601579-599dec564e06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8d2luZSUyMGJvdHRsZXxlbnwxfDB8fHwxNzk2ODc1MDMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Healdsburg, California, USA",
-          "time": "Dec 10, 2026",
-          "content": "Martha Stoumen, a Californian winemaker, says President Trump's trade wars have had a significant impact on her exports, causing 10% of her sales to disappear overnight. The Canadian government banned American wine in response to US tariffs, resulting in $357m of lost sales for the American wine industry. This is part of a perfect storm that has led to falling sales, with Americans drinking less wine overall and less spending on wine. However, some young winemakers in California are bucking the trend by producing affordable, organic wines that are gaining popularity. These winemakers are using social media and word of mouth to promote their products, rather than relying on expensive marketing campaigns.",
+          "title": "Ofcom Suggests Royal Mail May Need to Deliver Letters Six Days a Week",
+          "image": "https://images.unsplash.com/photo-1567089036528-f34b59c12c6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8Um95YWwlMjBNYWlsJTIwbG9nb3xlbnwxfDB8fHwxNzk2OTYwMzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "UK",
+          "time": "Dec 11, 2026",
+          "content": "The chairman of UK's Ofcom, Sir Ian Cheshire, has suggested that Royal Mail might need to change its rules to deliver letters six days a week, due to declining letter volumes as people switch to digital alternatives. The Universal Service Obligation (USO) currently requires Royal Mail to deliver letters to all UK addresses six days a week. Sir Ian pointed out that while the USO has been a reliable service for consumers, it may not be sustainable in the future. He urged Royal Mail to innovate and improve its delivery services to meet the changing needs of consumers. Ofcom has already allowed Royal Mail to make some changes to the USO, but it is now waiting for the postal service to implement its improvement plan and deliver its promised reforms. Any further changes to Royal Mail's obligations would require government and Parliament's approval.",
           "theme": "#F7F1DE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/crx20e1vw5gno"
+          "url": "https://www.bbc.com/news/articles/cw8r72k8kp0xo"
         },
         {
           "id": "eb-1",

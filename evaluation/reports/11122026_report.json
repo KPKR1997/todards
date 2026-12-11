@@ -1,0 +1,305 @@
+{
+    "date": "11122026",
+    "timestamp": "2026-12-11T09:19:31.663719",
+    "duration_seconds": 4798.49,
+    "stages_duration_seconds": {
+        "scrape": 1048.48,
+        "guardrails": 201.72,
+        "deduplication": 11.87,
+        "category_validation": 276.5,
+        "ranking": 445.03,
+        "processing": 2814.82,
+        "assembly": 0.01
+    },
+    "volume": {
+        "scraped_by_category": {
+            "Health": 0,
+            "Tech": 27,
+            "People": 58,
+            "Environment": 5,
+            "Economy": 8,
+            "Entertainment": 29
+        },
+        "total_scraped": 127,
+        "guardrail_passed": 127,
+        "guardrail_rejected": 0,
+        "dedup_removed": 0,
+        "category_reassignments": 0,
+        "final_articles": 12,
+        "final_categories": 5
+    },
+    "guardrail_rejections": [],
+    "article_safety": {
+        "files_seen": 5,
+        "articles_seen": 127,
+        "classified_safe": 103,
+        "classified_unsafe": 24,
+        "unsafe_removed": 0,
+        "unsafe_would_remove": 24,
+        "unclassified": 0,
+        "unclassified_retained": 0,
+        "model_errors": 0,
+        "file_errors": 0,
+        "dry_run": true
+    },
+    "deduplication": {},
+    "category_validation": {
+        "status": "completed",
+        "total_checked": 123,
+        "rejected_count": 34,
+        "rejected_articles": [
+            {
+                "title": "",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses market trends, inflation, and the impact of AI on the economy, making 'economy and business' the most relevant category."
+            },
+            {
+                "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article discusses tokenized securities, a financial innovation, and the efforts of Nasdaq and Cboe to bring traditional stocks and ETFs onto blockchain-based infrastructure, making it more relevant to the 'economy and business' category."
+            },
+            {
+                "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses Affirm's regulatory approval to establish its own bank, which is an economic and business development, rather than a science and technology topic."
+            },
+            {
+                "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the political and government aspects of chip export control, with a focus on Congressional action and decisions, rather than the scientific or technological aspects of chip development or AI."
+            },
+            {
+                "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses the potential impact of AI on employment and labor laws, making it more relevant to the 'people' category than 'science and technology' despite the presence of AI-related topics."
+            },
+            {
+                "title": "Briefing Room",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article discusses the Federal Reserve's interest rate hike and its impact on the economy, as well as the performance of various companies like Nvidia and the cryptocurrency market."
+            },
+            {
+                "title": "'Assassin’s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses a business and financial development (Ubisoft's debt refinancing) and has no direct connection to the current category ('science and technology')"
+            },
+            {
+                "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on a lawsuit involving a former Supermicro sales director, which is a human-interest story and a people-focused issue."
+            },
+            {
+                "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the labor battle between Amazon and NYC Mayor Zohran Mamdani, which is more relevant to the 'people' category than 'science and technology', despite some technical aspects mentioned."
+            },
+            {
+                "title": "Justice: 'We made more music for GTA 6 than all our previous albums combined'",
+                "from": "people",
+                "detected_category": "entertainment",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on Justice, a dance act, and their involvement in the music of Grand Theft Auto 6, which is a key aspect of the entertainment category."
+            },
+            {
+                "title": "ChatGPT spots man is having stroke in chat about tech support",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses a medical emergency and a patient's experience with stroke, which falls under the health category."
+            },
+            {
+                "title": "ChatGPT spots man is having stroke in chat about tech support",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.9,
+                "reason": "The article reports a medical incident involving a stroke, which is a clear connection to the 'health' category."
+            },
+            {
+                "title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+                "from": "people",
+                "detected_category": "earth and environment",
+                "confidence": 1.0,
+                "reason": "The article discusses climate change, global temperatures, and the impact of rising temperatures on human health, making it most relevant to the 'earth and environment' category."
+            },
+            {
+                "title": "Should you always go to work socials?",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the social dynamics and interactions within a work environment, which is a topic relevant to the 'people' category."
+            },
+            {
+                "title": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the life and career of Don McLean, a musician, which falls under the 'people' category, although it does mention his music and songs, which are relevant to the 'entertainment' category."
+            },
+            {
+                "title": "Don McLean, singer of American Pie, dies at 81",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article is primarily about the life and death of a famous musician, Don McLean, which is a significant news development in the people category."
+            },
+            {
+                "title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article discusses a performance artwork, specifically a spoken-word poem, which is a cultural and artistic expression, connecting it to the 'people' category."
+            },
+            {
+                "title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the person, Simeon Barclay, and his spoken-word poem, which is a significant cultural event, making it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses the music industry, Elton John, and the impact of AI on artists, which is a people-related issue, even though it's not exclusively about entertainment."
+            },
+            {
+                "title": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article is primarily a tribute to a TV presenter, focusing on his life, career, and impact, which falls under the 'people' category."
+            },
+            {
+                "title": "Eamonn Holmes: The Belfast charmer who made broadcasting look effortless",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the life and career of Eamonn Holmes, a TV presenter, and is more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about a well-known TV presenter and his career, rather than his entertainment work specifically."
+            },
+            {
+                "title": "Eamonn Holmes: The Belfast charmer who made broadcasting look effortless",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily a tribute to the life and career of Eamonn Holmes, a well-known television presenter, and does not contain any specific entertainment-related developments or events."
+            },
+            {
+                "title": "Burnham says BBC funding leaks were unfortunate but could help shape plans",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses government plans and politician opinions, which falls under the 'people' category."
+            },
+            {
+                "title": "Strictly Come Dancing's Neil Jones to leave show after 11 series",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about a professional dancer's departure from a popular TV show, focusing on his personal and career developments, which is more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article's focus is on the personal experience and emotional impact of the Danish man who was tricked into participating in a TV show, making it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "Former BBC rugby union correspondent Robertson dies, aged 81",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about Ian Robertson's life, career, and legacy in the world of rugby, which is more related to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "Don McLean, singer of American Pie, dies at 81",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily about the life and career of Don McLean, a singer-songwriter, which falls under the 'people' category."
+            },
+            {
+                "title": "Concert venue expected to stay shut until 2028",
+                "from": "entertainment",
+                "detected_category": "health",
+                "confidence": 0.8,
+                "reason": "The article discusses a concert venue's closure and repairs, which are not entertainment-related, but rather an event affecting public health and safety."
+            },
+            {
+                "title": "BBC announces Peter McDougall tribute night",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily about the life and legacy of Peter McDougall, a Scottish screenwriter, which is more relevant to the 'people' category than 'entertainment', as it focuses on his biography and impact rather than his work in the entertainment industry."
+            },
+            {
+                "title": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily a tribute to a television presenter, focusing on his career and personal life, which makes it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "Eamonn Holmes: The Belfast charmer who made broadcasting look effortless",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the life and career of Eamonn Holmes, a television presenter, making it more relevant to the 'people' category than the current 'entertainment' category."
+            },
+            {
+                "title": "Strictly Come Dancing's Neil Jones to leave show after 11 series",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about a person (Neil Jones), their career and personal life, making it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the personal experience and emotions of Rasmus Wallbridge, a Danish man who was unknowingly cast in a TV program, making it more relevant to the 'people' category."
+            }
+        ]
+    },
+    "llm_performance": {
+        "total_calls": 377,
+        "total_failures": 0,
+        "total_time_seconds": 477.43,
+        "prompt_tokens": 494119,
+        "response_tokens": 10139,
+        "total_tokens": 504258,
+        "usage_responses": 377,
+        "prompt_eval_seconds": 183.462,
+        "generation_seconds": 248.484,
+        "load_seconds": 19.873,
+        "server_total_seconds": 473.776,
+        "avg_response_time": 1.27
+    }
+}

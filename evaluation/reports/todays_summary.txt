@@ -1,17 +1,17 @@
-TODARDS LLM PIPELINE EVALUATION — 10122026
-Execution timestamp: 2026-12-10T09:36:52.379739
-Pipeline duration: 70.8 minutes
+TODARDS LLM PIPELINE EVALUATION — 11122026
+Execution timestamp: 2026-12-11T09:19:31.663719
+Pipeline duration: 80.0 minutes
 
-Here is the evaluation:
+Here is a concise, useful plain-text evaluation for the operator's daily email:
 
-**Overall Run Health:** The pipeline duration is 70.8 minutes, which is a significant decrease (-58.0%) compared to the previous recorded run. This suggests that the pipeline is running efficiently.
+**Overall Run Health:** The pipeline run appears healthy, with no major issues reported. The duration of 80.0 minutes is slightly longer than the previous recorded run (+12.9%), but this increase is not alarming.
 
-**Scrape Volume:** The total scraped articles have increased by 2 (from 111 to 113) compared to the previous recorded run. This is a minor change and does not raise any concerns.
+**Scrape Volume:** The scraped article volume has increased from 113 to 127, which is a positive trend.
 
-**Semantic Deduplication:** The deduplication process removed 0 duplicate articles from the 113 scraped articles, which is a very low percentage (0.0%) of the scraped volume. This indicates that the deduplication process is effective in removing duplicates.
+**Semantic Deduplication:** The deduplication process removed 0 duplicate articles from the scraped volume, indicating that the semantic deduplication is not detecting any duplicate articles.
 
-**Source/Category Ingestion Anomalies:** There are no anomalies reported in the evidence-based observations.
+**Source/Category Ingestion Anomalies:** No anomalies are reported in the source/category ingestion.
 
-**LLM Performance:** The LLM performance metrics are all within normal ranges, with no failures reported. The average response time is 1.24 seconds, which is acceptable.
+**LLM Performance:** The LLM performance metrics are strong, with 377 total calls, 0 total failures, and an average response time of 1.27 seconds. The total time spent in LLM processing is 477.43 seconds, which is relatively low.
 
-**Next Practical Check:** Given the efficient pipeline duration and the low percentage of duplicates removed, the next practical check would be to review the category validation status and the rejected count to ensure that the pipeline is accurately categorizing and rejecting articles.
+**Next Practical Check:** Review the category validation status and rejected count to ensure that the pipeline is accurately categorizing articles. Additionally, monitor the scraped article volume and LLM performance metrics to identify any potential trends or issues.

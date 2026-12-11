@@ -1,0 +1,67 @@
+[
+    {
+        "id": "env-3",
+        "source": "Down To Earth",
+        "category": "environment",
+        "title": "Ganga is no longer a perennial river, warn scientists",
+        "date": "2026-12-10T11:01:32.418Z",
+        "content": "Experts warn that the Ganga is losing its perennial character, with several stretches nearly drying up during summer. Excessive groundwater extraction, particularly for agriculture, is reducing the flow of water into rivers. Earlier research projected a decline in the Ganga's base flow of up to 75% by 2050. Punjab and Haryana are among the regions facing severe groundwater depletion. Systematic field measurements of groundwater contribution to rivers remain unavailable, researchers say. Scientists warn that without intervention, the Ganga could eventually face the fate of ancient rivers that dried up. The Ganga, India's national river, is losing its ability to sustain water flow throughout the year, experts warn. During summer, water levels drop sharply along several stretches of the river, leaving some sections nearly dry. One of the major reasons is declining base flow — the contribution of groundwater to river discharge, which helps sustain rivers beyond the monsoon and snowmelt seasons. Rajiv Sinha, professor in the Department of Earth Sciences at the Indian Institute of Technology (IIT) Kanpur, argues that the Ganga can no longer be considered a perennial river — one that flows throughout the year. Abhijit Mukherjee, professor in the Department of Geology and Geophysics at IIT Kharagpur, says declining base flow is a major reason why India's rivers are drying up. According to Sinha, Himalayan rivers receive water from three primary sources: rainfall, snow and glacier melt, and groundwater. Outside the main periods of rainfall and snowmelt, groundwater plays a crucial role in sustaining river flow. Mukherjee says it is incorrect to attribute the perennial nature of Himalayan rivers solely to glaciers. Groundwater is essential to maintaining year-round flow, but excessive extraction is reducing the amount of water reaching rivers. Groundwater extraction is particularly high in north-western India and across parts of the Ganga basin, where consumption exceeds the rate at which groundwater is replenished, Sinha says. Rainfall replenishes groundwater, which in turn feeds rivers. When extraction exceeds replenishment, groundwater levels fall, potentially reducing river discharge. Although the Ganga basin is generally considered a water-surplus region, several areas are experiencing severe groundwater stress. Sinha says extensive sandbanks become visible downstream of Patna in Bihar during summer, with very little water flowing through some stretches of the Ganga. Mukherjee identifies excessive groundwater extraction for agriculture as one of the key reasons for declining base flow. Water that would otherwise feed rivers is being extracted for irrigation. Referring to his earlier research, Mukherjee says: “Compared with 1970, base flow had already declined by around 59 per cent. We had projected that it could decline by as much as 75 per cent by 2050.” He estimates that during summer, more than 70 per cent of the Ganga's flow around Patna and in West Bengal may come from groundwater. A substantial decline in this contribution could sharply reduce water availability during the dry season. Sinha says declining river flow cannot be attributed to climate change alone. While climate change is altering rainfall patterns and glacier melt, excessive groundwater extraction is a major factor behind declining river flows in several parts of India. He warns that many rivers have already fallen below critical ecological and hydrological thresholds, although the severity of the problem varies across regions. Punjab and Haryana are among the worst examples of groundwater stress, with groundwater levels falling by 30-40 metres in some areas, he says. Mukherjee stresses that rivers drying up is no longer merely a future possibility. The process is already visible in several places. Understanding the extent of this decline, however, requires measuring how much groundwater actually reaches rivers. Several assessments of declining base flow rely on satellite observations, existing datasets and mathematical models. Mukherjee says systematic field studies are needed to directly measure groundwater discharge into rivers. He says his research group and researchers at IIT Bombay could not validate their findings through direct field measurements because the necessary data was unavailable. Such monitoring would require at least a year of data collection. Yet, seven to eight years after his study, Mukherjee says the necessary systematic field research has still not been undertaken. Researchers at IIT Gandhinagar have also used machine learning to assess base flow trends across 18 river basins. While such studies help identify changes in river flow, direct field measurements could provide a clearer understanding of how much groundwater enters rivers. Mukherjee draws on his fieldwork in Rajasthan and Gujarat, where geological evidence points to the existence of a large ancient river that subsequently dried up. “I have personally carried out fieldwork in those areas. At the locations people refer to, I have seen geological evidence of the existence of a huge river. Why that river dried up, whether due to human causes or geological processes, is a separate question. But that river certainly dried up,” he says. Drawing a parallel with the present condition of the Ganga, Mukherjee warns of the potential long-term consequences of inaction. “If you look at a timescale of 100 to 1,000 years, and if we do not address this problem now, the Ganga will meet the same fate as that huge river which once existed.”",
+        "url": "https://www.downtoearth.org.in/rivers/ganga-is-no-longer-a-perennial-river-warn-scientists",
+        "rank": 1,
+        "ranking_score": 57.5,
+        "ranking_reason": "Widespread impact on human health and environment, with potential long-term consequences.",
+        "ranking": {
+            "rank": 1,
+            "score": 57.5,
+            "base_score": 57.5,
+            "event_multiplier": 1.0,
+            "severity_multiplier": 1.0,
+            "freshness_multiplier": 1.0,
+            "source_multiplier": 1.0,
+            "source_count": 1,
+            "cluster_size": 1,
+            "analysis": {
+                "everyday_impact": 30,
+                "dont_miss": 0,
+                "human_consequence": 50,
+                "economic_impact": 20,
+                "political_significance": 40,
+                "health_significance": 80,
+                "scientific_significance": 80,
+                "entertainment_significance": 0,
+                "remarkability": 70,
+                "global_reach": 30,
+                "urgency": 50,
+                "severity_tier": 3,
+                "events": {
+                    "major_disaster": false,
+                    "mass_casualties": false,
+                    "pandemic": false,
+                    "election": false,
+                    "major_political_change": false,
+                    "major_economic_event": false,
+                    "major_award": false,
+                    "celebrity_death": false,
+                    "record_breaking": false,
+                    "unprecedented_event": false,
+                    "major_scientific_discovery": false,
+                    "major_technology_event": false
+                },
+                "reason": "Widespread impact on human health and environment, with potential long-term consequences.",
+                "editorial_relevance": 80,
+                "publishable": true,
+                "rejection_reason": "",
+                "public_impact": 80,
+                "public_need_to_know": 80,
+                "public_concern": 80,
+                "technology_significance": 0
+            },
+            "selection_method": "llm_pairwise_top_k",
+            "representative_selection_method": "llm_pairwise_comparison",
+            "final_quality": {
+                "passed": true,
+                "reason": "The article reports a substantive and important development for its category, highlighting the alarming decline of the Ganga's perennial nature due to excessive groundwater extraction. The piece provides evidence-based information from experts, which is crucial for readers to understand the significance of this issue."
+            }
+        }
+    }
+]
