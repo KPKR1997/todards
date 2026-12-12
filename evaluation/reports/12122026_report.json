@@ -1,0 +1,200 @@
+{
+    "date": "12122026",
+    "timestamp": "2026-12-12T07:38:40.630319",
+    "duration_seconds": 4065.26,
+    "stages_duration_seconds": {
+        "scrape": 779.51,
+        "guardrails": 173.94,
+        "deduplication": 9.8,
+        "category_validation": 185.6,
+        "ranking": 343.64,
+        "processing": 2572.72,
+        "assembly": 0.02
+    },
+    "volume": {
+        "scraped_by_category": {
+            "Health": 0,
+            "Tech": 23,
+            "People": 54,
+            "Environment": 3,
+            "Economy": 5,
+            "Entertainment": 19
+        },
+        "total_scraped": 104,
+        "guardrail_passed": 104,
+        "guardrail_rejected": 0,
+        "dedup_removed": 0,
+        "category_reassignments": 0,
+        "final_articles": 11,
+        "final_categories": 4
+    },
+    "guardrail_rejections": [],
+    "article_safety": {
+        "files_seen": 5,
+        "articles_seen": 104,
+        "classified_safe": 62,
+        "classified_unsafe": 42,
+        "unsafe_removed": 0,
+        "unsafe_would_remove": 42,
+        "unclassified": 0,
+        "unclassified_retained": 0,
+        "model_errors": 0,
+        "file_errors": 0,
+        "dry_run": true
+    },
+    "deduplication": {},
+    "category_validation": {
+        "status": "completed",
+        "total_checked": 102,
+        "rejected_count": 19,
+        "rejected_articles": [
+            {
+                "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the involvement of President Trump and Vice President Vance in the reinstatement of Jensen Huang as Nvidia's CEO, which is a people-related story"
+            },
+            {
+                "title": "Briefing Room",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses market trends, stock prices, and company performance, which are more relevant to the 'economy and business' category than the current category 'science and technology'."
+            },
+            {
+                "title": "Ryanair reports data breach, affecting half a million passengers",
+                "from": "people",
+                "detected_category": "economy and business",
+                "confidence": 0.9,
+                "reason": "The article primarily reports on a cyber-security incident affecting multiple companies, including Ryanair, Gumtree, and Wizz Air, and discusses the implications for their customers and operations."
+            },
+            {
+                "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article discusses the vulnerabilities in government immigration systems and the role of 'ethical hackers' in exposing them, which is a technology and security issue."
+            },
+            {
+                "title": "GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance",
+                "from": "people",
+                "detected_category": "entertainment",
+                "confidence": 1.0,
+                "reason": "The article primarily discusses the Game Awards and the game Grand Theft Auto 6, which falls under the entertainment category."
+            },
+            {
+                "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+                "from": "people",
+                "detected_category": "earth and environment",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the impact of a cyclone on the Maldives, which is a natural disaster-related event, making it more relevant to the 'earth and environment' category than the current category 'people'."
+            },
+            {
+                "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.8,
+                "reason": "The article discusses vulnerabilities in government immigration systems, highlighting the importance of cybersecurity and the potential consequences of weak systems."
+            },
+            {
+                "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+                "from": "people",
+                "detected_category": "earth and environment",
+                "confidence": 0.8,
+                "reason": "The article is primarily focused on the impact of the cyclone on the Maldives and Sri Lanka, making it more relevant to the 'earth and environment' category than the 'people' category."
+            },
+            {
+                "title": "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 1.0,
+                "reason": "The article primarily discusses the use of AI by Chinese-speaking hackers to breach US government websites, which is a technological development rather than a people-focused story."
+            },
+            {
+                "title": "Daily weather tracker: Cyclone Kaani crosses Maldives; rain and snow forecast across northern India",
+                "from": "earth and environment",
+                "detected_category": "'earth and environment'",
+                "confidence": 1.0,
+                "reason": "The article reports on specific weather and climate-related events, including cyclone Kaani crossing the Maldives and forecasted rain and snowfall across northern India, making it a clear fit for the 'earth and environment' category."
+            },
+            {
+                "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the personal and professional life of Jensen Huang, the CEO of Nvidia, and his potential security clearance issues, which are more relevant to the 'people' category than the current 'economy and business' category."
+            },
+            {
+                "title": "Who is Time Person of The Year Dario Amodei?",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on Time magazine's Person of the Year, Dario Amodei, and his views on AI safety, which is more relevant to the 'people' category than 'economy and business' despite the mention of Anthropic's value and Amodei's net worth."
+            },
+            {
+                "title": "Justin Timberlake still isn’t sorry about what happened with Britney Spears",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about the personal lives and relationships of celebrities, specifically Justin Timberlake and Britney Spears, which falls under the 'people' category."
+            },
+            {
+                "title": "US to face Sweden, Ireland and the Philippines: 2027 Women’s World Cup full draw revealed",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article is primarily about the US Women's National Team (USWNT) and its upcoming matches at the 2027 Women's World Cup, which is a people-focused topic."
+            },
+            {
+                "title": "More than 500 UK ex-players’ concussion lawsuits dismissed over disclosure failures",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article primarily discusses the court ruling and its impact on former rugby players, which falls under the 'people' category."
+            },
+            {
+                "title": "After the youngest grand final ever, the world has a new chess champion",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article reports on a significant achievement in the world of chess, a human-interest story that focuses on the individual accomplishments of Javokhir Sindarov and Gukesh Dommaraju, rather than being about entertainment in the classical sense."
+            },
+            {
+                "title": "Eamonn Holmes death like losing a member of my family, says Hunniford",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the life and career of Eamonn Holmes, a broadcaster, and the tributes paid by his colleagues, which falls under the 'people' category."
+            },
+            {
+                "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily about the life and legacy of Don McLean, a musician, and the meaning behind his iconic song American Pie, which is a biographical and historical topic more fitting for the 'people' category."
+            },
+            {
+                "title": "Eamonn Holmes death like losing a member of my family, says Hunniford",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article is primarily about the life and career of Eamonn Holmes, a prominent figure in the entertainment industry, and features tributes from friends and colleagues, making it most relevant to the 'people' category."
+            }
+        ]
+    },
+    "llm_performance": {
+        "total_calls": 310,
+        "total_failures": 0,
+        "total_time_seconds": 359.14,
+        "prompt_tokens": 411305,
+        "response_tokens": 8580,
+        "total_tokens": 419885,
+        "usage_responses": 310,
+        "prompt_eval_seconds": 112.805,
+        "generation_seconds": 190.713,
+        "load_seconds": 36.317,
+        "server_total_seconds": 355.846,
+        "avg_response_time": 1.16
+    }
+}

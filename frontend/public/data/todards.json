@@ -2,11 +2,11 @@
   "publication": {
     "brand": "Todards.",
     "subtitle": "The global today cards",
-    "issue": "Issue No. 115",
+    "issue": "Issue No. 116",
     "tagline": "THREE STORIES A DAY",
     "heroTitle": "A clearer world in three cards",
     "heroDescription": "Essential science and technology news, simplified.",
-    "publishedAt": "11 December 2026",
+    "publishedAt": "12 December 2026",
     "footerLeft": "Journalism Automated",
     "footerRight": "Simple news. Deeper understanding."
   },
@@ -21,36 +21,36 @@
       "cards": [
         {
           "id": "pp-1",
-          "title": "Gunmen attack Nigeria school, killing teacher, abducting 25 children",
-          "image": "https://images.unsplash.com/photo-1627423896085-e3e694d88e40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8TmlnZXJpYW4lMjBzY2hvb2wlMjBhdHRhY2t8ZW58MXwwfHx8MTc5Njk1OTIxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Nigeria",
-          "time": "Dec 11, 2026",
-          "content": "Gunmen attacked a secondary school in central Nigeria, killing a teacher and abducting at least 25 children. Three students have been rescued, but at least 12 girls and 10 boys remain in captivity. The motive behind the attack is unknown, and authorities are still working to establish the exact number of students taken. The incident adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted educational institutions. The attack is the latest in a series of kidnappings and attacks in the region, and authorities are urging residents to remain calm and vigilant.",
+          "title": "Eritrea intensifies military conscription amid mass exodus fears",
+          "image": "https://images.unsplash.com/photo-1608396941316-ea89219bd56e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8bWlsaXRhcnklMjB1bmlmb3JtfGVufDF8MHx8fDE3OTcwMzk0MDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Eritrea",
+          "time": "Dec 12, 2026",
+          "content": "Eritrean authorities are intensifying efforts to conscript young people into the military, prompting many to flee their homes and go into hiding. The campaign, which has been met with fear and uncertainty, has seen young people being forcibly taken from their homes and public places to undergo military training. The conscription drive comes amid tensions with neighboring Ethiopia, with some analysts suggesting Eritrea's support for forces fighting Ethiopia's government is driven by fears of territorial disputes. Meanwhile, thousands of Eritreans flee the country every year, with many seeking asylum in the UK, where they are the most common nationality to arrive by small boat.",
           "theme": "#F7ECEE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cvlyjxkx377go"
+          "url": "https://www.bbc.com/news/articles/cm894225d17zo"
         },
         {
           "id": "pp-2",
-          "title": "NYC Mayor Apologizes for Delayed Response to Deadly Subway Attack",
-          "image": "https://images.pexels.com/photos/18295129/pexels-photo-18295129.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "New York City, USA",
-          "time": "Dec 11, 2026",
-          "content": "New York City Mayor Zohran Mamdani apologized for his initial response to the deadly subway attack that killed Liang Jie Cai, a 42-year-old chef from China. Mamdani met with Asian-American community leaders who criticized his delayed response. He acknowledged the pain caused to the community and committed to meeting the group quarterly. The attack sparked widespread outrage and donations for Liang's family surpassed $10 million. Three young people, including a 12-year-old at the time of the attack, have been charged in connection with the fatal assault.",
+          "title": "Twenty-nine killed in Russian attacks on Ukraine, ceasefire talks begin",
+          "image": "https://images.pexels.com/photos/16148952/pexels-photo-16148952.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Ukraine",
+          "time": "Dec 12, 2026",
+          "content": "Twenty-nine people were killed in Russian attacks across Ukraine on Friday, including strikes on two buses and a car bomb in Kyiv that killed three senior military officers. One attack on a passenger bus in Zaporizhzhia left 20 people dead and 11 injured. The US, Russia, and Ukraine have floated the possibility of two ceasefires over the Christmas and New Year period, after separate phone calls with US President Donald Trump. The two ceasefires would take place from 31 December through to 2 January, and from 6 January through to 8 January. Ukrainian President Volodymyr Zelensky said Ukraine supports ceasefires 'proposed by the American president'. The Orthodox Church of Ukraine celebrates Christmas on December 25.",
           "theme": "#F7ECEE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c3y0x45nk08ro"
+          "url": "https://www.bbc.com/news/articles/cm782y0v445do"
         },
         {
           "id": "pp-1",
-          "title": "Canada Creates Foreign Intelligence Network for Threat Protection",
-          "image": "https://images.unsplash.com/photo-1610141353646-14306dc6a9ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8Q2FuYWRhJTIwZmxhZ3xlbnwxfDB8fHwxNzk2OTU5NjY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "title": "Canada and India repair strained relations",
+          "image": "https://images.pexels.com/photos/8828449/pexels-photo-8828449.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
           "place": "Ottawa, Canada",
-          "time": "Dec 11, 2026",
-          "content": "Canadian Prime Minister Mark Carney has announced the creation of a foreign intelligence network, aimed at protecting Canadians from threats abroad. This move is seen as a defensive measure, as Canada is the only G7 country without a dedicated foreign human intelligence service. The network has already begun gathering intelligence, and a bill to formally establish the service is expected to be introduced next year. The prime minister emphasized that the service will be governed by law and subject to independent scrutiny, with the goal of strengthening Canada's sovereignty and becoming a better partner for its allies. This development comes as Canada seeks to reduce its reliance on the US and develop its own independent perspective on intelligence.",
+          "time": "Dec 12, 2026",
+          "content": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi appear to be repairing their strained relations, which had been frozen for over two years after allegations of Indian government involvement in a targeted killing on Canadian soil. Despite initial expectations that mending the rift would take years, the two countries have made significant progress in recent months. Canada's Prime Minister Carney visited India in March and the two leaders agreed to work towards an economic partnership agreement by the end of this year. The agreement aims to double trade between the two countries to $70 billion annually by 2030. Indian Prime Minister Modi is set to visit Canada this weekend, marking a major step in repairing the damaged ties. The visit is expected to be marked by a diaspora rally in Toronto, which is expected to attract thousands. Canadian officials describe India as a 'trusted partner', noting that the two countries have engaged more extensively over the past year than they did over the previous decade.",
           "theme": "#F7F1DE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmqj51yddq10o"
+          "url": "https://www.bbc.com/news/articles/cxq6e15l223vo"
         }
       ]
     },
@@ -64,36 +64,36 @@
       "cards": [
         {
           "id": "st-1",
-          "title": "Dinosaur Beak Found to Self-Replace Material",
-          "image": "https://images.unsplash.com/photo-1577680659932-c41452f00b47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8ZGlub3NhdXIlMjBiZWFrfGVufDF8MHx8fDE3OTY5NTgzNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Trieste, Italy",
-          "time": "Dec 11, 2026",
-          "content": "A team of international researchers has discovered that a plant-eating dinosaur, Tethyshadros insularis, had a remarkable birdlike beak that could continually replace material worn away as it fed on grit-covered vegetation. Using high-resolution X-rays, scientists found evidence of a much larger, deeper beak that may have helped the dinosaur feel its food and even cool itself down. The beak's intricate network of blood vessels and keratin-covered spikes formed a framework that allowed the dinosaur to grow new material quickly to replace what was lost. This unique feature may have given the plant-eating dinosaurs an evolutionary advantage. The researchers also found that fully grown Tethyshadros insularis individuals reached lengths of around 17 to 19 feet. The discovery is significant as it provides new insights into the biology and behavior of these fascinating creatures.",
+          "title": "Griffith University Boosts Quantum Signal Transmission",
+          "image": "https://images.unsplash.com/photo-1783646080254-d1dd44a6eef8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8cXVhbnR1bSUyMGFtcGxpZmllcnxlbnwxfDB8fHwxNzk3MDM4OTUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Brisbane, Australia",
+          "time": "Dec 12, 2026",
+          "content": "Researchers at Griffith University have discovered a new way to overcome signal loss in quantum communications, which is a major obstacle to building a quantum internet. By amplifying the signal halfway through its journey, rather than at its destination, they found that the likelihood of successful transmission is significantly increased. This technique surpasses a fundamental limit of direct quantum communication without requiring complex devices known as quantum repeaters. The findings, published in Science Advances, show that this method can be used to transmit information over longer distances and potentially enable ultra-secure communications, distributed quantum computing, and advanced sensing technologies.",
           "theme": "#EBF2FA",
           "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/x-rays-reveal-the-extraordinary-secret-inside-a-dinosaurs-beak/"
+          "url": "https://scitechdaily.com/scientists-break-a-fundamental-quantum-communication-limit-with-a-counterintuitive-trick/"
         },
         {
           "id": "st-2",
-          "title": "Brain's Insular Cortex Shapes Perception of Pain",
-          "image": "https://images.unsplash.com/photo-1559757148-5c350d0d3c56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8NHx8YnJhaW4lMjBzdHJ1Y3R1cmV8ZW58MXwwfHx8MTc5Njk1ODU2OHww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Düsseldorf, Germany",
-          "time": "Dec 11, 2026",
-          "content": "New research into the brain's insular cortex has uncovered how emotions and expectations can influence our perception of pain. The study found that the insula, a structure deep beneath the brain's outer folds, contains four functionally distinct regions that work together to process bodily sensations, emotions, and attention. One of these regions, the insular pole, has a significant influence over the others, allowing thoughts and expectations to alter our physical experiences. The researchers found that the insular pole differs fundamentally from its sensory counterparts, and its connections with the frontal lobe and other brain regions suggest that it actively shapes how we experience pain and our own bodies. This discovery has potential implications for understanding how emotions and expectations can alter our perception of pain and other physical sensations, and may even shed light on the placebo effect.",
+          "title": "Mosquitoes develop defenses against insecticide, threatening effectiveness",
+          "image": "https://images.pexels.com/photos/32946369/pexels-photo-32946369.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "India",
+          "time": "Dec 12, 2026",
+          "content": "Scientists have identified a potential weakness in mosquitoes that could help preserve the effectiveness of widely used insecticides. Researchers in India have found that mosquitoes can develop biochemical and genetic defenses against α-cypermethrin, an insecticide used for mosquito control, which could lead to resistance. The study found that certain enzymes in the mosquito's body can break down the insecticide, allowing it to survive. This means that mosquitoes can increase production of these enzymes when exposed to a threat, making them harder to kill. While the mosquitoes in the study have not yet developed lasting resistance, the researchers warn that this is an early stage of resistance development, and that resistance can also develop at different speeds for different insecticides. The study highlights the importance of understanding how mosquitoes develop resistance and implementing strategies to manage resistance before it becomes widespread.",
           "theme": "#EBF2FA",
           "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/a-newly-mapped-brain-region-could-explain-why-anxiety-makes-pain-worse/"
+          "url": "https://scitechdaily.com/mosquitoes-are-learning-to-survive-insecticides-scientists-have-found-out-how/"
         },
         {
           "id": "t-3",
-          "title": "US Nominee Warns of Unprecedented Cyber Threats",
-          "image": "https://images.pexels.com/photos/7172786/pexels-photo-7172786.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Washington, USA",
-          "time": "Dec 11, 2026",
-          "content": ". Kirsten Davies, the nominee for US Cyber Director, told the Senate that the country has never seen such a high level of cyber threats in its history. She made this statement while discussing the massive influx of artificial intelligence-driven cyberattacks that are targeting national security, the financial system, and other sectors. Davies, who has 20 years of experience in cybersecurity, warned that the threats are unlike anything the country has seen before. She also vowed to work with other agencies to assess the level of resources and budgeting needed to combat these threats. Davies' confirmation would replace Sean Cairncross, who was fired after a series of tech outages. If confirmed, Davies would bring a wealth of experience to the role, having previously served in various cybersecurity positions.",
+          "title": "Binghamton University develops powerful nanocatalysts for hydrogen fuel cells",
+          "image": "https://images.unsplash.com/photo-1771015138302-b87d00115bda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8aHlkcm9nZW4lMjBmdWVsJTIwY2VsbHxlbnwxfDB8fHwxNzk3MDM5MjI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Binghamton, USA",
+          "time": "Dec 12, 2026",
+          "content": "Scientists have developed a new way to create nanoscale catalysts that could make hydrogen fuel cells more powerful and affordable. The new catalysts, developed by a team at Binghamton University, use a simpler one-step process to produce nanoparticles that were previously complicated to synthesize. In laboratory tests, the best-performing catalyst showed 18 times the activity of traditional platinum catalysts and delivered 20% more power when tested in a working fuel cell. The researchers' approach uses a platinum-copper core surrounded by a shell of platinum and other metals, creating structural strain that helps accelerate the chemical reaction responsible for fuel cell performance. The team plans to refine the catalysts, test them under various conditions, and explore methods for mass-producing them.",
           "theme": "#EBF2FA",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html"
+          "source": "SciTechDaily",
+          "url": "https://scitechdaily.com/chemists-develop-a-hydrogen-fuel-cell-catalyst-18-times-more-active-than-platinum/"
         }
       ]
     },
@@ -182,36 +182,36 @@
       "cards": [
         {
           "id": "ent-1",
-          "title": "Justice Collaborates on Grand Theft Auto VI Score",
-          "image": "https://images.unsplash.com/photo-1795001974356-58c67f880dc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8R1RBJTIwZ2FtZSUyMHNjb3JlfGVufDF8MHx8fDE3OTY5NjA1NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "New York, USA",
-          "time": "Dec 11, 2026",
-          "content": "Justice, a popular dance act, worked secretly for two years to bring their electro-rock sound to the score of Grand Theft Auto VI, the latest edition of the crime-satire video game. The game's epic score features Justice's pulsing instrumentals and their hit single",
+          "title": "Rome's Colosseum hosts Beast Games filming amid Italian authorities' concerns",
+          "image": "https://images.unsplash.com/photo-1631508935639-30cfc47ba9a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8QW5jaWVudCUyMEdhbWVzfGVufDF8MHx8fDE3OTcwNDA3MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Rome, Italy",
+          "time": "Dec 12, 2026",
+          "content": "A row has erupted over the decision to film the latest series of Beast Games at the ancient Colosseum in Rome. Italian authorities, including Rome's council, have expressed concerns over the choice, citing a lack of consultation. The Colosseum Archaeological Park, which manages the site, had approved the filming, but the council argues it should have been asked first. MrBeast, whose real name is Jimmy Donaldson, is the world's most popular YouTuber with 530 million subscribers. His show, inspired by Netflix's Squid Game, features contestants competing for a $5 million prize. The controversy has sparked concerns about the potential impact on Rome's reputation, with some suggesting the decision could be damaging. Despite the concerns, the filming took place at night under careful supervision, and the Park received €2m for the shoot.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c5n4e1vm3mx1o"
+          "url": "https://www.bbc.com/news/articles/cqn0d7njnw0jo"
         },
         {
           "id": "ent-2",
-          "title": "Shirley Bassey returns to Cardiff's Côr World Choir event for 90th birthday",
-          "image": "https://images.pexels.com/photos/38857696/pexels-photo-38857696.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Cardiff, Wales",
-          "time": "Dec 11, 2026",
-          "content": "Dame Shirley Bassey is set to return to the Côr World Choir event in Cardiff, where she helped celebrate the Welsh musical heritage more than 30 years ago. As she prepares to mark her 90th birthday, the singer will be the guest of honour at the event, which takes place on May 9th at the Principality Stadium. This full circle moment comes as part of the Land of Song Festival, featuring world-renowned artists and choirs. Dame Shirley has spoken fondly of her time at the original World Choir concert in 1993 and is delighted to be part of the celebration, which includes performances by Andrea Bocelli, Cerys Matthews, and others, and will feature over 20,000 singers on stage.",
+          "title": "Film Critics Praise Performances and Diverse Films",
+          "image": "https://images.pexels.com/photos/27498055/pexels-photo-27498055.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Toronto, Canada",
+          "time": "Dec 12, 2026",
+          "content": "The article is a compilation of film reviews from various critics, including Caryn James and Nicholas Barber from BBC. The reviews cover a range of films, from Oscar-nominated dramas to comedies and animations. John Malkovich and Andrew Scott are both praised for their performances, with Malkovich receiving a Best Actor award at the Venice Film Festival. The article also highlights the work of young filmmakers, including 21-year-old Kane Parsons, who directed the low-budget horror film Backrooms. Other notable films include a documentary about the Harlem Renaissance, a stop-motion animation, and a film about a school trip to Naples. The article concludes with a mention of a film about a young girl who witnesses a brutal rape and the subsequent trauma she experiences.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm9302n37j87o"
+          "url": "https://www.bbc.com/culture/article/20260409-the-best-films-of-2026"
         },
         {
           "id": "ent-3",
-          "title": "Bond exhibition at Drax Studio shows rare behind-the-scenes photos",
-          "image": "https://images.pexels.com/photos/8088382/pexels-photo-8088382.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Canford Cliffs, UK",
-          "time": "Dec 11, 2026",
-          "content": "An exhibition celebrating James Bond, held at Drax Studio in Canford Cliffs, Poole, features rare behind-the-scenes photographs taken by the late photographer Terry O'Neill. The collection includes on-set portraits and memorable moments from the Bond series, including images of Sean Connery alongside Honor Blackman. The exhibition runs until December 31st and is free to visit. The event comes weeks after Robert Pattinson was announced as the seventh actor to play 007.",
+          "title": "Take That to receive music award at 2027 Brit Awards",
+          "image": "https://images.pexels.com/photos/6532365/pexels-photo-6532365.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Manchester, UK",
+          "time": "Dec 12, 2026",
+          "content": "Take That, a popular British pop group formed in Manchester, will receive the Outstanding Contribution to Music award at the 2027 Brit Awards. The trio, comprising Gary Barlow, Howard Donald, and Mark Owen, will also perform at the ceremony in Manchester's Co-op Live arena in February, marking their eighth time performing at the event. With a successful career spanning over three decades, the group has released several hit albums and singles, and has won eight Brit Awards previously. This year's award recognizes their outstanding contributions to British music and popular culture, making it a fitting tribute to the city where their story began.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c5742rgejjrwo"
+          "url": "https://www.bbc.com/news/articles/c64gnywzrgd7o"
         }
       ]
     },
@@ -225,25 +225,25 @@
       "cards": [
         {
           "id": "eb-3",
-          "title": "Elton John urges Australia to reject AI copyright changes",
-          "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg/500px-EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-          "place": "Australia",
-          "time": "Dec 11, 2026",
-          "content": "Sir Elton John has joined forces with other prominent musicians and industry experts to urge the Australian government to reject proposed changes to the country's copyright laws. The changes, if implemented, would make it easier for AI companies to use copyrighted material without permission, raising concerns that Australia could become a",
+          "title": "UK economy grows 0.6% despite October stagnation",
+          "image": "https://images.unsplash.com/photo-1669251921941-ae3645715017?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8QmFuayUyMG9mJTIwRW5nbGFuZHxlbnwxfDB8fHwxNzk3MDQwMjU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "United Kingdom",
+          "time": "Dec 12, 2026",
+          "content": "The UK economy showed robust growth of 0.6% in the three months to October, with the services sector helping to boost the numbers. However, growth stagnated in October, with a decline in the services sector offset by gains in production and construction. The economy has been resilient this year, with artificial intelligence (AI) contributing significantly to growth. The services sector, which includes AI-linked services, grew by 2.2% in the three months to October, while the rest of the services sector saw minimal growth. The Bank of England is expected to increase interest rates again next week, but some economists believe the growth figures may lead to a slowdown in future rate hikes.",
           "theme": "#F7ECEE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cq9vwjr4mrgko"
+          "url": "https://www.bbc.com/news/articles/c34gnyrvexzpo"
         },
         {
           "id": "eb-2",
-          "title": "Ofcom Suggests Royal Mail May Need to Deliver Letters Six Days a Week",
-          "image": "https://images.unsplash.com/photo-1567089036528-f34b59c12c6a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8Um95YWwlMjBNYWlsJTIwbG9nb3xlbnwxfDB8fHwxNzk2OTYwMzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "UK",
-          "time": "Dec 11, 2026",
-          "content": "The chairman of UK's Ofcom, Sir Ian Cheshire, has suggested that Royal Mail might need to change its rules to deliver letters six days a week, due to declining letter volumes as people switch to digital alternatives. The Universal Service Obligation (USO) currently requires Royal Mail to deliver letters to all UK addresses six days a week. Sir Ian pointed out that while the USO has been a reliable service for consumers, it may not be sustainable in the future. He urged Royal Mail to innovate and improve its delivery services to meet the changing needs of consumers. Ofcom has already allowed Royal Mail to make some changes to the USO, but it is now waiting for the postal service to implement its improvement plan and deliver its promised reforms. Any further changes to Royal Mail's obligations would require government and Parliament's approval.",
+          "title": "Ryanair and two others report cyber-security breach affecting 500,000",
+          "image": "https://images.unsplash.com/photo-1751448555253-f39c06e29d82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8b25saW5lJTIwc2NhbSUyMGFsZXJ0fGVufDF8MHx8fDE3OTcwNDA1ODl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Ireland",
+          "time": "Dec 12, 2026",
+          "content": "classic problem in the modern era. Ryanair, Gumtree, and Wizz Air have become the latest companies to report a cyber-security incident, where customer data has been compromised. Ryanair's breach occurred at a third-party payment service, APEXX, affecting up to 500,000 passengers' personal information, but not payment details. Gumtree also reported a",
           "theme": "#F7F1DE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cw8r72k8kp0xo"
+          "url": "https://www.bbc.com/news/articles/cwgkl47djn35o"
         },
         {
           "id": "eb-1",

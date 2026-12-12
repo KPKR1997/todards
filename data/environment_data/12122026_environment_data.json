@@ -1,0 +1,67 @@
+[
+    {
+        "id": "env-2",
+        "source": "Down To Earth",
+        "category": "environment",
+        "title": "November 2026 becomes first month on record to exceed 2°C of global warming",
+        "date": "2026-12-11T10:05:46.717Z",
+        "content": "November 2026 becomes the first month on record to exceed 2°C above pre-industrial levels. Global temperatures crossed the 2°C threshold for 12 consecutive days. November sea surface temperatures reached a record 20.92°C. A rapidly intensifying El Niño is amplifying human-induced warming. 2026 has a greater than 70% chance of equalling or surpassing 2024 as the hottest year on record. A monthly breach of 2°C does not signify a breach of the Paris Agreement's long-term warming threshold. For the first time on record, the global average temperature for an entire month has exceeded 2°C above pre-industrial levels, marking another milestone in a warming world. November 2026 was 2.05°C warmer than the pre-industrial average, according to the European Union's Copernicus Climate Change Service (C3S) . It was also the warmest November on record, with an average global surface air temperature of 14.53°C – 1.16°C above the 1991-2020 average and 0.3°C higher than the previous November record set in 2023. The United States' National Oceanic and Atmospheric Administration (NOAA) also recorded exceptional warmth in November, with global temperatures reaching 1.63°C above its 20th-century average. However, a single month exceeding 2°C does not mean the long-term warming threshold set out in the Paris Agreement has been breached.",
+        "url": "https://www.downtoearth.org.in/climate-change/november-2026-becomes-first-month-on-record-to-exceed-2c-of-global-warming",
+        "rank": 1,
+        "ranking_score": 8.79,
+        "ranking_reason": "Record-breaking global temperature exceeds 2°C threshold",
+        "ranking": {
+            "rank": 1,
+            "score": 8.79,
+            "base_score": 8.45,
+            "event_multiplier": 1.04,
+            "severity_multiplier": 1.0,
+            "freshness_multiplier": 1.0,
+            "source_multiplier": 1.0,
+            "source_count": 1,
+            "cluster_size": 1,
+            "analysis": {
+                "everyday_impact": 0,
+                "dont_miss": 0,
+                "human_consequence": 0,
+                "economic_impact": 0,
+                "political_significance": 0,
+                "health_significance": 80,
+                "scientific_significance": 80,
+                "entertainment_significance": 0,
+                "remarkability": 0,
+                "global_reach": 3,
+                "urgency": 0,
+                "severity_tier": 4,
+                "events": {
+                    "major_disaster": false,
+                    "mass_casualties": false,
+                    "pandemic": false,
+                    "election": false,
+                    "major_political_change": false,
+                    "major_economic_event": false,
+                    "major_award": false,
+                    "celebrity_death": false,
+                    "record_breaking": true,
+                    "unprecedented_event": true,
+                    "major_scientific_discovery": false,
+                    "major_technology_event": false
+                },
+                "reason": "Record-breaking global temperature exceeds 2°C threshold",
+                "editorial_relevance": 80,
+                "publishable": true,
+                "rejection_reason": "",
+                "public_impact": 0,
+                "public_need_to_know": 0,
+                "public_concern": 0,
+                "technology_significance": 0
+            },
+            "selection_method": "llm_pairwise_top_k",
+            "representative_selection_method": "llm_pairwise_comparison",
+            "final_quality": {
+                "passed": true,
+                "reason": "The article reports a substantive and timely development in the environment category, providing clear evidence and context for readers to understand the significance of exceeding the 2°C global warming threshold. The article also clarifies the implications of this milestone, including the fact that it does not necessarily mean the long-term warming threshold set out in the Paris Agreement has been breached."
+            }
+        }
+    }
+]
