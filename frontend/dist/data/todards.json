@@ -2,11 +2,11 @@
   "publication": {
     "brand": "Todards.",
     "subtitle": "The global today cards",
-    "issue": "Issue No. 116",
+    "issue": "Issue No. 117",
     "tagline": "THREE STORIES A DAY",
     "heroTitle": "A clearer world in three cards",
     "heroDescription": "Essential science and technology news, simplified.",
-    "publishedAt": "12 December 2026",
+    "publishedAt": "13 December 2026",
     "footerLeft": "Journalism Automated",
     "footerRight": "Simple news. Deeper understanding."
   },
@@ -21,36 +21,36 @@
       "cards": [
         {
           "id": "pp-1",
-          "title": "Eritrea intensifies military conscription amid mass exodus fears",
-          "image": "https://images.unsplash.com/photo-1608396941316-ea89219bd56e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8bWlsaXRhcnklMjB1bmlmb3JtfGVufDF8MHx8fDE3OTcwMzk0MDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Eritrea",
-          "time": "Dec 12, 2026",
-          "content": "Eritrean authorities are intensifying efforts to conscript young people into the military, prompting many to flee their homes and go into hiding. The campaign, which has been met with fear and uncertainty, has seen young people being forcibly taken from their homes and public places to undergo military training. The conscription drive comes amid tensions with neighboring Ethiopia, with some analysts suggesting Eritrea's support for forces fighting Ethiopia's government is driven by fears of territorial disputes. Meanwhile, thousands of Eritreans flee the country every year, with many seeking asylum in the UK, where they are the most common nationality to arrive by small boat.",
+          "title": "Gunman killed after shooting at Wisconsin mosque, one killed, one injured",
+          "image": "https://images.unsplash.com/photo-1482649671545-bc53dcf1ad7c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8YXNzYXVsdCUyMHJpZmxlfGVufDF8MHx8fDE3OTcxMjY5Mjd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Milwaukee, Wisconsin, USA",
+          "time": "Dec 13, 2026",
+          "content": "A gunman opened fire at a mosque in Wisconsin, killing one person and injuring another. The suspect, motivated by anti-Muslim ideology, was shot and killed by an armed bystander. The attack occurred during a prayer service at the Milwaukee Islamic Dawah Center, with the suspect livestreaming the incident. The police chief condemned the attack, calling it",
           "theme": "#F7ECEE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm894225d17zo"
+          "url": "https://www.bbc.com/news/articles/cjy5xd7173v7o"
         },
         {
           "id": "pp-2",
-          "title": "Twenty-nine killed in Russian attacks on Ukraine, ceasefire talks begin",
-          "image": "https://images.pexels.com/photos/16148952/pexels-photo-16148952.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Ukraine",
-          "time": "Dec 12, 2026",
-          "content": "Twenty-nine people were killed in Russian attacks across Ukraine on Friday, including strikes on two buses and a car bomb in Kyiv that killed three senior military officers. One attack on a passenger bus in Zaporizhzhia left 20 people dead and 11 injured. The US, Russia, and Ukraine have floated the possibility of two ceasefires over the Christmas and New Year period, after separate phone calls with US President Donald Trump. The two ceasefires would take place from 31 December through to 2 January, and from 6 January through to 8 January. Ukrainian President Volodymyr Zelensky said Ukraine supports ceasefires 'proposed by the American president'. The Orthodox Church of Ukraine celebrates Christmas on December 25.",
+          "title": "Serbia Explosives Factory Blast Kills 11, Injures Over 1,700",
+          "image": "https://images.unsplash.com/photo-1686620225824-d4120ed3a81e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8aW5kdXN0cmlhbCUyMGRlc3RydWN0aW9ufGVufDF8MHx8fDE3OTcxMjcwOTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Barič, Serbia",
+          "time": "Dec 13, 2026",
+          "content": "At least 11 people have been killed and over 1,700 injured in a massive explosion at a Serbian explosives factory near Belgrade, with a state of emergency declared. The blast, which occurred at 02:14 GMT on Saturday, was followed by multiple detonations, causing the ground to shake with seismic activity equivalent to a 2.8 magnitude earthquake. The cause of the blast is still being investigated, with the possibility of sabotage not being ruled out. The incident has led to widespread destruction, with houses nearby suffering significant damage. Three days of national mourning have been declared, and authorities are urging those evacuated to stay where they are, as it is not safe for them to return home.",
           "theme": "#F7ECEE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm782y0v445do"
+          "url": "https://www.bbc.com/news/articles/c6vg2xje8mz2o"
         },
         {
           "id": "pp-1",
-          "title": "Canada and India repair strained relations",
-          "image": "https://images.pexels.com/photos/8828449/pexels-photo-8828449.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Ottawa, Canada",
-          "time": "Dec 12, 2026",
-          "content": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi appear to be repairing their strained relations, which had been frozen for over two years after allegations of Indian government involvement in a targeted killing on Canadian soil. Despite initial expectations that mending the rift would take years, the two countries have made significant progress in recent months. Canada's Prime Minister Carney visited India in March and the two leaders agreed to work towards an economic partnership agreement by the end of this year. The agreement aims to double trade between the two countries to $70 billion annually by 2030. Indian Prime Minister Modi is set to visit Canada this weekend, marking a major step in repairing the damaged ties. The visit is expected to be marked by a diaspora rally in Toronto, which is expected to attract thousands. Canadian officials describe India as a 'trusted partner', noting that the two countries have engaged more extensively over the past year than they did over the previous decade.",
+          "title": "US Protesters Demand Public Safety, Accountability After Subway Attack",
+          "image": "https://images.unsplash.com/photo-1508619209906-bfca41e2286e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8TmV3JTIwWW9yayUyMHN1YndheXxlbnwxfDB8fHwxNzk3MTI3MjgzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "New York, USA",
+          "time": "Dec 13, 2026",
+          "content": "Hundreds of thousands of people took to the streets across the US on Saturday to protest the killing of a Chinese immigrant chef, Liang Jie Cai, who was attacked in a New York subway last month. The protesters called for unity and demanded better public safety, accountability, and stronger protections for Asian Americans. Liang's family, including his brother, sister, son, and mother, are expected to attend his funeral in New York next Friday. The attack sparked widespread outrage in the US and China, and critics, including President Donald Trump, have questioned the potential punishment for the 12-year-old boy charged in the attack.",
           "theme": "#F7F1DE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cxq6e15l223vo"
+          "url": "https://www.bbc.com/news/articles/c9n70n1j32m6o"
         }
       ]
     },
@@ -64,36 +64,36 @@
       "cards": [
         {
           "id": "st-1",
-          "title": "Griffith University Boosts Quantum Signal Transmission",
-          "image": "https://images.unsplash.com/photo-1783646080254-d1dd44a6eef8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8cXVhbnR1bSUyMGFtcGxpZmllcnxlbnwxfDB8fHwxNzk3MDM4OTUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Brisbane, Australia",
-          "time": "Dec 12, 2026",
-          "content": "Researchers at Griffith University have discovered a new way to overcome signal loss in quantum communications, which is a major obstacle to building a quantum internet. By amplifying the signal halfway through its journey, rather than at its destination, they found that the likelihood of successful transmission is significantly increased. This technique surpasses a fundamental limit of direct quantum communication without requiring complex devices known as quantum repeaters. The findings, published in Science Advances, show that this method can be used to transmit information over longer distances and potentially enable ultra-secure communications, distributed quantum computing, and advanced sensing technologies.",
+          "title": "Roman Telescope Reveals Hidden Wonders of Orion Nebula",
+          "image": "https://images.pexels.com/photos/30081947/pexels-photo-30081947.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Greenbelt, Maryland",
+          "time": "Dec 13, 2026",
+          "content": "NASA's Roman Space Telescope has captured a stunning new image of the Orion Nebula, a vast cosmic factory where stars and planets are born. The image, one of seven unveiled Monday, reveals hidden wonders and is the result of a bonus activity during the telescope's commissioning schedule. The Orion Nebula is close and luminous, making it visible to the naked eye, and is an enormous stellar nursery where new generations of stars are coming to life. Roman's first portrait of the nebula covers a larger area than previous images, offering astronomers a fresh perspective on the dusty environments where planetary systems develop. The telescope's near-infrared light reveals protostars shrouded in dust, wild cavities, and jets, providing scientists with new insights into the process of star and planet formation.",
           "theme": "#EBF2FA",
           "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/scientists-break-a-fundamental-quantum-communication-limit-with-a-counterintuitive-trick/"
+          "url": "https://scitechdaily.com/nasas-roman-space-telescope-reveals-what-has-been-hiding-inside-the-orion-nebula/"
         },
         {
           "id": "st-2",
-          "title": "Mosquitoes develop defenses against insecticide, threatening effectiveness",
-          "image": "https://images.pexels.com/photos/32946369/pexels-photo-32946369.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "India",
-          "time": "Dec 12, 2026",
-          "content": "Scientists have identified a potential weakness in mosquitoes that could help preserve the effectiveness of widely used insecticides. Researchers in India have found that mosquitoes can develop biochemical and genetic defenses against α-cypermethrin, an insecticide used for mosquito control, which could lead to resistance. The study found that certain enzymes in the mosquito's body can break down the insecticide, allowing it to survive. This means that mosquitoes can increase production of these enzymes when exposed to a threat, making them harder to kill. While the mosquitoes in the study have not yet developed lasting resistance, the researchers warn that this is an early stage of resistance development, and that resistance can also develop at different speeds for different insecticides. The study highlights the importance of understanding how mosquitoes develop resistance and implementing strategies to manage resistance before it becomes widespread.",
+          "title": "Ancient Galaxy Group Stops Star Formation Surprisingly Early",
+          "image": "https://images.unsplash.com/photo-1538370965046-79c0d6907d47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8YW5jaWVudCUyMGdhbGF4eXxlbnwxfDB8fHwxNzk3MTI2NTc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Japan",
+          "time": "Dec 13, 2026",
+          "content": "Astronomers have discovered a remarkably ancient galaxy group that contains a galaxy that stopped forming stars surprisingly early in cosmic history. This galaxy, known as COSMOS-1047519, stopped producing new stars just 1.3 billion years after the Big Bang, while its neighbors remained active stellar factories. An international research team led by Takumi Kakimoto investigated the galaxy using ground-based telescopes and the Subaru Telescope, finding that quiescent galaxies like COSMOS-1047519 are more likely to inhabit densely populated regions of the universe. The discovery raises questions about how a galaxy's surroundings influence its evolution, with possible explanations including gravitational interactions and supermassive black holes. The findings suggest that galactic environments can influence the decline of star formation, but more research is needed to understand when this relationship first became widespread.",
           "theme": "#EBF2FA",
           "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/mosquitoes-are-learning-to-survive-insecticides-scientists-have-found-out-how/"
+          "url": "https://scitechdaily.com/ancient-dead-galaxy-raises-new-questions-about-the-early-universe/"
         },
         {
           "id": "t-3",
-          "title": "Binghamton University develops powerful nanocatalysts for hydrogen fuel cells",
-          "image": "https://images.unsplash.com/photo-1771015138302-b87d00115bda?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8aHlkcm9nZW4lMjBmdWVsJTIwY2VsbHxlbnwxfDB8fHwxNzk3MDM5MjI0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Binghamton, USA",
-          "time": "Dec 12, 2026",
-          "content": "Scientists have developed a new way to create nanoscale catalysts that could make hydrogen fuel cells more powerful and affordable. The new catalysts, developed by a team at Binghamton University, use a simpler one-step process to produce nanoparticles that were previously complicated to synthesize. In laboratory tests, the best-performing catalyst showed 18 times the activity of traditional platinum catalysts and delivered 20% more power when tested in a working fuel cell. The researchers' approach uses a platinum-copper core surrounded by a shell of platinum and other metals, creating structural strain that helps accelerate the chemical reaction responsible for fuel cell performance. The team plans to refine the catalysts, test them under various conditions, and explore methods for mass-producing them.",
+          "title": "European Investors Back Energy Storage Startups to Cut Asia Ties",
+          "image": "https://images.pexels.com/photos/38298900/pexels-photo-38298900.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "London, UK",
+          "time": "Dec 13, 2026",
+          "content": "European investors are pumping billions of euros into startups that develop energy storage, batteries, and fuels, with the goal of reducing the continent's reliance on Asian supply chains and meeting the growing demand for power from artificial intelligence. The push comes as Asia dominates the production of clean energy technologies, with China producing over 90% of the world's polysilicon and over 80% of global lithium-ion battery production capacity. European investors are backing companies that develop innovative energy storage solutions, such as Molyon's next-generation lithium-sulfur batteries and Ore Energy's iron-air batteries that can store renewable energy for up to 100 hours. These startups aim to help Europe overcome its energy challenges, including high costs, reliance on imports, and grid bottlenecks, and potentially create new export opportunities for the region.",
           "theme": "#EBF2FA",
-          "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/chemists-develop-a-hydrogen-fuel-cell-catalyst-18-times-more-active-than-platinum/"
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
         }
       ]
     },
@@ -139,14 +139,14 @@
       "cards": [
         {
           "id": "env-1",
-          "title": "Ganga River's perennial character lost due to groundwater extraction",
-          "image": "https://images.pexels.com/photos/39550372/pexels-photo-39550372.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "India",
-          "time": "Dec 11, 2026",
-          "content": "Experts warn that the Ganga River is losing its perennial character, with several stretches nearly drying up during summer due to excessive groundwater extraction for agriculture. Declining base flow, the contribution of groundwater to river discharge, is a major reason for this decline, with some sections of the river seeing a 75% decline in flow by 2050. Punjab and Haryana are among the regions facing severe groundwater depletion, with some areas seeing a 30-40 meter drop in groundwater levels. Researchers stress that without intervention, the Ganga could eventually face the same fate as ancient rivers that dried up, and that direct field measurements are needed to fully understand the extent of the problem.",
+          "title": "Nepal and Bhutan Seek UN Action on Faster Mountain Warming",
+          "image": "https://images.unsplash.com/photo-1640794722579-feaf54050e7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8bW91bnRhaW4lMjBhdmFsYW5jaGV8ZW58MXwwfHx8MTc5NzEyNzQ1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Antalya, Turkey",
+          "time": "Dec 13, 2026",
+          "content": "High mountain regions are warming faster than the global average, causing melting glaciers, declining snowfall, and increased risks of unstable mountain slopes, ice-and-rock avalanches, and glacial lake outburst floods. Nepal and Bhutan proposed a separate agenda item at the 31st UN climate summit to address the growing threat, citing the devastating impact on mountain ecosystems, water security, and the lives and livelihoods of mountain communities. The proposal emphasized the urgent need for adaptation, cooperation, and climate finance to mitigate the effects of climate-induced disasters. Additionally, the Intergovernmental Panel on Climate Change noted several climate impacts on mountains, including retreating glaciers and challenges for water supply, ecosystem integrity, and disaster preparedness.",
           "theme": "#E7F4EF",
           "source": "Down To Earth",
-          "url": "https://www.downtoearth.org.in/rivers/ganga-is-no-longer-a-perennial-river-warn-scientists"
+          "url": "https://www.downtoearth.org.in/climate-change/the-mountains-that-cop31-failed-to-put-on-the-map"
         },
         {
           "id": "env-2",
@@ -182,36 +182,36 @@
       "cards": [
         {
           "id": "ent-1",
-          "title": "Rome's Colosseum hosts Beast Games filming amid Italian authorities' concerns",
-          "image": "https://images.unsplash.com/photo-1631508935639-30cfc47ba9a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8QW5jaWVudCUyMEdhbWVzfGVufDF8MHx8fDE3OTcwNDA3MDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Rome, Italy",
-          "time": "Dec 12, 2026",
-          "content": "A row has erupted over the decision to film the latest series of Beast Games at the ancient Colosseum in Rome. Italian authorities, including Rome's council, have expressed concerns over the choice, citing a lack of consultation. The Colosseum Archaeological Park, which manages the site, had approved the filming, but the council argues it should have been asked first. MrBeast, whose real name is Jimmy Donaldson, is the world's most popular YouTuber with 530 million subscribers. His show, inspired by Netflix's Squid Game, features contestants competing for a $5 million prize. The controversy has sparked concerns about the potential impact on Rome's reputation, with some suggesting the decision could be damaging. Despite the concerns, the filming took place at night under careful supervision, and the Park received €2m for the shoot.",
+          "title": "Gotye sues Doechii for $10M over song sampling",
+          "image": "https://images.pexels.com/photos/23876550/pexels-photo-23876550.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Los Angeles",
+          "time": "Dec 13, 2026",
+          "content": "Australian musician Gotye, whose real name is Wouter de Backer, has filed a lawsuit against Doechii, claiming that the rapper's hit song Anxiety samples his song Somebody That I Used To Know without a proper license. Gotye is seeking at least $10 million, stating that he has not received any payment from the song. Doechii won the Grammy Award for Best Music Video for Anxiety in 2026. The lawsuit claims that negotiations between the artists' representatives never concluded, and the song was released without a finalized license agreement. Gotye's song Somebody That I Used To Know has been streamed over 2.6 billion times on Spotify, and its music video has been watched over 2.7 billion times on YouTube.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqn0d7njnw0jo"
+          "url": "https://www.bbc.com/news/articles/cm4gnkrgk4p0o"
         },
         {
           "id": "ent-2",
-          "title": "Film Critics Praise Performances and Diverse Films",
-          "image": "https://images.pexels.com/photos/27498055/pexels-photo-27498055.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Toronto, Canada",
-          "time": "Dec 12, 2026",
-          "content": "The article is a compilation of film reviews from various critics, including Caryn James and Nicholas Barber from BBC. The reviews cover a range of films, from Oscar-nominated dramas to comedies and animations. John Malkovich and Andrew Scott are both praised for their performances, with Malkovich receiving a Best Actor award at the Venice Film Festival. The article also highlights the work of young filmmakers, including 21-year-old Kane Parsons, who directed the low-budget horror film Backrooms. Other notable films include a documentary about the Harlem Renaissance, a stop-motion animation, and a film about a school trip to Naples. The article concludes with a mention of a film about a young girl who witnesses a brutal rape and the subsequent trauma she experiences.",
+          "title": "UK and Ireland Box Office Tops Pandemic-Era Numbers",
+          "image": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8NXx8Y2luZW1hfGVufDF8MHx8fDE3OTcxMjgwNjF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "UK",
+          "time": "Dec 13, 2026",
+          "content": "As the year comes to a close, the UK and Ireland box office has topped its pandemic-era numbers, with hits like The Odyssey, Spider-Man, and low-budget horror film Obsession. The year has seen a range of successful films, including the highest-grossing release of the year, Spider-Man, and the biggest-grossing documentary, the Oasis documentary. Other notable films include the crowd-pleasing adaptation of Andy Weir's novel, the highest-grossing Toy Story film, and the Oscar-winning biopic about Agnes, William Shakespeare's wife. The year has also seen a number of controversy-driven films, including the dark comedy that sparked a backlash over its marketing and the documentary that sparked a row over its portrayal of Theranos founder Elizabeth Holmes. The year's top-performing films have been recognized with numerous nominations, including seven Golden Globe nods for La Bola Negra.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/culture/article/20260409-the-best-films-of-2026"
+          "url": "https://www.bbc.co.uk/news/resources/idt-f0807e3b-79d5-4e94-942d-1a1211c5b24f"
         },
         {
           "id": "ent-3",
-          "title": "Take That to receive music award at 2027 Brit Awards",
-          "image": "https://images.pexels.com/photos/6532365/pexels-photo-6532365.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Manchester, UK",
-          "time": "Dec 12, 2026",
-          "content": "Take That, a popular British pop group formed in Manchester, will receive the Outstanding Contribution to Music award at the 2027 Brit Awards. The trio, comprising Gary Barlow, Howard Donald, and Mark Owen, will also perform at the ceremony in Manchester's Co-op Live arena in February, marking their eighth time performing at the event. With a successful career spanning over three decades, the group has released several hit albums and singles, and has won eight Brit Awards previously. This year's award recognizes their outstanding contributions to British music and popular culture, making it a fitting tribute to the city where their story began.",
+          "title": "Scrooge the Musical's Glasgow Opening Night Cancelled Due to Technical Rehearsals",
+          "image": "https://images.pexels.com/photos/12773957/pexels-photo-12773957.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Glasgow, UK",
+          "time": "Dec 13, 2026",
+          "content": "The opening night of Scrooge the Musical, starring Marti Pellow, has been cancelled in Glasgow due to additional technical rehearsals needed to ensure the safety of the cast and crew. The production requires an extra 24 hours to get everything perfect, and those with tickets for the original Saturday performance will receive an automatic refund. The show will now start on Sunday, and tickets for other performances remain available. Marti Pellow expressed his support for the decision, emphasizing the importance of prioritizing the well-being of everyone involved. Despite the initial disappointment, many ticket holders understand the necessity of ensuring a safe and high-quality show.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c64gnywzrgd7o"
+          "url": "https://www.bbc.com/news/articles/c5vg20vyny9ko"
         }
       ]
     },

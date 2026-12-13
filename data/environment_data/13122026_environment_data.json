@@ -1,0 +1,67 @@
+[
+    {
+        "id": "env-1",
+        "source": "Down To Earth",
+        "category": "environment",
+        "title": "The mountains that COP31 failed to put on the map",
+        "date": "2026-12-12T05:53:27.971Z",
+        "content": "High mountain regions are warming faster than the global average. Melting glaciers and declining snowfall threaten not only water supplies but also increase the risk of unstable mountain slopes, ice-and-rock avalanches and glacial lake outburst floods or GLOFs. At the recently concluded 31st UN climate summit (COP31) in Antalya, Turkey, Nepal and Bhutan sought to address this growing threat by proposing a separate agenda item on the impacts of climate change in mountainous regions. Their initiative followed the ice-and-rock avalanche on August 26, which triggered catastrophic flooding across parts of Nepal and Tibet. Nepal's government now puts the death toll at 4,027, including 3,915 people who had been reported missing and were subsequently declared dead. In their proposal, the two countries argued that mountain ecosystems, particularly those of the Hindu Kush Himalaya, were warming rapidly and facing mounting risks from glacier loss, water insecurity, biodiversity loss and extreme weather. \"These impacts endanger the lives and livelihoods of mountain communities and carry far-reaching consequences for the water, food, energy and economic security of billions of people living downstream. The growing frequency and severity of climate-induced disasters further underscore the urgent need for enhanced adaptation, strengthened transboundary cooperation, and equitable access to climate finance and support for loss and damage,\" the proposal said. Kyrgyzstan, too, had proposed an agenda item for COP31, seeking to institutionalise an annual dialogue on mountains and climate change. In its Sixth Assessment Report (AR6), the Intergovernmental Panel on Climate Change (IPCC) noted several climate impacts on mountains with high confidence like retreating glaciers and challenges for water supply, ecosystem integrity, agricultural and forestry activities, disaster preparedness and ecotourism. High mountain regions around the world are heating up rapidly – often at 1.5 to 2 times the global average rate. Near-term impacts of such warming include the destabilisation of mountain slopes resulting in more frequent and larger ice-rock avalanches similar to what occurred in Nepal in August, and greater risks of glacial lake outburst floods caused by the growth in the number of glacial lakes formed as glaciers retreat.",
+        "url": "https://www.downtoearth.org.in/climate-change/the-mountains-that-cop31-failed-to-put-on-the-map",
+        "rank": 1,
+        "ranking_score": 9.97,
+        "ranking_reason": "",
+        "ranking": {
+            "rank": 1,
+            "score": 9.97,
+            "base_score": 9.5,
+            "event_multiplier": 1.05,
+            "severity_multiplier": 1.0,
+            "freshness_multiplier": 1.0,
+            "source_multiplier": 1.0,
+            "source_count": 1,
+            "cluster_size": 1,
+            "analysis": {
+                "everyday_impact": 0,
+                "dont_miss": 0,
+                "human_consequence": 0,
+                "economic_impact": 0,
+                "political_significance": 0,
+                "health_significance": 50,
+                "scientific_significance": 40,
+                "entertainment_significance": 0,
+                "remarkability": 0,
+                "global_reach": 30,
+                "urgency": 20,
+                "severity_tier": 3,
+                "events": {
+                    "major_disaster": true,
+                    "mass_casualties": false,
+                    "pandemic": false,
+                    "election": false,
+                    "major_political_change": false,
+                    "major_economic_event": false,
+                    "major_award": false,
+                    "celebrity_death": false,
+                    "record_breaking": false,
+                    "unprecedented_event": false,
+                    "major_scientific_discovery": false,
+                    "major_technology_event": false
+                },
+                "reason": "",
+                "editorial_relevance": 70,
+                "publishable": true,
+                "rejection_reason": "",
+                "public_impact": 0,
+                "public_need_to_know": 0,
+                "public_concern": 0,
+                "technology_significance": 0
+            },
+            "selection_method": "llm_pairwise_top_k",
+            "representative_selection_method": "llm_pairwise_comparison",
+            "final_quality": {
+                "passed": true,
+                "reason": "The article reports a significant development in the environment category, specifically the alarming rate of warming in high mountain regions and its devastating impacts on water supplies, ecosystems, and human communities. The article provides concrete examples of the consequences of climate change in mountainous regions, including the recent disaster in Nepal, and highlights the need for urgent action and cooperation. The information is substantiated by the IPCC's Sixth Assessment Report and provides a clear reason for readers to care about this important issue."
+            }
+        }
+    }
+]

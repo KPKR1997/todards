@@ -1,0 +1,137 @@
+{
+    "date": "13122026",
+    "timestamp": "2026-12-13T07:49:17.761162",
+    "duration_seconds": 4703.84,
+    "stages_duration_seconds": {
+        "scrape": 1835.67,
+        "guardrails": 151.13,
+        "deduplication": 11.16,
+        "category_validation": 151.14,
+        "ranking": 347.1,
+        "processing": 2207.59,
+        "assembly": 0.02
+    },
+    "volume": {
+        "scraped_by_category": {
+            "Health": 0,
+            "Tech": 15,
+            "People": 35,
+            "Environment": 1,
+            "Economy": 5,
+            "Entertainment": 22
+        },
+        "total_scraped": 78,
+        "guardrail_passed": 78,
+        "guardrail_rejected": 0,
+        "dedup_removed": 0,
+        "category_reassignments": 0,
+        "final_articles": 10,
+        "final_categories": 4
+    },
+    "guardrail_rejections": [],
+    "article_safety": {
+        "files_seen": 5,
+        "articles_seen": 78,
+        "classified_safe": 58,
+        "classified_unsafe": 20,
+        "unsafe_removed": 0,
+        "unsafe_would_remove": 20,
+        "unclassified": 0,
+        "unclassified_retained": 0,
+        "model_errors": 0,
+        "file_errors": 0,
+        "dry_run": true
+    },
+    "deduplication": {},
+    "category_validation": {
+        "status": "completed",
+        "total_checked": 77,
+        "rejected_count": 10,
+        "rejected_articles": [
+            {
+                "title": "I tried to lower my biological age by 10 years in 10 weeks - here's how",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the concept of biological age, biohacking, and the author's personal experience in reducing their biological age, which is a health-related topic."
+            },
+            {
+                "title": "500 applications and no luck: A top student's battle to find a job in China",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the struggles of a young Chinese graduate, Xiao Zhang, in finding a job and the broader societal issues affecting her generation, which is more relevant to the 'people' category."
+            },
+            {
+                "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the personal life and experiences of Karan Johar, a film-maker, and explores his thoughts on family, parenting, and his own personal growth, which is more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the personal relationships and conflicts between Michael Palin, Eric Idle, and John Cleese, which falls under the 'people' category."
+            },
+            {
+                "title": "I'd rather sing Welsh anthem, says Katherine Jenkins after Fury v Joshua",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about Katherine Jenkins, a Welsh singer, and her thoughts on singing the Welsh national anthem, which is a people-related topic."
+            },
+            {
+                "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the BBC, its funding, and its importance, which is more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "I'd rather sing Welsh anthem, says Katherine Jenkins after Fury v Joshua",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses Katherine Jenkins, a singer, and her preference for singing the Welsh national anthem, which is a personal and human-interest story that falls under the 'people' category."
+            },
+            {
+                "title": "'I've got big boots to fill' - country DJ Earle",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article is primarily about the new presenter of BBC Radio 2's Country Show, Ben Earle, and his personal experience, making it a human-interest story that belongs in the 'people' category."
+            },
+            {
+                "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article focuses on Karan Johar's personal life, family, and experiences, which are more relevant to the 'people' category than 'entertainment', despite being a film director."
+            },
+            {
+                "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article primarily discusses the BBC, its director general, and the government's plans for its funding, which is a significant news development in the 'people' category."
+            }
+        ]
+    },
+    "llm_performance": {
+        "total_calls": 233,
+        "total_failures": 0,
+        "total_time_seconds": 301.94,
+        "prompt_tokens": 310686,
+        "response_tokens": 6354,
+        "total_tokens": 317040,
+        "usage_responses": 233,
+        "prompt_eval_seconds": 96.942,
+        "generation_seconds": 142.303,
+        "load_seconds": 47.815,
+        "server_total_seconds": 299.229,
+        "avg_response_time": 1.3
+    }
+}

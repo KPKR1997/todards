@@ -1,17 +1,17 @@
-TODARDS LLM PIPELINE EVALUATION — 12122026
-Execution timestamp: 2026-12-12T07:38:40.630319
-Pipeline duration: 67.8 minutes
+TODARDS LLM PIPELINE EVALUATION — 13122026
+Execution timestamp: 2026-12-13T07:49:17.761162
+Pipeline duration: 78.4 minutes
 
 Here is the evaluation:
 
-**Overall Run Health:** The pipeline duration is 67.8 minutes, which is 15.3% shorter than the previous recorded run. This indicates a relatively healthy run.
+**Overall Run Health:** The pipeline duration is 78.4 minutes, which is 15.7% longer than the previous recorded run. This increase in duration may warrant investigation. The scraped article volume has decreased from 104 to 78, which could be a normal fluctuation or a sign of a larger issue.
 
-**Scrape Volume:** The total scraped volume is 104 articles, which is a decrease from the previous recorded run. This change may warrant investigation.
+**Scrape Volume:** The total scraped articles are 78, with 10 final articles and 4 final categories. The volume by category is: Health (0), Tech (15), People (35), Environment (1), Economy (5), and Entertainment (22).
 
-**Semantic Deduplication:** The deduplication process removed 0 duplicate articles from the scraped volume, indicating that the deduplication process did not remove any duplicates.
+**Semantic Deduplication:** No duplicate articles were removed from the scraped articles, indicating that the deduplication process did not identify any duplicate content.
 
-**Source/Category Ingestion Anomalies:** There are no anomalies reported in the evidence-based observations.
+**Source/Category Ingestion Anomalies:** No anomalies were detected in the source/category ingestion process.
 
-**LLM Performance:** The LLM performance metrics indicate a successful run with 310 total calls, 0 total failures, and an average response time of 1.16 seconds. The total time spent in LLM processing is 359.14 seconds.
+**LLM Performance:** The LLM made 233 calls, with 0 failures, and the average response time was 1.3 seconds. The total processing time was 301.94 seconds, with 96.942 seconds spent on prompt evaluation, 142.303 seconds on generation, and 47.815 seconds on loading.
 
-**Next Practical Check:** Investigate the decrease in scraped article volume and verify that the pipeline is functioning correctly.
+**Next Practical Check:** Investigate the increase in pipeline duration and the decrease in scraped article volume to determine the cause of these changes.
