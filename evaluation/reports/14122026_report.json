@@ -1,0 +1,158 @@
+{
+    "date": "14122026",
+    "timestamp": "2026-12-14T08:49:54.478802",
+    "duration_seconds": 2886.69,
+    "stages_duration_seconds": {
+        "scrape": 1079.67,
+        "guardrails": 90.26,
+        "deduplication": 12.55,
+        "category_validation": 140.62,
+        "ranking": 270.5,
+        "processing": 1293.06,
+        "assembly": 0.0
+    },
+    "volume": {
+        "scraped_by_category": {
+            "Health": 0,
+            "Tech": 11,
+            "People": 44,
+            "Environment": 2,
+            "Economy": 4,
+            "Entertainment": 19
+        },
+        "total_scraped": 80,
+        "guardrail_passed": 80,
+        "guardrail_rejected": 0,
+        "dedup_removed": 0,
+        "category_reassignments": 0,
+        "final_articles": 7,
+        "final_categories": 3
+    },
+    "guardrail_rejections": [],
+    "article_safety": {
+        "files_seen": 5,
+        "articles_seen": 80,
+        "classified_safe": 56,
+        "classified_unsafe": 24,
+        "unsafe_removed": 0,
+        "unsafe_would_remove": 24,
+        "unclassified": 0,
+        "unclassified_retained": 0,
+        "model_errors": 0,
+        "file_errors": 0,
+        "dry_run": true
+    },
+    "deduplication": {},
+    "category_validation": {
+        "status": "completed",
+        "total_checked": 76,
+        "rejected_count": 13,
+        "rejected_articles": [
+            {
+                "title": "Nigeria immigration system breach - could your identity be at risk?",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.9,
+                "reason": "The article discusses a cyber-breach in Nigeria's immigration system, exposing sensitive personal information, which has implications for the security and privacy of individuals."
+            },
+            {
+                "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+                "from": "people",
+                "detected_category": "economy and business",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the economic agreement between Canada and India, highlighting the reduction or elimination of tariffs and the potential for increased trade between the two countries."
+            },
+            {
+                "title": "We have no money to keep national theatre going, says Michael Sheen",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the personal and professional life of Michael Sheen, the artistic director of Welsh National Theatre company, rather than entertainment in general."
+            },
+            {
+                "title": "TV actor Lee Majors dies aged 87",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article primarily reports on the life and career of a deceased actor, which falls under the 'people' category."
+            },
+            {
+                "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article primarily discusses the funding model for the BBC, a public service, and quotes the Director General and Prime Minister, making it most relevant to the 'people' category."
+            },
+            {
+                "title": "The Chase star in hospital after falling ill before panto",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the health and well-being of a celebrity, Mark Labbett, and is relevant to the 'people' category."
+            },
+            {
+                "title": "Journey drummer Deen Castronovo dies aged 62",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article is primarily about Deen Castronovo, a musician, and his personal life, making it more relevant to the 'people' category."
+            },
+            {
+                "title": "I first sang Burns songs aged five - now I've stayed on his farm",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the life and work of Robert Burns, a Scottish poet, and his connection to the Ellisland Farm, which is a historical and cultural aspect, fitting better into the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "Does the demise of TRNSMT mean the end of big music festivals in Scotland?",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article discusses the cultural significance of TRNSMT festival and its impact on the music industry, which falls under the 'people' category."
+            },
+            {
+                "title": "Fifty million albums but no Christmas number one",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article focuses on the life and career of musician Greg Lake, making it more relevant to the 'people' category than the current 'entertainment' category, despite some music-related content."
+            },
+            {
+                "title": "The Christian song that beat Vanilla Ice to Christmas number one",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about the Christian song Saviour's Day, which is a human-interest story, and falls under the 'people' category."
+            },
+            {
+                "title": "TV actor Lee Majors dies aged 87",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the life and career of Lee Majors, a TV actor, making it most relevant to the 'people' category."
+            },
+            {
+                "title": "Life on the waves amid the making of Blue Planet III",
+                "from": "entertainment",
+                "detected_category": "science and technology",
+                "confidence": 1.0,
+                "reason": "The article primarily discusses marine biology, fin whales, and the making of Blue Planet III, making it a clear fit for the 'science and technology' category."
+            }
+        ]
+    },
+    "llm_performance": {
+        "total_calls": 236,
+        "total_failures": 0,
+        "total_time_seconds": 230.41,
+        "prompt_tokens": 303566,
+        "response_tokens": 6244,
+        "total_tokens": 309810,
+        "usage_responses": 236,
+        "prompt_eval_seconds": 59.755,
+        "generation_seconds": 138.416,
+        "load_seconds": 17.988,
+        "server_total_seconds": 228.196,
+        "avg_response_time": 0.98
+    }
+}
