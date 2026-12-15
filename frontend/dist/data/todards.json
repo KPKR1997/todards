@@ -2,11 +2,11 @@
   "publication": {
     "brand": "Todards.",
     "subtitle": "The global today cards",
-    "issue": "Issue No. 118",
+    "issue": "Issue No. 119",
     "tagline": "THREE STORIES A DAY",
     "heroTitle": "A clearer world in three cards",
     "heroDescription": "Essential science and technology news, simplified.",
-    "publishedAt": "14 December 2026",
+    "publishedAt": "15 December 2026",
     "footerLeft": "Journalism Automated",
     "footerRight": "Simple news. Deeper understanding."
   },
@@ -21,36 +21,36 @@
       "cards": [
         {
           "id": "pp-1",
-          "title": "16 killed, dozens injured in China's 5.8 magnitude earthquake",
-          "image": "https://images.unsplash.com/photo-1650638727175-347f9f3a83c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8ZWFydGhxdWFrZSUyMHJlc2N1ZXxlbnwxfDB8fHwxNzk3MjE3MzExfDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Baiyin, China",
-          "time": "Dec 14, 2026",
-          "content": "At least sixteen people have died and dozens are injured after a magnitude 5.8 earthquake struck Gansu province in China's north-west. The earthquake, which hit Huining county in Baiyin city, had a depth of 10km and was followed by snowy weather and icy roads, complicating search and rescue operations. Authorities have dispatched hundreds of emergency responders to the area, where temperatures are sub-zero and many people are trapped in their homes or stuck in the rubble. Chinese President Xi Jinping has called for all-out efforts in search and rescue efforts to minimize casualties. Disaster relief teams are sending housing units, tents, stoves, and clothes to help survivors withstand the freezing temperatures. The earthquake has hit a region with a population of around 1.5 million people, and rescue efforts are ongoing.",
+          "title": "Seven migrants found dead in Zambia's Zambezi River",
+          "image": "https://images.pexels.com/photos/15742296/pexels-photo-15742296.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Zambia",
+          "time": "Dec 15, 2026",
+          "content": "The bodies of seven individuals, including six Ethiopians and one Zambian, were discovered in the Zambezi River in Zambia after a suspected drowning incident. The victims, aged 19-39, are believed to have died while attempting to cross the river on Saturday night. A local resident discovered the bodies on Monday morning while traveling to a market. Police suspect the Zambian may have been involved in facilitating the crossing of the Ethiopian nationals, but the cause of death remains under investigation. The bodies were buried in a nearby village due to their advanced state of decomposition, with the graves marked for possible exhumation. Thousands of migrants from the Horn of Africa embark on the perilous journey to South Africa each year in search of better economic opportunities.",
           "theme": "#F7ECEE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6p9d30727jro"
+          "url": "https://www.bbc.com/news/articles/cj3vgql02452o"
         },
         {
           "id": "pp-2",
-          "title": "Zambian President Accused of Restricting Democratic Freedoms",
-          "image": "https://images.unsplash.com/photo-1659174342084-1bc8e50c3e8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8WmFtYmlhbiUyMHByZXNpZGVudGlhbCUyMHBhbGFjZXxlbnwxfDB8fHwxNzk3MjE3NTU5fDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Zambia",
-          "time": "Dec 14, 2026",
-          "content": "Zambian President Hakainde Hichilema, once a symbol of resistance against an authoritarian government, has been accused by critics of adopting similar tactics, just four months after his second election victory. His opponents claim it is becoming increasingly difficult to exercise democratic freedoms, citing repeated restrictions on political gatherings and freedom of expression. The Catholic Church, which fiercely defended Hichilema during his detention, is now sounding the alarm over his presidency. His main political rival is behind bars on treason charges, a stark contrast to Hichilema's own experience nine years ago. The Zambian government has rejected these characterizations, insisting that democratic freedoms and the rule of law remain intact.",
+          "title": "Democrats Seek Bipartisan Support in New Congress",
+          "image": "https://images.pexels.com/photos/32017642/pexels-photo-32017642.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Washington, USA",
+          "time": "Dec 15, 2026",
+          "content": "As the new Congress convenes in January, Democrats, who have gained significant majorities, may attempt to pass legislation with veto-proof majorities by appealing to Republicans who are unhappy with President Donald Trump's policies. Democrats could focus on popular issues like tariffs, the Iran war, and Trump's construction projects, which are unpopular among some Republicans. With only 17% of House Republicans and 25% of Senate Republicans needed to override a veto, it may be possible to find common ground and pass legislation despite Trump's objections. The combination of Democratic majorities and Trump's declining popularity could make it easier to find bipartisan support. However, it remains to be seen which issues will garner enough support from Republicans to make a significant impact.",
           "theme": "#F7ECEE",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/crz9dln5z720o"
+          "source": "CNN",
+          "url": "https://edition.cnn.com/2026/12/14/politics/democrats-veto-proof-congress"
         },
         {
           "id": "pp-1",
-          "title": "Trump Hosts G20 Summit at Miami Golf Resort",
-          "image": "https://images.pexels.com/photos/37820376/pexels-photo-37820376.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Miami, USA",
-          "time": "Dec 14, 2026",
-          "content": "President Donald Trump is hosting the Group of 20 (G20) summit at his Trump National Doral golf resort in Miami, Florida. The event is expected to focus on economic issues and will feature a bilateral meeting with Chinese President Xi Jinping. Trump has sought to showcase his properties and has excluded certain countries and organizations from attending the summit. The event has been criticized for its potential conflicts of interest and lack of clear goals. Despite these concerns, Trump remains excited about the event, viewing it as a chance to show off the best of what America has to offer.",
+          "title": "Ghana passes LGBT bill, heads to President for signature",
+          "image": "https://images.pexels.com/photos/8553403/pexels-photo-8553403.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Ghana",
+          "time": "Dec 15, 2026",
+          "content": "Ghana's parliament has passed a controversial bill imposing strict restrictions on LGBT rights for a third time, sending it to President John Mahama for signature. The bill, which provides for prison sentences and fines for same-sex activities, has been widely condemned as discriminatory by local and international human rights groups. The revised bill exempts certain professionals, but critics argue it still targets LGBT individuals and their supporters. Ghanaian LGBT advocacy group Rightify Ghana has urged the president not to sign the bill into law and warned of threats to families and organizations that provide support to LGBT people.",
           "theme": "#F7F1DE",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/13/politics/trump-g20-leaders-host-doral"
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/c623jdlzrx2mo"
         }
       ]
     },
@@ -64,36 +64,36 @@
       "cards": [
         {
           "id": "st-1",
-          "title": "Roman Telescope Reveals Hidden Wonders of Orion Nebula",
-          "image": "https://images.pexels.com/photos/30081947/pexels-photo-30081947.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Greenbelt, Maryland",
-          "time": "Dec 13, 2026",
-          "content": "NASA's Roman Space Telescope has captured a stunning new image of the Orion Nebula, a vast cosmic factory where stars and planets are born. The image, one of seven unveiled Monday, reveals hidden wonders and is the result of a bonus activity during the telescope's commissioning schedule. The Orion Nebula is close and luminous, making it visible to the naked eye, and is an enormous stellar nursery where new generations of stars are coming to life. Roman's first portrait of the nebula covers a larger area than previous images, offering astronomers a fresh perspective on the dusty environments where planetary systems develop. The telescope's near-infrared light reveals protostars shrouded in dust, wild cavities, and jets, providing scientists with new insights into the process of star and planet formation.",
+          "title": "Scientists Solve Ancient Mysteries, Revealing Surprising Truths",
+          "image": "https://images.pexels.com/photos/31028132/pexels-photo-31028132.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Pisa, Italy",
+          "time": "Dec 15, 2026",
+          "content": "In 2026, scientists made significant breakthroughs in solving historical mysteries, including the deaths of Grand Duke Francesco I de' Medici and his wife, Bianca Cappello, which was previously believed to be the result of assassination but was found to be due to malaria. Researchers also virtually unrolled and deciphered an ancient Roman papyrus scroll that had been buried for nearly 2,000 years. Additionally, a study revealed that Homo floresiensis, a small human relative, scavenged the leftovers of large animals hunted by Komodo dragons, rather than hunting them themselves. Other historical mysteries solved in 2026 included the confirmation that Thomas Jefferson fathered children with Sally Hemings, and the identification of the remains of Sir John Franklin's crew members. However, some mysteries remain unsolved, including the discovery of a",
           "theme": "#EBF2FA",
-          "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/nasas-roman-space-telescope-reveals-what-has-been-hiding-inside-the-orion-nebula/"
+          "source": "CNN",
+          "url": "https://edition.cnn.com/2026/12/15/science/historical-mysteries-science-solved"
         },
         {
           "id": "st-2",
-          "title": "Ancient Galaxy Group Stops Star Formation Surprisingly Early",
-          "image": "https://images.unsplash.com/photo-1538370965046-79c0d6907d47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8YW5jaWVudCUyMGdhbGF4eXxlbnwxfDB8fHwxNzk3MTI2NTc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Japan",
-          "time": "Dec 13, 2026",
-          "content": "Astronomers have discovered a remarkably ancient galaxy group that contains a galaxy that stopped forming stars surprisingly early in cosmic history. This galaxy, known as COSMOS-1047519, stopped producing new stars just 1.3 billion years after the Big Bang, while its neighbors remained active stellar factories. An international research team led by Takumi Kakimoto investigated the galaxy using ground-based telescopes and the Subaru Telescope, finding that quiescent galaxies like COSMOS-1047519 are more likely to inhabit densely populated regions of the universe. The discovery raises questions about how a galaxy's surroundings influence its evolution, with possible explanations including gravitational interactions and supermassive black holes. The findings suggest that galactic environments can influence the decline of star formation, but more research is needed to understand when this relationship first became widespread.",
+          "title": "AI speeds up encryption flaws, warns Cloudflare CEO Matthew Prince",
+          "image": "https://images.unsplash.com/photo-1633311905139-7b6088a69e33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MTB8fF9BSSUyMHRlY2hub2xvZ3l8ZW58MXwwfHx8MTc5NzM0OTk0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Washington, USA",
+          "time": "Dec 15, 2026",
+          "content": "Cloudflare CEO Matthew Prince warns that the internet may become more vulnerable in the short term as AI exposes long-hidden security flaws. Prince believes AI is accelerating the timeline for undermining current encryption protocols, which could put sensitive data at risk. However, he also sees AI as an opportunity for businesses to identify and fix these vulnerabilities, making the internet safer in the long run. This comes as Cloudflare moves to upgrade its protections and launches Cloudflare Everywhere, a new platform designed to make running AI agents more efficient. The company's shares jumped 9% after the announcements, with the stock up 59% year-to-date.",
           "theme": "#EBF2FA",
-          "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/ancient-dead-galaxy-raises-new-questions-about-the-early-universe/"
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html"
         },
         {
           "id": "t-3",
-          "title": "European Investors Back Energy Storage Startups to Cut Asia Ties",
-          "image": "https://images.pexels.com/photos/38298900/pexels-photo-38298900.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "London, UK",
-          "time": "Dec 13, 2026",
-          "content": "European investors are pumping billions of euros into startups that develop energy storage, batteries, and fuels, with the goal of reducing the continent's reliance on Asian supply chains and meeting the growing demand for power from artificial intelligence. The push comes as Asia dominates the production of clean energy technologies, with China producing over 90% of the world's polysilicon and over 80% of global lithium-ion battery production capacity. European investors are backing companies that develop innovative energy storage solutions, such as Molyon's next-generation lithium-sulfur batteries and Ore Energy's iron-air batteries that can store renewable energy for up to 100 hours. These startups aim to help Europe overcome its energy challenges, including high costs, reliance on imports, and grid bottlenecks, and potentially create new export opportunities for the region.",
+          "title": "OpenAI CEO Meets Lawmakers to Discuss AI Regulation and Safety Standards",
+          "image": "https://images.unsplash.com/photo-1781444504181-e2cd9e19f37e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8T3BlbkFJJTIwbG9nb3xlbnwxfDB8fHwxNzk3MzUwMTM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Washington, D.C.",
+          "time": "Dec 15, 2026",
+          "content": "OpenAI CEO Sam Altman and President Greg Brockman will meet with US lawmakers and the Trump administration to discuss their vision for artificial intelligence regulation. They will urge mandatory safety standards and propose a potential new federal agency focused on AI. This comes after the midterm elections, which have shifted the regulatory landscape, and as leading AI companies, including OpenAI, Anthropic, and Microsoft, seek to shape the future of AI regulation.",
           "theme": "#EBF2FA",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
+          "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
         }
       ]
     },

@@ -1,17 +1,15 @@
-TODARDS LLM PIPELINE EVALUATION — 14122026
-Execution timestamp: 2026-12-14T08:49:54.478802
-Pipeline duration: 48.1 minutes
+TODARDS LLM PIPELINE EVALUATION — 15122026
+Execution timestamp: 2026-12-15T21:59:13.322641
+Pipeline duration: 80.6 minutes
 
 Here is the evaluation:
 
-**Overall Run Health:** The pipeline duration is 48.1 minutes, which is 38.6% shorter than the previous recorded run. This indicates a healthy run.
+**Overall Run Health:** The pipeline duration is 80.6 minutes, which is 67.5% longer than the previous recorded run. This increase in duration may warrant investigation. The scraped article volume has increased from 80 to 109, which is a positive trend.
 
-**Scrape Volume:** The total scraped volume is 80, which is an increase of 2 articles compared to the previous recorded run. This is a minor change and does not warrant investigation.
+**Semantic Deduplication:** The deduplication process removed 0 duplicate articles from the 109 scraped articles, indicating that the deduplication process is not removing any duplicates. This may be a sign of a stable and efficient deduplication process.
 
-**Semantic Deduplication:** The deduplication process removed 0 duplicate articles from the 80 scraped articles, which is 0.0% of the scraped volume. This is a normal outcome and does not indicate any issues.
+**Source/Category Ingestion Anomalies:** There are no anomalies reported in the evidence-based observations. The scraped article volume has increased, but this is not necessarily an anomaly.
 
-**Source/Category Ingestion Anomalies:** There are no anomalies reported in the evidence-based observations.
+**LLM Performance:** The LLM performance metrics are generally healthy, with 0 failures and an average response time of 0.98 seconds. The total tokens processed is 408338, and the total time spent is 312.02 seconds.
 
-**LLM Performance:** The LLM performance metrics are all normal, with no failures reported and an average response time of 0.98 seconds. The total tokens processed is 309,810, and the total time spent is 230.41 seconds.
-
-**Next Practical Check:** Verify the pipeline's performance and scrape volume over the next few runs to ensure that the shorter duration is a consistent trend.
+**Next Practical Check:** Investigate the cause of the increased pipeline duration and review the scraped article volume to ensure it is within expected ranges.

@@ -1,0 +1,221 @@
+{
+    "date": "15122026",
+    "timestamp": "2026-12-15T21:59:13.322641",
+    "duration_seconds": 4833.87,
+    "stages_duration_seconds": {
+        "scrape": 1297.19,
+        "guardrails": 127.9,
+        "deduplication": 11.93,
+        "category_validation": 185.24,
+        "ranking": 377.43,
+        "processing": 2834.03,
+        "assembly": 0.07
+    },
+    "volume": {
+        "scraped_by_category": {
+            "Health": 0,
+            "Tech": 22,
+            "People": 53,
+            "Environment": 2,
+            "Economy": 10,
+            "Entertainment": 22
+        },
+        "total_scraped": 109,
+        "guardrail_passed": 109,
+        "guardrail_rejected": 0,
+        "dedup_removed": 0,
+        "category_reassignments": 0,
+        "final_articles": 6,
+        "final_categories": 2
+    },
+    "guardrail_rejections": [],
+    "article_safety": {
+        "files_seen": 5,
+        "articles_seen": 109,
+        "classified_safe": 78,
+        "classified_unsafe": 31,
+        "unsafe_removed": 0,
+        "unsafe_would_remove": 31,
+        "unclassified": 0,
+        "unclassified_retained": 0,
+        "model_errors": 0,
+        "file_errors": 0,
+        "dry_run": true
+    },
+    "deduplication": {},
+    "category_validation": {
+        "status": "completed",
+        "total_checked": 101,
+        "rejected_count": 22,
+        "rejected_articles": [
+            {
+                "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses the appointment of a person to a key position and their potential conflicts of interest, which falls under the people category."
+            },
+            {
+                "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses Nvidia's stock performance and the reinstatement of its CEO, which is a business-related news development."
+            },
+            {
+                "title": "",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article discusses stock market trends, valuation multiples, and investment strategies, making it more relevant to the 'economy and business' category than the current category 'science and technology'."
+            },
+            {
+                "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses Oracle's financial performance and cloud revenue, which is a significant development in the technology and business sectors."
+            },
+            {
+                "title": "Tesla's self-driving system approved for whole of EU",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article discusses Tesla's self-driving system and its approval in the European Union, which is a scientific and technological development."
+            },
+            {
+                "title": "Dangerous AI incident could be weeks away, warns PM",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article discusses the risks and potential dangers of artificial intelligence, which falls under the science and technology category."
+            },
+            {
+                "title": "'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
+                "from": "people",
+                "detected_category": "entertainment",
+                "confidence": 0.8,
+                "reason": "The article is primarily about the Glastonbury festival, its lineup, and performances, which falls under the entertainment category."
+            },
+            {
+                "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on Warren Buffett's philanthropic efforts and legacy, including his decision to leave millions for his employees, which aligns with the 'people' category."
+            },
+            {
+                "title": "Tesla's self-driving system approved for whole of EU",
+                "from": "economy and business",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article is primarily about Tesla's self-driving system, which is a technological innovation, making 'science and technology' the most relevant category."
+            },
+            {
+                "title": "Dangerous AI incident could be weeks away, warns PM",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the Prime Minister's warnings and statements regarding AI, which falls under the 'people' category, with some tangential mentions of economic and business implications."
+            },
+            {
+                "title": "London City Lionesses are the new kids on the block in women’s soccer",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the London City Lionesses, a women's soccer team, and its owner Michele Kang, rather than the entertainment aspect of soccer."
+            },
+            {
+                "title": "Katie Price pays tribute to mum Amy, 74, after her death",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article primarily focuses on the personal life and death of Katie Price's mother, Amy, and its connection to the entertainment category is minimal, making 'people' the most relevant category."
+            },
+            {
+                "title": "Katie Price pays tribute to mum Amy, 74, after her death",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article is primarily about Katie Price and her family's experience with the loss of her mother, Amy, which falls under the 'people' category."
+            },
+            {
+                "title": "Clare Balding named as new Desert Island Discs presenter",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about Clare Balding, a well-known sports presenter, being named as the new host of Desert Island Discs, which is a significant event in the entertainment industry."
+            },
+            {
+                "title": "US star Dionne Warwick, 86, announces retirement from performing",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about the life and career of Dionne Warwick, a famous singer, and her retirement from performing, making it more relevant to the 'people' category."
+            },
+            {
+                "title": "South Africa's poet laureate Wally Serote dies aged 82",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article is primarily about the life and legacy of Wally Serote, an anti-apartheid activist and poet, which falls under the 'people' category."
+            },
+            {
+                "title": "'I felt cursed': How vocal struggles shaped SOAK's most personal record",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article focuses on the personal experiences and emotions of the singer-songwriter, making it more relevant to the 'people' category."
+            },
+            {
+                "title": "Singing could help with Parkinson's, study suggests",
+                "from": "entertainment",
+                "detected_category": "health",
+                "confidence": 0.8,
+                "reason": "The article discusses a study suggesting that singing could help with Parkinson's, which falls under the 'health' category."
+            },
+            {
+                "title": "US star Dionne Warwick, 86, announces retirement from performing",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about Dionne Warwick's retirement from performing, which is a human-interest story and a personal announcement, making it a good fit for the 'people' category."
+            },
+            {
+                "title": "'I felt cursed': How vocal struggles shaped SOAK's most personal record",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article primarily focuses on the personal struggles and experiences of singer-songwriter SOAK, with little to no connection to the entertainment industry."
+            },
+            {
+                "title": "Son makes film about dad's final days in hospice care",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about the personal experience and emotions of the author, as well as the hospice care and charity work, which falls under the 'people' category."
+            },
+            {
+                "title": "Daisy May Cooper on how she adapted after divorce",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on Daisy May Cooper's personal life, including her experiences with divorce and her relationship with her mother, which is more relevant to the 'people' category than 'entertainment'."
+            }
+        ]
+    },
+    "llm_performance": {
+        "total_calls": 319,
+        "total_failures": 0,
+        "total_time_seconds": 312.02,
+        "prompt_tokens": 400188,
+        "response_tokens": 8150,
+        "total_tokens": 408338,
+        "usage_responses": 319,
+        "prompt_eval_seconds": 90.049,
+        "generation_seconds": 181.506,
+        "load_seconds": 18.38,
+        "server_total_seconds": 308.106,
+        "avg_response_time": 0.98
+    }
+}
