@@ -1,0 +1,207 @@
+{
+    "date": "16122026",
+    "timestamp": "2026-12-16T08:35:39.428848",
+    "duration_seconds": 3396.24,
+    "stages_duration_seconds": {
+        "scrape": 950.58,
+        "guardrails": 118.38,
+        "deduplication": 11.8,
+        "category_validation": 180.72,
+        "ranking": 308.24,
+        "processing": 1826.47,
+        "assembly": 0.02
+    },
+    "volume": {
+        "scraped_by_category": {
+            "Health": 0,
+            "Tech": 23,
+            "People": 50,
+            "Environment": 2,
+            "Economy": 6,
+            "Entertainment": 26
+        },
+        "total_scraped": 107,
+        "guardrail_passed": 107,
+        "guardrail_rejected": 0,
+        "dedup_removed": 0,
+        "category_reassignments": 0,
+        "final_articles": 7,
+        "final_categories": 3
+    },
+    "guardrail_rejections": [],
+    "article_safety": {
+        "files_seen": 5,
+        "articles_seen": 107,
+        "classified_safe": 67,
+        "classified_unsafe": 40,
+        "unsafe_removed": 0,
+        "unsafe_would_remove": 40,
+        "unclassified": 0,
+        "unclassified_retained": 0,
+        "model_errors": 0,
+        "file_errors": 0,
+        "dry_run": true
+    },
+    "deduplication": {},
+    "category_validation": {
+        "status": "completed",
+        "total_checked": 102,
+        "rejected_count": 20,
+        "rejected_articles": [
+            {
+                "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on a news development involving a specific person, President Donald Trump, and his interactions with other individuals, including Chinese President Xi Jinping, rather than a scientific or technological discovery or innovation."
+            },
+            {
+                "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.9,
+                "reason": "The article is primarily about Coinbase's launch of stock perpetual futures, a financial product that is a key aspect of the economy and business category."
+            },
+            {
+                "title": "Oracle pops 10% as analysts applaud earnings momentum",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses Oracle's earnings momentum and its ability to capitalize on artificial intelligence infrastructure demand, which is more relevant to the people category than science and technology."
+            },
+            {
+                "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses the impact of artificial intelligence on workforce reductions and employee negotiations, which falls under the 'people' category."
+            },
+            {
+                "title": "Briefing Room",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses market trends, company earnings, and stock prices, which is more relevant to the economy and business category."
+            },
+            {
+                "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article is primarily about the stock performance of Nvidia, a technology company, and its relation to the CEO's return, which is a business development."
+            },
+            {
+                "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the arrival of the singularity, a hypothetical moment at which technology becomes more intelligent than humans, and the recent AI-enabled mathematical breakthroughs that support this claim."
+            },
+            {
+                "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+                "from": "people",
+                "detected_category": "science and technology",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the advancement of AI technology and its potential impact, which is more relevant to the 'science and technology' category than 'people'."
+            },
+            {
+                "title": "Dionne Warwick is retiring, once again proving she is in a class by herself",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article focuses on the personal and professional life of Dionne Warwick, including her retirement from performing, rather than the entertainment aspect of her career."
+            },
+            {
+                "title": "Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on Huw Edwards, a public figure, and the controversy surrounding his documentary, which is a significant human-interest story."
+            },
+            {
+                "title": "Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses Huw Edwards, a former BBC newsreader, and his criminal conviction, which is a significant event in the people category."
+            },
+            {
+                "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses a lawsuit involving US President Donald Trump, which falls under the 'people' category"
+            },
+            {
+                "title": "Katie Price pays tribute to mum Amy, 74, after her death",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily about Katie Price's mother, Amy, and her death, which is a human-interest story and a significant event in the life of a public figure."
+            },
+            {
+                "title": "Katie Price pays tribute to mum Amy, 74, after her death",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about the death of Katie Price's mother Amy, a personal and human-interest story that falls under the 'people' category."
+            },
+            {
+                "title": "US star Dionne Warwick, 86, announces retirement from performing",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on Dionne Warwick's retirement from performing, which is a significant personal and professional development, making it most relevant to the 'people' category."
+            },
+            {
+                "title": "US star Dionne Warwick, 86, announces retirement from performing",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily about Dionne Warwick's retirement and her life in the entertainment industry, making 'people' a more relevant category than 'entertainment' alone."
+            },
+            {
+                "title": "South Africa's poet laureate Wally Serote dies aged 82",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily reports on the life and activism of Wally Serote, a South African poet and anti-apartheid activist, which falls under the 'people' category."
+            },
+            {
+                "title": "Singing could help with Parkinson's, study suggests",
+                "from": "entertainment",
+                "detected_category": "health",
+                "confidence": 0.8,
+                "reason": "The article discusses a study on singing and its potential benefits for people with Parkinson's disease, which falls under the 'health' category."
+            },
+            {
+                "title": "US star Dionne Warwick, 86, announces retirement from performing",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on Dionne Warwick's retirement from performing and her career milestones, making it more relevant to the 'people' category than the current 'entertainment' category."
+            },
+            {
+                "title": "Son makes film about dad's final days in hospice care",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the personal story of Tom Sargeant and his family's experience with the hospice, which falls under the 'people' category."
+            }
+        ]
+    },
+    "llm_performance": {
+        "total_calls": 316,
+        "total_failures": 0,
+        "total_time_seconds": 298.51,
+        "prompt_tokens": 404756,
+        "response_tokens": 8447,
+        "total_tokens": 413203,
+        "usage_responses": 316,
+        "prompt_eval_seconds": 78.634,
+        "generation_seconds": 187.25,
+        "load_seconds": 14.41,
+        "server_total_seconds": 295.525,
+        "avg_response_time": 0.94
+    }
+}

@@ -2,11 +2,11 @@
   "publication": {
     "brand": "Todards.",
     "subtitle": "The global today cards",
-    "issue": "Issue No. 119",
+    "issue": "Issue No. 120",
     "tagline": "THREE STORIES A DAY",
     "heroTitle": "A clearer world in three cards",
     "heroDescription": "Essential science and technology news, simplified.",
-    "publishedAt": "15 December 2026",
+    "publishedAt": "16 December 2026",
     "footerLeft": "Journalism Automated",
     "footerRight": "Simple news. Deeper understanding."
   },
@@ -21,36 +21,36 @@
       "cards": [
         {
           "id": "pp-1",
-          "title": "Seven migrants found dead in Zambia's Zambezi River",
-          "image": "https://images.pexels.com/photos/15742296/pexels-photo-15742296.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Zambia",
-          "time": "Dec 15, 2026",
-          "content": "The bodies of seven individuals, including six Ethiopians and one Zambian, were discovered in the Zambezi River in Zambia after a suspected drowning incident. The victims, aged 19-39, are believed to have died while attempting to cross the river on Saturday night. A local resident discovered the bodies on Monday morning while traveling to a market. Police suspect the Zambian may have been involved in facilitating the crossing of the Ethiopian nationals, but the cause of death remains under investigation. The bodies were buried in a nearby village due to their advanced state of decomposition, with the graves marked for possible exhumation. Thousands of migrants from the Horn of Africa embark on the perilous journey to South Africa each year in search of better economic opportunities.",
+          "title": "Man charged with 29 counts of manslaughter over Pike River mining disaster",
+          "image": "https://images.unsplash.com/photo-1523848309072-c199db53f137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8bWluaW5nJTIwZXF1aXBtZW50fGVufDF8MHx8fDE3OTczODg4Nzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "New Zealand",
+          "time": "Dec 16, 2026",
+          "content": "A man has been arrested and charged with 29 counts of manslaughter in connection with the 2010 Pike River mining disaster in New Zealand. The disaster, which occurred 16 years ago, resulted in the deaths of 29 men and the only two miners who escaped were unable to recover the remains of their colleagues. The investigation, which was reopened in 2018, uncovered new evidence about the cause of the explosion and determined that there was sufficient evidence to proceed with charges. The arrest and charging of the suspect marks a significant step forward in bringing justice to the victims' families, who have been waiting for answers for 16 years. The investigation has been one of the most complex in New Zealand's history, and it has cost NZ$35m since 2018.",
           "theme": "#F7ECEE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cj3vgql02452o"
+          "url": "https://www.bbc.com/news/articles/ckx27depy2p6o"
         },
         {
           "id": "pp-2",
-          "title": "Democrats Seek Bipartisan Support in New Congress",
-          "image": "https://images.pexels.com/photos/32017642/pexels-photo-32017642.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Washington, USA",
-          "time": "Dec 15, 2026",
-          "content": "As the new Congress convenes in January, Democrats, who have gained significant majorities, may attempt to pass legislation with veto-proof majorities by appealing to Republicans who are unhappy with President Donald Trump's policies. Democrats could focus on popular issues like tariffs, the Iran war, and Trump's construction projects, which are unpopular among some Republicans. With only 17% of House Republicans and 25% of Senate Republicans needed to override a veto, it may be possible to find common ground and pass legislation despite Trump's objections. The combination of Democratic majorities and Trump's declining popularity could make it easier to find bipartisan support. However, it remains to be seen which issues will garner enough support from Republicans to make a significant impact.",
+          "title": "UN expresses concern over Haiti gang operation deaths",
+          "image": "https://images.pexels.com/photos/40502140/pexels-photo-40502140.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Port-au-Prince, Haiti",
+          "time": "Dec 16, 2026",
+          "content": "The United Nations has expressed deep concern over the deaths of nearly 300 people in Haiti during a recent security operation against criminal gangs. The UN human rights chief, Volker Türk, described the situation as 'grave' and warned that the true number of casualties may be higher. The operation, which involved Haitian forces and troops from El Salvador, came amid reports of gang violence, including killings, sexual abuse, and extortion. The UN has called for a prompt investigation into the conduct of the operation and the use of helicopters and drones. The crisis in Haiti has been ongoing for years, with the country being controlled by powerful gangs.",
           "theme": "#F7ECEE",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/14/politics/democrats-veto-proof-congress"
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/cqly40gg0jglo"
         },
         {
           "id": "pp-1",
-          "title": "Ghana passes LGBT bill, heads to President for signature",
-          "image": "https://images.pexels.com/photos/8553403/pexels-photo-8553403.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Ghana",
-          "time": "Dec 15, 2026",
-          "content": "Ghana's parliament has passed a controversial bill imposing strict restrictions on LGBT rights for a third time, sending it to President John Mahama for signature. The bill, which provides for prison sentences and fines for same-sex activities, has been widely condemned as discriminatory by local and international human rights groups. The revised bill exempts certain professionals, but critics argue it still targets LGBT individuals and their supporters. Ghanaian LGBT advocacy group Rightify Ghana has urged the president not to sign the bill into law and warned of threats to families and organizations that provide support to LGBT people.",
+          "title": "Classical Ballet Helps Young People in Nairobi's Kibera Slum",
+          "image": "https://images.pexels.com/photos/12334698/pexels-photo-12334698.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Nairobi, Kenya",
+          "time": "Dec 16, 2026",
+          "content": "In Nairobi's largest slum, Kibera, classical ballet is an unlikely escape for many young people, including 14-year-old Lydia Akoth. She attends dance classes at Project Elimu, a community organisation that uses dance and education to support young people, after her parents couldn't afford her school fees. The organisation was founded by Kenyan dancer Mike Wamaya, who believes that the arts can help children achieve their potential and find a different path in life. Wamaya's own experience, growing up in poverty and finding solace in dance, has driven his work. He believes that persistence learned through dance can help children long after they leave the studio. The organisation offers ballet classes, academic support, and meals, funded by charities and well-wishers.",
           "theme": "#F7F1DE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c623jdlzrx2mo"
+          "url": "https://www.bbc.com/news/articles/cqvg25dxv73eo"
         }
       ]
     },
@@ -64,14 +64,14 @@
       "cards": [
         {
           "id": "st-1",
-          "title": "Scientists Solve Ancient Mysteries, Revealing Surprising Truths",
-          "image": "https://images.pexels.com/photos/31028132/pexels-photo-31028132.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Pisa, Italy",
-          "time": "Dec 15, 2026",
-          "content": "In 2026, scientists made significant breakthroughs in solving historical mysteries, including the deaths of Grand Duke Francesco I de' Medici and his wife, Bianca Cappello, which was previously believed to be the result of assassination but was found to be due to malaria. Researchers also virtually unrolled and deciphered an ancient Roman papyrus scroll that had been buried for nearly 2,000 years. Additionally, a study revealed that Homo floresiensis, a small human relative, scavenged the leftovers of large animals hunted by Komodo dragons, rather than hunting them themselves. Other historical mysteries solved in 2026 included the confirmation that Thomas Jefferson fathered children with Sally Hemings, and the identification of the remains of Sir John Franklin's crew members. However, some mysteries remain unsolved, including the discovery of a",
+          "title": "Middle Ages Saw Emergence of European Dog Breeds",
+          "image": "https://images.pexels.com/photos/17215671/pexels-photo-17215671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Europe",
+          "time": "Dec 16, 2026",
+          "content": "A new study published in Nature reveals that the genetic lineages behind many European dog breeds emerged during the Middle Ages, not during the 19th and 20th centuries when most breeds were formally established. The study, led by researchers from the Centre for Research in Agricultural Genomics, analyzed the genomes of 51 ancient dogs from Spain, Germany, and Hungary, combining them with 30 previously published ancient dog genomes and 331 modern breeds. The findings show that European dogs were already distributed across much of the continent by the end of the Neolithic, approximately 4,000 years ago, and that the population remained stable for thousands of years. The study also suggests that the emergence of new canine lineages during the Middle Ages was influenced by social, economic, and cultural changes. This research has implications for the understanding of canine evolution and may eventually benefit human health through the study of complex diseases shared between dogs and humans.",
           "theme": "#EBF2FA",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/15/science/historical-mysteries-science-solved"
+          "source": "SciTechDaily",
+          "url": "https://scitechdaily.com/ancient-dna-challenges-what-we-knew-about-the-origins-of-modern-dog-breeds/"
         },
         {
           "id": "st-2",
@@ -182,36 +182,36 @@
       "cards": [
         {
           "id": "ent-1",
-          "title": "Lacey Turner Withdraws from Strictly Come Dancing Due to Suspected Broken Rib",
-          "image": "https://images.pexels.com/photos/31780692/pexels-photo-31780692.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Elstree Studios",
-          "time": "Dec 14, 2026",
-          "content": "EastEnders star Lacey Turner has been forced to withdraw from Strictly Come Dancing after sustaining a suspected broken rib during the show's dress rehearsal. Turner's agent confirmed that the actress suffered the injury on Saturday and after medical advice, it was decided she wouldn't continue with her performance. Turner and her dance partner Vito Coppola were set to appear in Saturday's semi-final show, but unfortunately, their journey ended abruptly. The remaining contestants, including Dani Dyer, Delta Goodrem, John Nellis, and Tabby Stoecker, will continue to compete for a spot in the final. Turner is best known for her role as Stacey Slater on EastEnders and has won several awards for her performances.",
+          "title": "Year's Best Podcasts: Autobiographies, Histories, and True Stories Revealed",
+          "image": "https://images.pexels.com/photos/40663807/pexels-photo-40663807.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "New York City, USA",
+          "time": "Dec 16, 2026",
+          "content": "The article highlights the best podcasts of the year, featuring a range of topics and styles. Sayre Quevedo's autobiographical series 'Reaching Out' follows his quest to track down his father, and Ira Glass praises it. Sarah Koenig's 'Metro' explores everyday stories of New Yorkers, while 'Unruly History' delves into lesser-known historical figures. 'Dr. Skin' examines the infamous dermatologist Albert Kligman and his experiments on prisoners. Other podcasts include 'Biker Gangs', 'Art Story', 'Murder', and 'A Great Book', which features conversations with writers and thinkers. The article concludes by highlighting the gripping 'Austin Tice' podcast, which searches for a US marine-turned-journalist who went missing in Syria 14 years ago.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cwe85exggxx3o"
+          "url": "https://www.bbc.com/culture/article/20260318-the-best-podcasts-of-2026"
         },
         {
           "id": "ent-2",
-          "title": "JK Rowling to Miss Harry Potter TV Series Premiere in London",
-          "image": "https://images.pexels.com/photos/31252762/pexels-photo-31252762.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Londons Leicester Square, UK",
-          "time": "Dec 14, 2026",
-          "content": "JK Rowling, author of the Harry Potter book series, will not attend the world premiere of the Harry Potter TV series in London's Leicester Square on Wednesday. She cited",
+          "title": "HebCelt Festival Reveals 30th Anniversary Lineup with KT Tunstall and More",
+          "image": "https://images.unsplash.com/photo-1691686436554-02cd33379547?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8SXNsZSUyMG9mJTIwTGV3aXN8ZW58MXwwfHx8MTc5NzM4OTY0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Stornoway, Scotland",
+          "time": "Dec 16, 2026",
+          "content": "The HebCelt Festival, celebrating its 30th anniversary, has announced its line-up for next summer's event on the Isle of Lewis. The headliners include KT Tunstall, Nathan Evans and SAINT PHNX, Skerryvore, Dougie MacLean, and Norrie",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/ck8dvnnr6dmro"
+          "url": "https://www.bbc.com/news/articles/cm5y178z2z1jo"
         },
         {
           "id": "ent-3",
-          "title": "Scrooge the Musical's Glasgow Opening Night Cancelled Due to Technical Rehearsals",
-          "image": "https://images.pexels.com/photos/12773957/pexels-photo-12773957.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Glasgow, UK",
-          "time": "Dec 13, 2026",
-          "content": "The opening night of Scrooge the Musical, starring Marti Pellow, has been cancelled in Glasgow due to additional technical rehearsals needed to ensure the safety of the cast and crew. The production requires an extra 24 hours to get everything perfect, and those with tickets for the original Saturday performance will receive an automatic refund. The show will now start on Sunday, and tickets for other performances remain available. Marti Pellow expressed his support for the decision, emphasizing the importance of prioritizing the well-being of everyone involved. Despite the initial disappointment, many ticket holders understand the necessity of ensuring a safe and high-quality show.",
+          "title": "Clare Balding is new host of BBC Radio 4's Desert Island Discs",
+          "image": "https://images.pexels.com/photos/11703464/pexels-photo-11703464.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "London, UK",
+          "time": "Dec 16, 2026",
+          "content": "BBC Radio 4's popular show, Desert Island Discs, has a new host: Clare Balding, a well-known sports presenter. She will take over the role in January, following Lauren Laverne's departure after eight years. Balding, 55, is excited to be chosen for the position, which involves sharing castaways' life stories and favorite songs, books, and luxuries. She's already familiar with BBC Radio 4, having hosted the show Ramblings for 26 years. Balding won a Bafta special award for her Olympics coverage and has presented various major events. Her first episode as Desert Island Discs host will be broadcast in January, and Lauren Laverne's final episode, featuring actress Sigourney Weaver, will air on December 20.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c5vg20vyny9ko"
+          "url": "https://www.bbc.com/news/articles/cmkg5kngejlwo"
         }
       ]
     },

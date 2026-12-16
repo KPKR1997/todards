@@ -1,15 +1,17 @@
-TODARDS LLM PIPELINE EVALUATION — 15122026
-Execution timestamp: 2026-12-15T21:59:13.322641
-Pipeline duration: 80.6 minutes
+TODARDS LLM PIPELINE EVALUATION — 16122026
+Execution timestamp: 2026-12-16T08:35:39.428848
+Pipeline duration: 56.6 minutes
 
 Here is the evaluation:
 
-**Overall Run Health:** The pipeline duration is 80.6 minutes, which is 67.5% longer than the previous recorded run. This increase in duration may warrant investigation. The scraped article volume has increased from 80 to 109, which is a positive trend.
+**Overall Run Health:** The pipeline duration is 56.6 minutes, which is 29.7% shorter than the previous recorded run. This suggests a healthy run.
 
-**Semantic Deduplication:** The deduplication process removed 0 duplicate articles from the 109 scraped articles, indicating that the deduplication process is not removing any duplicates. This may be a sign of a stable and efficient deduplication process.
+**Scrape Volume:** The total scraped volume is 107 articles, which is a decrease from the previous recorded run. This change is not significant enough to raise concerns.
 
-**Source/Category Ingestion Anomalies:** There are no anomalies reported in the evidence-based observations. The scraped article volume has increased, but this is not necessarily an anomaly.
+**Semantic Deduplication:** The deduplication process removed 0 duplicate articles from the scraped volume, indicating that the deduplication is not having a significant impact.
 
-**LLM Performance:** The LLM performance metrics are generally healthy, with 0 failures and an average response time of 0.98 seconds. The total tokens processed is 408338, and the total time spent is 312.02 seconds.
+**Source/Category Ingestion Anomalies:** There are no anomalies reported in the evidence-based observations.
 
-**Next Practical Check:** Investigate the cause of the increased pipeline duration and review the scraped article volume to ensure it is within expected ranges.
+**LLM Performance:** The LLM performance metrics are all within normal ranges, with no failures reported. The average response time is 0.94 seconds, which is a good indication of healthy LLM performance.
+
+**Next Practical Check:** Review the category validation status and rejected count to ensure that the pipeline is correctly categorizing and rejecting articles. Additionally, monitor the LLM performance metrics to ensure that they remain within normal ranges.
