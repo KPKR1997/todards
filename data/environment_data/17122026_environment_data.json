@@ -1,0 +1,67 @@
+[
+    {
+        "id": "env-2",
+        "source": "Down To Earth",
+        "category": "environment",
+        "title": "Bone dry: Changing drought patterns reshape global risk",
+        "date": "2026-12-16T10:44:26.829Z",
+        "content": "The geography of drought in India is changing, with areas beyond the traditionally drought-prone regions increasingly emerging as vulnerable. Research points to a spread of drought risk across parts of the Indo-Gangetic Plain, eastern and southern India, and a growing concern in regions that are important for agriculture and food production. A 2016 study, “Trends and Variability of Droughts over the Indian Monsoon Region”, published in the journal Weather and Climate Extremes , analysed patterns between 1901 and 2004 and found that droughts had become more regional in recent decades, with an increase in their frequency and severity between 1972 and 2004. Their geographical distribution was also shifting, from western India towards the east and the Indo-Gangetic Plain. Parts of coastal southern India, central Maharashtra and the Indo-Gangetic Plain emerged as vulnerable areas. The researchers noted that this shift could heighten food-security and socioeconomic risks because these regions are agriculturally important.",
+        "url": "https://www.downtoearth.org.in/agriculture/bone-dry-changing-drought-patterns-reshape-global-risk",
+        "rank": 1,
+        "ranking_score": 25.5,
+        "ranking_reason": "Substantive development in the field of environment",
+        "ranking": {
+            "rank": 1,
+            "score": 25.5,
+            "base_score": 25.5,
+            "event_multiplier": 1.0,
+            "severity_multiplier": 1.0,
+            "freshness_multiplier": 1.0,
+            "source_multiplier": 1.0,
+            "source_count": 1,
+            "cluster_size": 2,
+            "analysis": {
+                "everyday_impact": 40,
+                "dont_miss": 0,
+                "human_consequence": 30,
+                "economic_impact": 20,
+                "political_significance": 20,
+                "health_significance": 30,
+                "scientific_significance": 30,
+                "entertainment_significance": 0,
+                "remarkability": 0,
+                "global_reach": 20,
+                "urgency": 10,
+                "severity_tier": 2,
+                "events": {
+                    "major_disaster": false,
+                    "mass_casualties": false,
+                    "pandemic": false,
+                    "election": false,
+                    "major_political_change": false,
+                    "major_economic_event": false,
+                    "major_award": false,
+                    "celebrity_death": false,
+                    "record_breaking": false,
+                    "unprecedented_event": false,
+                    "major_scientific_discovery": false,
+                    "major_technology_event": false
+                },
+                "reason": "Substantive development in the field of environment",
+                "editorial_relevance": 60,
+                "publishable": true,
+                "rejection_reason": "",
+                "public_impact": 20,
+                "public_need_to_know": 30,
+                "public_concern": 20,
+                "technology_significance": 0
+            },
+            "selection_method": "llm_pairwise_top_k",
+            "representative_selection_method": "llm_pairwise_comparison",
+            "final_quality": {
+                "passed": true,
+                "reason": "Substantive development in the field of environment, providing evidence-based analysis of changing drought patterns and its potential impact on food-security and socioeconomic risks."
+            }
+        }
+    }
+]

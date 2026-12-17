@@ -1,0 +1,277 @@
+{
+    "date": "17122026",
+    "timestamp": "2026-12-17T08:52:43.751715",
+    "duration_seconds": 3948.76,
+    "stages_duration_seconds": {
+        "scrape": 981.01,
+        "guardrails": 144.0,
+        "deduplication": 11.6,
+        "category_validation": 211.49,
+        "ranking": 332.43,
+        "processing": 2268.13,
+        "assembly": 0.05
+    },
+    "volume": {
+        "scraped_by_category": {
+            "Health": 0,
+            "Tech": 31,
+            "People": 64,
+            "Environment": 4,
+            "Economy": 14,
+            "Entertainment": 15
+        },
+        "total_scraped": 128,
+        "guardrail_passed": 128,
+        "guardrail_rejected": 0,
+        "dedup_removed": 0,
+        "category_reassignments": 0,
+        "final_articles": 7,
+        "final_categories": 3
+    },
+    "guardrail_rejections": [],
+    "article_safety": {
+        "files_seen": 5,
+        "articles_seen": 128,
+        "classified_safe": 89,
+        "classified_unsafe": 39,
+        "unsafe_removed": 0,
+        "unsafe_would_remove": 39,
+        "unclassified": 0,
+        "unclassified_retained": 0,
+        "model_errors": 0,
+        "file_errors": 0,
+        "dry_run": true
+    },
+    "deduplication": {},
+    "category_validation": {
+        "status": "completed",
+        "total_checked": 117,
+        "rejected_count": 30,
+        "rejected_articles": [
+            {
+                "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses government officials and diplomacy, rather than scientific or technological developments."
+            },
+            {
+                "title": "",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the stock market performance and valuation of Anthropic, a company in the AI and technology sector, making it more relevant to the 'economy and business' category."
+            },
+            {
+                "title": "Briefing Room",
+                "from": "science and technology",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article discusses market trends, stock prices, and company performances, which are primarily related to economy and business."
+            },
+            {
+                "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article focuses on the actions of Democratic lawmakers and their relationship with SpaceX, which is primarily a political issue rather than a scientific or technological one."
+            },
+            {
+                "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses the Trump family's crypto ventures and their financial dealings, which is a significant human-interest story."
+            },
+            {
+                "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses the Trump administration's approach to AI and its inclusion in the G20 declaration, which has implications for the field of science and technology, but the primary focus is on the political and economic aspects."
+            },
+            {
+                "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses the personal affairs of Nvidia CEO Jensen Huang, which is more related to the people category than science and technology."
+            },
+            {
+                "title": "Young Africans hired to play video games for Chinese players",
+                "from": "people",
+                "detected_category": "economy and business",
+                "confidence": 0.9,
+                "reason": "The article discusses the emergence of a new market for professional gamers in Africa, driven by demand from Chinese gamers, and the entrepreneurial opportunities this presents."
+            },
+            {
+                "title": "'I panic at parties': How to cope with social anxiety at Christmas",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on mental health and social anxiety, which are relevant to the 'health' category, rather than the 'people' category."
+            },
+            {
+                "title": "Britain's tap water is overwhelmingly safe. So why are some people worried?",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.9,
+                "reason": "The article discusses the safety and quality of tap water, which falls under the category of health, as it relates to the well-being and health concerns of individuals."
+            },
+            {
+                "title": "2026 will be warmest year ever for UK, Met Office says",
+                "from": "people",
+                "detected_category": "earth and environment",
+                "confidence": 1.0,
+                "reason": "The article's primary focus is the record-breaking temperature in the UK, which falls under the 'earth and environment' category."
+            },
+            {
+                "title": "Interest rate vote on knife-edge ahead of decision",
+                "from": "people",
+                "detected_category": "economy and business",
+                "confidence": 1.0,
+                "reason": "The article primarily discusses the Bank of England's interest rate decision, which is a significant economic development, making 'economy and business' the most relevant category."
+            },
+            {
+                "title": "Young Africans hired to play video games for Chinese players",
+                "from": "people",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the economic aspects of the gold-farming business, with a focus on the Chinese-owned businesses operating in Africa."
+            },
+            {
+                "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.8,
+                "reason": "The article discusses the importance of pension planning and retirement savings, which is a significant aspect of personal finance and health."
+            },
+            {
+                "title": "How Trump's tariffs are reshaping the Irish whiskey sales market",
+                "from": "people",
+                "detected_category": "economy and business",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the impact of Trump's tariffs on the Irish whiskey industry, which is a significant economic development."
+            },
+            {
+                "title": "'Your body's saying no': How weight-loss jabs are changing Christmas",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.9,
+                "reason": "The article discusses the impact of weight-loss jabs on people's behavior and choices during the Christmas season, which is a health-related topic."
+            },
+            {
+                "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on Nvidia CEO Jensen Huang's personal life and scandals, which fall under the 'people' category, with some tangential connections to the economy and business."
+            },
+            {
+                "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article's primary focus is on Google's practices and the impact on children and schools, rather than the economic or business aspects of AI development."
+            },
+            {
+                "title": "Meta launches changes for teens in US following $18bn settlement",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses Meta's changes to protect teenagers, which falls under the people category, specifically in the context of social media and its impact on young users."
+            },
+            {
+                "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article's focus on pension saving, personal finance, and retirement planning makes it more relevant to the 'people' category than 'economy and business'."
+            },
+            {
+                "title": "Travelodge criticised for ending bookings for rough sleepers",
+                "from": "economy and business",
+                "detected_category": "health",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses homelessness, rough sleeping, and the impact of Travelodge's policy change on vulnerable individuals, which is a health-related issue."
+            },
+            {
+                "title": "US prosecutors re-file child sex abuse charges against actor Timothy Busfield",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article primarily discusses the legal issues and charges faced by actor Timothy Busfield, making it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "New BBC licence fee plan for every household set out by culture secretary",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily about a government announcement and policy changes, which falls under the 'people' category."
+            },
+            {
+                "title": "Full Monty club to be demolished after arson attack",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article focuses on the historical significance of the Full Monty club as a community gathering place and the emotional impact of its demolition on the people involved, making it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "How do other countries fund public service broadcasting?",
+                "from": "entertainment",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article's focus on the funding of public service broadcasting and the implementation of a mandatory £150 fee makes it more relevant to the economy and business category, as it discusses financial and economic aspects."
+            },
+            {
+                "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the impact of the government's decision on the BBC's future, with a focus on the public's perception and the corporation's role in the modern media age, making it more relevant to the 'people' category."
+            },
+            {
+                "title": "Messy politics of funding the BBC far from over",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article's primary focus is on the political debate and policy changes surrounding the BBC's funding, which falls under the 'people' category."
+            },
+            {
+                "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+                "from": "entertainment",
+                "detected_category": "economy and business",
+                "confidence": 1.0,
+                "reason": "The article reports on a significant business deal in the health and wellness industry, with a celebrity entrepreneur involved, making 'economy and business' the most relevant category."
+            },
+            {
+                "title": "Katie Razzall: The new £150 fee for the BBC will be a tough sell",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses government plans, politicians, and the public's reaction, which falls under the people category."
+            },
+            {
+                "title": "Messy politics of funding the BBC far from over",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses government politics and policy decisions, which falls under the 'people' category, despite some tangential mentions of the BBC and media."
+            }
+        ]
+    },
+    "llm_performance": {
+        "total_calls": 373,
+        "total_failures": 0,
+        "total_time_seconds": 355.13,
+        "prompt_tokens": 477927,
+        "response_tokens": 9792,
+        "total_tokens": 487719,
+        "usage_responses": 373,
+        "prompt_eval_seconds": 100.355,
+        "generation_seconds": 215.252,
+        "load_seconds": 18.238,
+        "server_total_seconds": 350.982,
+        "avg_response_time": 0.95
+    }
+}

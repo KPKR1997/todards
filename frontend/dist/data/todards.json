@@ -2,11 +2,11 @@
   "publication": {
     "brand": "Todards.",
     "subtitle": "The global today cards",
-    "issue": "Issue No. 120",
+    "issue": "Issue No. 121",
     "tagline": "THREE STORIES A DAY",
     "heroTitle": "A clearer world in three cards",
     "heroDescription": "Essential science and technology news, simplified.",
-    "publishedAt": "16 December 2026",
+    "publishedAt": "17 December 2026",
     "footerLeft": "Journalism Automated",
     "footerRight": "Simple news. Deeper understanding."
   },
@@ -21,36 +21,36 @@
       "cards": [
         {
           "id": "pp-1",
-          "title": "Man charged with 29 counts of manslaughter over Pike River mining disaster",
-          "image": "https://images.unsplash.com/photo-1523848309072-c199db53f137?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8bWluaW5nJTIwZXF1aXBtZW50fGVufDF8MHx8fDE3OTczODg4Nzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "New Zealand",
-          "time": "Dec 16, 2026",
-          "content": "A man has been arrested and charged with 29 counts of manslaughter in connection with the 2010 Pike River mining disaster in New Zealand. The disaster, which occurred 16 years ago, resulted in the deaths of 29 men and the only two miners who escaped were unable to recover the remains of their colleagues. The investigation, which was reopened in 2018, uncovered new evidence about the cause of the explosion and determined that there was sufficient evidence to proceed with charges. The arrest and charging of the suspect marks a significant step forward in bringing justice to the victims' families, who have been waiting for answers for 16 years. The investigation has been one of the most complex in New Zealand's history, and it has cost NZ$35m since 2018.",
+          "title": "Blumenthal Demands Trump Donors' Documents, Threatens Subpoenas",
+          "image": "https://images.unsplash.com/photo-1550531996-ff3dcede9477?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8JTQwRG9uYWxkJTIwVHJ1bXB8ZW58MXwwfHx8MTc5NzQ3NjI5NXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Washington, DC",
+          "time": "Dec 17, 2026",
+          "content": "In the wake of Democrats regaining control of the Senate, Senator Richard Blumenthal sent letters to 58 donors to President Donald Trump's White House, demanding they turn over documents and warning that subpoenas could come if they refused. This put federal contractors in a bind, as they risked incurring Trump's wrath if they cooperated or facing legal consequences if they didn't. The White House responded with an executive order requiring government contractors to seek approval before cooperating with congressional inquiries, which some lawyers say could slow down investigations and make them more complicated. Democrats are pushing back, saying they've found whistleblowers willing to talk despite the risks, and lawmakers are working directly with companies and government contractors to ensure they fulfill their legal responsibilities to cooperate with Congress. The clash is likely to end up in court, with potential lawsuits filed by the administration, Congress, or individual companies.",
           "theme": "#F7ECEE",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/ckx27depy2p6o"
+          "source": "CNN",
+          "url": "https://edition.cnn.com/2026/12/16/politics/democrats-oversight-contractors-trump"
         },
         {
           "id": "pp-2",
-          "title": "UN expresses concern over Haiti gang operation deaths",
-          "image": "https://images.pexels.com/photos/40502140/pexels-photo-40502140.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Port-au-Prince, Haiti",
-          "time": "Dec 16, 2026",
-          "content": "The United Nations has expressed deep concern over the deaths of nearly 300 people in Haiti during a recent security operation against criminal gangs. The UN human rights chief, Volker Türk, described the situation as 'grave' and warned that the true number of casualties may be higher. The operation, which involved Haitian forces and troops from El Salvador, came amid reports of gang violence, including killings, sexual abuse, and extortion. The UN has called for a prompt investigation into the conduct of the operation and the use of helicopters and drones. The crisis in Haiti has been ongoing for years, with the country being controlled by powerful gangs.",
+          "title": "Trump's Self-Enrichment Concerns Fuel GOP Woes",
+          "image": "https://images.unsplash.com/photo-1520525003249-2b9cdda513bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8NHx8V2hpdGUlMjBIb3VzZXxlbnwxfDB8fHwxNzk3MzUwNzc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Florida",
+          "time": "Dec 17, 2026",
+          "content": "President Donald Trump's blatant self-enrichment and lack of accountability for corruption concerns have become a significant political problem for Republicans ahead of the 2028 presidential election. Trump's recent comments and actions, such as holding the G20 summit at his own Florida golf resort and promoting his meme coin, have been met with skepticism by voters. A CNN Voter Poll showed that 55% of voters considered corruption crucial to their vote, favoring Democrats by 30 points. Trump's attempts to shift the blame to Democrats and downplay his own involvement in corruption issues have been seen as unconvincing by many. As a result, the GOP faces a difficult choice: to support Trump's flippant approach to corruption, potentially alienating voters, or to distance themselves from his actions, potentially facing backlash from Trump and his supporters.",
           "theme": "#F7ECEE",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqly40gg0jglo"
+          "source": "CNN",
+          "url": "https://edition.cnn.com/2026/12/16/politics/trump-corruption-comments-gop-2028"
         },
         {
           "id": "pp-1",
-          "title": "Classical Ballet Helps Young People in Nairobi's Kibera Slum",
-          "image": "https://images.pexels.com/photos/12334698/pexels-photo-12334698.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Nairobi, Kenya",
-          "time": "Dec 16, 2026",
-          "content": "In Nairobi's largest slum, Kibera, classical ballet is an unlikely escape for many young people, including 14-year-old Lydia Akoth. She attends dance classes at Project Elimu, a community organisation that uses dance and education to support young people, after her parents couldn't afford her school fees. The organisation was founded by Kenyan dancer Mike Wamaya, who believes that the arts can help children achieve their potential and find a different path in life. Wamaya's own experience, growing up in poverty and finding solace in dance, has driven his work. He believes that persistence learned through dance can help children long after they leave the studio. The organisation offers ballet classes, academic support, and meals, funded by charities and well-wishers.",
+          "title": "US Air Force Approves Sentinel ICBM Program Despite Doubled Cost",
+          "image": "https://images.pexels.com/photos/33544772/pexels-photo-33544772.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Washington, USA",
+          "time": "Dec 17, 2026",
+          "content": "The US Air Force has announced that it will move forward with the Sentinel intercontinental ballistic missile program, despite the program's cost having more than doubled to between $155 billion and $185 billion. The Sentinel ICBM is intended to replace the aging Minuteman III missiles, currently stationed underneath five Plains and Western states. The increased cost is mainly due to the infrastructure needed to support the new missile system, as the old facilities are unsuitable for reuse. The new missile is expected to come online later than initially planned, with the first launching pad test launch set for next summer and the Sentinel missile entering service in the early to mid 2030s.",
           "theme": "#F7F1DE",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqvg25dxv73eo"
+          "source": "CNN",
+          "url": "https://edition.cnn.com/2026/12/16/politics/sentinel-nuclear-missile-air-force-cost-increase"
         }
       ]
     },
@@ -64,36 +64,36 @@
       "cards": [
         {
           "id": "st-1",
-          "title": "Middle Ages Saw Emergence of European Dog Breeds",
-          "image": "https://images.pexels.com/photos/17215671/pexels-photo-17215671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Europe",
-          "time": "Dec 16, 2026",
-          "content": "A new study published in Nature reveals that the genetic lineages behind many European dog breeds emerged during the Middle Ages, not during the 19th and 20th centuries when most breeds were formally established. The study, led by researchers from the Centre for Research in Agricultural Genomics, analyzed the genomes of 51 ancient dogs from Spain, Germany, and Hungary, combining them with 30 previously published ancient dog genomes and 331 modern breeds. The findings show that European dogs were already distributed across much of the continent by the end of the Neolithic, approximately 4,000 years ago, and that the population remained stable for thousands of years. The study also suggests that the emergence of new canine lineages during the Middle Ages was influenced by social, economic, and cultural changes. This research has implications for the understanding of canine evolution and may eventually benefit human health through the study of complex diseases shared between dogs and humans.",
+          "title": "NASA's Roman Space Telescope Reveals Galaxy Mergers Aftermath",
+          "image": "https://images.pexels.com/photos/37761980/pexels-photo-37761980.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Washington",
+          "time": "Dec 17, 2026",
+          "content": "NASA's Nancy Grace Roman Space Telescope has captured a stunning cosmic collision, revealing the aftermath of galaxies merging over billions of years. The telescope's first images, released Monday, include a sweeping view of Fornax A, a galaxy that has been transformed by a violent encounter. The image shows the galaxy's faint, sprawling streams of stars, its luminous center, and the remnants of its galactic encounters. The Roman telescope has captured Fornax A roughly 3 billion years into a transformation process that is still far from complete. The telescope's sharp vision allows astronomers to study the individual stars that reveal the arcs and wisps of the galaxy, like tendrils of cream in coffee, and provides a window into the galaxy's turbulent history. The telescope is scheduled to investigate many galactic mergers, including those of Andromeda and Triangulum, and will provide unprecedented insights into the earliest stages of this process. The Roman telescope will also support research across numerous areas of astrophysics, including the study of dark energy and the creation of stars and galaxies.",
           "theme": "#EBF2FA",
           "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/ancient-dna-challenges-what-we-knew-about-the-origins-of-modern-dog-breeds/"
+          "url": "https://scitechdaily.com/nasas-roman-space-telescope-captures-a-cosmic-collision-3-billion-years-in-the-making/"
         },
         {
           "id": "st-2",
-          "title": "AI speeds up encryption flaws, warns Cloudflare CEO Matthew Prince",
-          "image": "https://images.unsplash.com/photo-1633311905139-7b6088a69e33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MTB8fF9BSSUyMHRlY2hub2xvZ3l8ZW58MXwwfHx8MTc5NzM0OTk0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Washington, USA",
-          "time": "Dec 15, 2026",
-          "content": "Cloudflare CEO Matthew Prince warns that the internet may become more vulnerable in the short term as AI exposes long-hidden security flaws. Prince believes AI is accelerating the timeline for undermining current encryption protocols, which could put sensitive data at risk. However, he also sees AI as an opportunity for businesses to identify and fix these vulnerabilities, making the internet safer in the long run. This comes as Cloudflare moves to upgrade its protections and launches Cloudflare Everywhere, a new platform designed to make running AI agents more efficient. The company's shares jumped 9% after the announcements, with the stock up 59% year-to-date.",
+          "title": "UC Riverside Scientists Solve 125-Year-Old Quantum Physics Puzzle",
+          "image": "https://images.pexels.com/photos/18093254/pexels-photo-18093254.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Riverside, USA",
+          "time": "Dec 17, 2026",
+          "content": "Scientists at UC Riverside have discovered a peculiar form of light that hugs metal surfaces, which has led to a breakthrough in solving a longstanding mystery in quantum physics. The discovery resolves a contradiction in the Casimir force, a phenomenon where metal surfaces attract each other even without an electric charge. According to Professor Umar Mohideen, the 125-year-old formula used to calculate the Casimir force, known as the Drude model, had a flaw that led to inconsistent predictions. By studying the reflective behavior of evanescent waves, Mohideen and his team found that the Drude model underestimated the reflection of low-frequency light, resulting in the Casimir puzzle. The findings, published in Physical Review A, have broad implications for understanding how low-frequency light and electromagnetic fields interact with and reflect off metallic surfaces.",
           "theme": "#EBF2FA",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html"
+          "source": "SciTechDaily",
+          "url": "https://scitechdaily.com/new-experiment-exposes-a-flaw-in-a-125-year-old-theory-of-light/"
         },
         {
           "id": "t-3",
-          "title": "OpenAI CEO Meets Lawmakers to Discuss AI Regulation and Safety Standards",
-          "image": "https://images.unsplash.com/photo-1781444504181-e2cd9e19f37e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8T3BlbkFJJTIwbG9nb3xlbnwxfDB8fHwxNzk3MzUwMTM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Washington, D.C.",
-          "time": "Dec 15, 2026",
-          "content": "OpenAI CEO Sam Altman and President Greg Brockman will meet with US lawmakers and the Trump administration to discuss their vision for artificial intelligence regulation. They will urge mandatory safety standards and propose a potential new federal agency focused on AI. This comes after the midterm elections, which have shifted the regulatory landscape, and as leading AI companies, including OpenAI, Anthropic, and Microsoft, seek to shape the future of AI regulation.",
+          "title": "RMIT Scientists Make Light Sensors More Reliable for Sustainable Energy",
+          "image": "https://images.unsplash.com/photo-1721921265766-edaf7d0d4dfc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8JTI0Uk1JVCUyMFVuaXZlcnNpdHl8ZW58MXwwfHx8MTc5NzQ3NjExNnww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Melbourne, Australia",
+          "time": "Dec 17, 2026",
+          "content": "Scientists at RMIT University in Australia have discovered a way to make light sensors more reliable by aligning crystals in thin films of bismuth oxyiodide, a type of semiconductor material. The new photodetectors have an electrical signal that is nearly 100,000 times stronger in light than in darkness, making them more consistent and less prone to electronic defects. The breakthrough could lead to the development of sustainable fuel from carbon dioxide and improve the efficiency of materials used to convert sunlight into electricity. The researchers found that negatively charged particles called halide ions regulate the interactions between crystal layers, allowing them to control the alignment of the crystals. This discovery could unlock the full potential of an entire family of advanced 2D bismuth-based materials. The team plans to extend their approach to other materials and explore how crystal orientation affects their properties and ability to speed up chemical reactions.",
           "theme": "#EBF2FA",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
+          "source": "SciTechDaily",
+          "url": "https://scitechdaily.com/a-tiny-crystal-breakthrough-could-unlock-a-new-generation-of-semiconductors/"
         }
       ]
     },
@@ -139,14 +139,14 @@
       "cards": [
         {
           "id": "env-1",
-          "title": "Nepal and Bhutan Seek UN Action on Faster Mountain Warming",
-          "image": "https://images.unsplash.com/photo-1640794722579-feaf54050e7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8bW91bnRhaW4lMjBhdmFsYW5jaGV8ZW58MXwwfHx8MTc5NzEyNzQ1OHww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Antalya, Turkey",
-          "time": "Dec 13, 2026",
-          "content": "High mountain regions are warming faster than the global average, causing melting glaciers, declining snowfall, and increased risks of unstable mountain slopes, ice-and-rock avalanches, and glacial lake outburst floods. Nepal and Bhutan proposed a separate agenda item at the 31st UN climate summit to address the growing threat, citing the devastating impact on mountain ecosystems, water security, and the lives and livelihoods of mountain communities. The proposal emphasized the urgent need for adaptation, cooperation, and climate finance to mitigate the effects of climate-induced disasters. Additionally, the Intergovernmental Panel on Climate Change noted several climate impacts on mountains, including retreating glaciers and challenges for water supply, ecosystem integrity, and disaster preparedness.",
+          "title": "Droughts shift in India, threatening food security",
+          "image": "https://images.pexels.com/photos/20806389/pexels-photo-20806389.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "India",
+          "time": "Dec 17, 2026",
+          "content": "The geography of droughts in India is changing, with areas beyond the traditionally drought-prone regions becoming increasingly vulnerable. Research shows that droughts have become more regional in recent decades, with an increase in frequency and severity. The geographical distribution of droughts is shifting, moving from western India to the Indo-Gangetic Plain and coastal southern India. This shift poses a risk to food security and socioeconomic stability, as these regions are important for agriculture and food production. According to a 2016 study, droughts have become more frequent and severe in parts of eastern and southern India, including the Indo-Gangetic Plain, central Maharashtra, and coastal southern India.",
           "theme": "#E7F4EF",
           "source": "Down To Earth",
-          "url": "https://www.downtoearth.org.in/climate-change/the-mountains-that-cop31-failed-to-put-on-the-map"
+          "url": "https://www.downtoearth.org.in/agriculture/bone-dry-changing-drought-patterns-reshape-global-risk"
         },
         {
           "id": "env-2",

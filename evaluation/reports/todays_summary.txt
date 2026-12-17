@@ -1,17 +1,17 @@
-TODARDS LLM PIPELINE EVALUATION — 16122026
-Execution timestamp: 2026-12-16T08:35:39.428848
-Pipeline duration: 56.6 minutes
+TODARDS LLM PIPELINE EVALUATION — 17122026
+Execution timestamp: 2026-12-17T08:52:43.751715
+Pipeline duration: 65.8 minutes
 
 Here is the evaluation:
 
-**Overall Run Health:** The pipeline duration is 56.6 minutes, which is 29.7% shorter than the previous recorded run. This suggests a healthy run.
+**Overall Run Health:** The pipeline duration is 65.8 minutes, which is 16.3% longer than the previous recorded run. This increase in duration may warrant further investigation.
 
-**Scrape Volume:** The total scraped volume is 107 articles, which is a decrease from the previous recorded run. This change is not significant enough to raise concerns.
+**Scrape Volume:** The total scraped volume is 128, which is an increase from the previous recorded run. This change in volume may not be suspicious, but it's worth monitoring.
 
-**Semantic Deduplication:** The deduplication process removed 0 duplicate articles from the scraped volume, indicating that the deduplication is not having a significant impact.
+**Semantic Deduplication:** The deduplication process removed 0 duplicate articles from the 128 scraped articles, which is a 0.0% removal rate. This is a relatively low removal rate, which may indicate that the deduplication process is not effectively removing duplicates.
 
 **Source/Category Ingestion Anomalies:** There are no anomalies reported in the evidence-based observations.
 
-**LLM Performance:** The LLM performance metrics are all within normal ranges, with no failures reported. The average response time is 0.94 seconds, which is a good indication of healthy LLM performance.
+**LLM Performance:** The LLM performance metrics are generally healthy, with 0 failures and an average response time of 0.95 seconds. However, the total time spent in LLM processing is 355.13 seconds, which may be a cause for concern if it continues to increase.
 
-**Next Practical Check:** Review the category validation status and rejected count to ensure that the pipeline is correctly categorizing and rejecting articles. Additionally, monitor the LLM performance metrics to ensure that they remain within normal ranges.
+**Next Practical Check:** Investigate the increase in pipeline duration and scrape volume to determine the cause. Additionally, monitor the deduplication process to ensure it is effectively removing duplicates.
