@@ -2,11 +2,11 @@
   "publication": {
     "brand": "Todards.",
     "subtitle": "The global today cards",
-    "issue": "Issue No. 121",
+    "issue": "Issue No. 122",
     "tagline": "THREE STORIES A DAY",
     "heroTitle": "A clearer world in three cards",
     "heroDescription": "Essential science and technology news, simplified.",
-    "publishedAt": "17 December 2026",
+    "publishedAt": "18 December 2026",
     "footerLeft": "Journalism Automated",
     "footerRight": "Simple news. Deeper understanding."
   },
@@ -21,36 +21,36 @@
       "cards": [
         {
           "id": "pp-1",
-          "title": "Blumenthal Demands Trump Donors' Documents, Threatens Subpoenas",
-          "image": "https://images.unsplash.com/photo-1550531996-ff3dcede9477?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8JTQwRG9uYWxkJTIwVHJ1bXB8ZW58MXwwfHx8MTc5NzQ3NjI5NXww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Washington, DC",
-          "time": "Dec 17, 2026",
-          "content": "In the wake of Democrats regaining control of the Senate, Senator Richard Blumenthal sent letters to 58 donors to President Donald Trump's White House, demanding they turn over documents and warning that subpoenas could come if they refused. This put federal contractors in a bind, as they risked incurring Trump's wrath if they cooperated or facing legal consequences if they didn't. The White House responded with an executive order requiring government contractors to seek approval before cooperating with congressional inquiries, which some lawyers say could slow down investigations and make them more complicated. Democrats are pushing back, saying they've found whistleblowers willing to talk despite the risks, and lawmakers are working directly with companies and government contractors to ensure they fulfill their legal responsibilities to cooperate with Congress. The clash is likely to end up in court, with potential lawsuits filed by the administration, Congress, or individual companies.",
+          "title": "Sicily Passes €500 Monthly Grants for Young People to Stay",
+          "image": "https://images.unsplash.com/photo-1524942434100-2b3f200f5b40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8c2ljaWx5JTIwbGFuZHNjYXBlfGVufDF8MHx8fDE3OTc1NzE5MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Sicily, Italy",
+          "time": "Dec 18, 2026",
+          "content": "Sicily has passed a measure to provide €500 monthly grants to young people aged 18-25 who choose to stay on the island. The grants, known as 'remaining income', will be given to those from households with an annual income of no more than €35,000 and can be used for university fees, professional training, and rent. The measure, which will benefit around 2,000 young people, aims to encourage young people to stay in Sicily, a region struggling with high emigration. The idea is part of a broader effort to reverse the trend of young people leaving the island. However, some have questioned the impact of the measure, saying €6,000 is not enough to make a significant difference.",
           "theme": "#F7ECEE",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/16/politics/democrats-oversight-contractors-trump"
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmp3vvkwred1o"
         },
         {
           "id": "pp-2",
-          "title": "Trump's Self-Enrichment Concerns Fuel GOP Woes",
-          "image": "https://images.unsplash.com/photo-1520525003249-2b9cdda513bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8NHx8V2hpdGUlMjBIb3VzZXxlbnwxfDB8fHwxNzk3MzUwNzc2fDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Florida",
-          "time": "Dec 17, 2026",
-          "content": "President Donald Trump's blatant self-enrichment and lack of accountability for corruption concerns have become a significant political problem for Republicans ahead of the 2028 presidential election. Trump's recent comments and actions, such as holding the G20 summit at his own Florida golf resort and promoting his meme coin, have been met with skepticism by voters. A CNN Voter Poll showed that 55% of voters considered corruption crucial to their vote, favoring Democrats by 30 points. Trump's attempts to shift the blame to Democrats and downplay his own involvement in corruption issues have been seen as unconvincing by many. As a result, the GOP faces a difficult choice: to support Trump's flippant approach to corruption, potentially alienating voters, or to distance themselves from his actions, potentially facing backlash from Trump and his supporters.",
+          "title": "RNC Chairman's Net Worth Jumps 50% to $3.8 Million",
+          "image": "https://images.pexels.com/photos/5926225/pexels-photo-5926225.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Florida, USA",
+          "time": "Dec 18, 2026",
+          "content": "Joe Gruters, the chairman of the Republican National Committee, has seen his personal finances grow significantly after a year in the role. According to a financial disclosure form, Gruters' net worth increased by nearly 50% to $3.8 million in the nine-month period ending last December. Gruters' investments, which include stakes in companies such as Trulieve, Fervo Energy, and Quantinuum, have been well-positioned to benefit from President Donald Trump's second-term agenda. The RNC has declined to comment on how Gruters acquired his stakes in these companies, but an expert says that Gruters' investments are",
           "theme": "#F7ECEE",
           "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/16/politics/trump-corruption-comments-gop-2028"
+          "url": "https://edition.cnn.com/2026/12/17/politics/joe-gruters-rnc-chair-finances-trump"
         },
         {
           "id": "pp-1",
-          "title": "US Air Force Approves Sentinel ICBM Program Despite Doubled Cost",
-          "image": "https://images.pexels.com/photos/33544772/pexels-photo-33544772.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Washington, USA",
-          "time": "Dec 17, 2026",
-          "content": "The US Air Force has announced that it will move forward with the Sentinel intercontinental ballistic missile program, despite the program's cost having more than doubled to between $155 billion and $185 billion. The Sentinel ICBM is intended to replace the aging Minuteman III missiles, currently stationed underneath five Plains and Western states. The increased cost is mainly due to the infrastructure needed to support the new missile system, as the old facilities are unsuitable for reuse. The new missile is expected to come online later than initially planned, with the first launching pad test launch set for next summer and the Sentinel missile entering service in the early to mid 2030s.",
+          "title": "Philippine Senate Ousts Vice-President Sara Duterte",
+          "image": "https://images.pexels.com/photos/38095314/pexels-photo-38095314.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Philippines",
+          "time": "Dec 18, 2026",
+          "content": "The Philippine Senate has voted to remove Vice-President Sara Duterte from office and ban her from holding public office, finding her guilty of unexplained wealth. The decision, which deals a significant blow to her presidential ambitions in 2028, marks the first time a vice-president has been ousted following a conviction in an impeachment trial. The Senate's verdict, which was reached with a 15-4 vote, includes one abstention due to a 'mistrial' vote. The next step for Duterte remains unclear, as her lawyer has not yet discussed options with her, and there is no appeal process under Philippine law. The vice-presidency vacancy will typically be filled by the president, who will nominate a replacement from among Senate and House of Representatives members, pending confirmation by both chambers.",
           "theme": "#F7F1DE",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/16/politics/sentinel-nuclear-missile-air-force-cost-increase"
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/ck9d77qdlw15o"
         }
       ]
     },
@@ -64,36 +64,36 @@
       "cards": [
         {
           "id": "st-1",
-          "title": "NASA's Roman Space Telescope Reveals Galaxy Mergers Aftermath",
-          "image": "https://images.pexels.com/photos/37761980/pexels-photo-37761980.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Washington",
-          "time": "Dec 17, 2026",
-          "content": "NASA's Nancy Grace Roman Space Telescope has captured a stunning cosmic collision, revealing the aftermath of galaxies merging over billions of years. The telescope's first images, released Monday, include a sweeping view of Fornax A, a galaxy that has been transformed by a violent encounter. The image shows the galaxy's faint, sprawling streams of stars, its luminous center, and the remnants of its galactic encounters. The Roman telescope has captured Fornax A roughly 3 billion years into a transformation process that is still far from complete. The telescope's sharp vision allows astronomers to study the individual stars that reveal the arcs and wisps of the galaxy, like tendrils of cream in coffee, and provides a window into the galaxy's turbulent history. The telescope is scheduled to investigate many galactic mergers, including those of Andromeda and Triangulum, and will provide unprecedented insights into the earliest stages of this process. The Roman telescope will also support research across numerous areas of astrophysics, including the study of dark energy and the creation of stars and galaxies.",
+          "title": "Scientists Work on Atomic Level Control for Electronic Devices",
+          "image": "https://images.unsplash.com/photo-1700727448686-b314cb5f9948?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8YXRvbWljJTIwbGV2ZWwlMjBtYW51ZmFjdHVyaW5nfGVufDF8MHx8fDE3OTc1NzE0MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Tianjin, China",
+          "time": "Dec 18, 2026",
+          "content": "Copper's crystal structure affects its ability to carry high-frequency signals, and manufacturers are now working to control materials at the atomic level to produce smoother surfaces and improve electronic devices. Researchers are developing techniques like atomic layer deposition and etching to add or remove material in small increments, and force-controlled machining to remove material one layer at a time. Achieving atomic precision requires precise measurement and control, and the goal is to turn these techniques into practical manufacturing tools.",
           "theme": "#EBF2FA",
           "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/nasas-roman-space-telescope-captures-a-cosmic-collision-3-billion-years-in-the-making/"
+          "url": "https://scitechdaily.com/scientists-are-rewriting-the-rules-of-manufacturing-one-atom-at-a-time/"
         },
         {
           "id": "st-2",
-          "title": "UC Riverside Scientists Solve 125-Year-Old Quantum Physics Puzzle",
-          "image": "https://images.pexels.com/photos/18093254/pexels-photo-18093254.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Riverside, USA",
-          "time": "Dec 17, 2026",
-          "content": "Scientists at UC Riverside have discovered a peculiar form of light that hugs metal surfaces, which has led to a breakthrough in solving a longstanding mystery in quantum physics. The discovery resolves a contradiction in the Casimir force, a phenomenon where metal surfaces attract each other even without an electric charge. According to Professor Umar Mohideen, the 125-year-old formula used to calculate the Casimir force, known as the Drude model, had a flaw that led to inconsistent predictions. By studying the reflective behavior of evanescent waves, Mohideen and his team found that the Drude model underestimated the reflection of low-frequency light, resulting in the Casimir puzzle. The findings, published in Physical Review A, have broad implications for understanding how low-frequency light and electromagnetic fields interact with and reflect off metallic surfaces.",
+          "title": "Schwab's Thinkorswim Down Again, Causing Trading Disruption",
+          "image": "https://images.unsplash.com/photo-1794843003235-2c3c4d9fc716?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8Q2hhcmxlcyUyMFNjaHdhYnxlbnwxfDB8fHwxNzk3NTcxNTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Chicago, USA",
+          "time": "Dec 18, 2026",
+          "content": "Charles Schwab's Thinkorswim trading platform experienced technical issues for the second consecutive day, causing investors to miss out on a massive market rally. Schwab took the platform offline as a precautionary measure to review suspicious activity, although the exact cause remains unknown. Despite the disruption, client assets remain safe, and users can continue trading through other platforms. The incident has raised concerns about cybersecurity and operational resilience, particularly as the financial services industry has seen a string of outages recently. Schwab expects to begin restoring access to the platform today, taking a measured approach to ensure a reliable return to service.",
           "theme": "#EBF2FA",
-          "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/new-experiment-exposes-a-flaw-in-a-125-year-old-theory-of-light/"
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
         },
         {
           "id": "t-3",
-          "title": "RMIT Scientists Make Light Sensors More Reliable for Sustainable Energy",
-          "image": "https://images.unsplash.com/photo-1721921265766-edaf7d0d4dfc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8JTI0Uk1JVCUyMFVuaXZlcnNpdHl8ZW58MXwwfHx8MTc5NzQ3NjExNnww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Melbourne, Australia",
-          "time": "Dec 17, 2026",
-          "content": "Scientists at RMIT University in Australia have discovered a way to make light sensors more reliable by aligning crystals in thin films of bismuth oxyiodide, a type of semiconductor material. The new photodetectors have an electrical signal that is nearly 100,000 times stronger in light than in darkness, making them more consistent and less prone to electronic defects. The breakthrough could lead to the development of sustainable fuel from carbon dioxide and improve the efficiency of materials used to convert sunlight into electricity. The researchers found that negatively charged particles called halide ions regulate the interactions between crystal layers, allowing them to control the alignment of the crystals. This discovery could unlock the full potential of an entire family of advanced 2D bismuth-based materials. The team plans to extend their approach to other materials and explore how crystal orientation affects their properties and ability to speed up chemical reactions.",
+          "title": "Anthropic Unveils Voice Commands for Claude",
+          "image": "https://images.pexels.com/photos/4790268/pexels-photo-4790268.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "San Francisco, USA",
+          "time": "Dec 18, 2026",
+          "content": "Anthropic, an artificial intelligence company, has announced new voice features for Claude, allowing users to interact with models using voice commands instead of typing. The",
           "theme": "#EBF2FA",
-          "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/a-tiny-crystal-breakthrough-could-unlock-a-new-generation-of-semiconductors/"
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
         }
       ]
     },
@@ -225,36 +225,36 @@
       "cards": [
         {
           "id": "eb-3",
-          "title": "Canada and India Cut Tariffs on Most Goods in Historic Trade Agreement",
-          "image": "https://images.unsplash.com/photo-1578973615934-8d9cdb0792b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8NHx8Q2FuYWRhJTIwZmxhZ3xlbnwxfDB8fHwxNzk3MjE3OTM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Ottawa, Canada",
-          "time": "Dec 14, 2026",
-          "content": "Canada and India have reached a historic agreement to cut or eliminate tariffs on almost all goods traded between the two countries. The Comprehensive Economic Partnership Agreement (CEPA) is a milestone in their trade relationship, with Canada's Prime Minister Mark Carney stating that it is historic in its speed and scope. The deal, which has yet to be finalized and signed, aims to increase trade to C$70 billion by 2030. The agreement is part of a broader effort by Canada to build alliances with other powers, including India, amid deteriorating relations with the US. In addition to trade, the two countries have also agreed to collaborate on security, energy, climate change, and diplomacy, among other areas.",
+          "title": "North Korea-linked hackers behind $9bn in 2026 crypto thefts",
+          "image": "https://images.pexels.com/photos/29831434/pexels-photo-29831434.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Global",
+          "time": "Dec 18, 2026",
+          "content": "A record-breaking $9bn in cryptocurrency thefts occurred in 2026, a significant increase from 2025. This massive theft was fueled by major hacks, including a $6.3bn heist on the Binance exchange in October. According to Chainalysis, North Korean-linked hackers were behind nearly $8bn in stolen funds, with over 40 attacks involved. The Lazarus Group, a North Korean hacking unit, was also linked to an earlier record-setting hack on the Bybit crypto exchange in 2025. The use of artificial intelligence has helped attackers make their schemes more convincing, and there are concerns that next-generation quantum computers could be used to crack the complex mathematics used to guard crypto wallets and allow attackers to steal their contents.",
           "theme": "#F7ECEE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cqp9deerlrgdo"
+          "url": "https://www.bbc.com/news/articles/cr15ee24ll50o"
         },
         {
           "id": "eb-2",
-          "title": "Families Struggle with Christmas Expenses Amid Rising Costs",
-          "image": "https://images.unsplash.com/photo-1545622783-b3e021430fee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8ZmVzdGl2ZSUyMGZhbWlseXxlbnwxfDB8fHwxNzk3MjE4MDYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Cheltenham, Gloucestershire",
-          "time": "Dec 14, 2026",
-          "content": "As Christmas approaches, many families are struggling to balance their finances with the festive season's expenses. Rising costs of food, presents, and entertainment have made it a challenge for those on limited budgets. Some families are opting for simpler traditions, such as movie nights and game nights, instead of expensive outings. Others are turning to second-hand shops and charities to find affordable alternatives to expensive gifts. Social media has added pressure to buy the perfect gift, but experts suggest focusing on quality time with family rather than quantity of gifts. With many families feeling the pinch, Christmas this year is about finding magic in simpler ways.",
+          "title": "US Bans Chinese Vehicle Sales Until 2042 Due to Competition Concerns",
+          "image": "https://images.unsplash.com/photo-1740313498505-89024211b126?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8dGFyaWZmc3xlbnwxfDB8fHwxNzk3NTczMjkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Washington, USA",
+          "time": "Dec 18, 2026",
+          "content": "US lawmakers have voted to ban the sale of Chinese vehicles in the US until at least 2042, citing concerns about unfair competition from China. The bill, known as the Connected Vehicle Security Act, would prohibit the import, manufacture, and sale of Chinese vehicles and related technology. The move is seen as one of America's most significant pieces of motor industry legislation in decades. The ban would also apply to vehicles from Russia, Iran, and North Korea. Chinese officials have criticized the measure, calling it protectionism and economic coercion. US lawmakers argue that the ban is necessary to protect American car manufacturers from subsidized Chinese competition. The bill will now be sent to President Donald Trump to decide whether to sign it into law.",
           "theme": "#F7F1DE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/ckjwj413jdv5o"
+          "url": "https://www.bbc.com/news/articles/c6g7llryv48ko"
         },
         {
           "id": "eb-1",
-          "title": "Megaspeed Denies Nvidia Chip Smuggling Involvement",
-          "image": "https://images.unsplash.com/photo-1781324185628-1a816d8fbb92?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MTJ8fE52aWRpYSUyMGxvZ298ZW58MXwwfHx8MTc5Njg3NTQzNnww&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Singapore",
-          "time": "Dec 10, 2026",
-          "content": "Singaporean technology firm Megaspeed has denied any involvement with Shuwei 'Sam' Shao, a Chinese national accused of smuggling billions of dollars worth of Nvidia chips into China. Megaspeed's chairman and CEO Tan Yong Pong rejected claims that the company authorized Shao's actions, stating that any activities conducted by Shao under Megaspeed's name are unrelated to the company. The company has distanced itself from Shao and is considering legal action against him for any losses or damages caused to the company. The US government has charged Shao with diverting Nvidia chips on behalf of Megaspeed for the benefit of its customers in China. Megaspeed has also distanced itself from Alice Huang, former executive who had an affair with Nvidia's CEO Jensen Huang and was accused of working for China. Jensen Huang has denied any knowledge of Megaspeed's actions, stating that the company only sells to legitimate customers. The US government has accused Megaspeed of facilitating the diversion of export-controlled technology to China. The company is undertaking an internal investigation and cooperating with the US government.",
+          "title": "EU Fines TikTok $2 Billion Over Addictive Design Concerns",
+          "image": "https://images.unsplash.com/photo-1678329887268-586b9464e207?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8VGlrVG9rJTIwbG9nb3xlbnwxfDB8fHwxNzk3NTczNDQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Brussels, Belgium",
+          "time": "Dec 18, 2026",
+          "content": "The European Union has fined TikTok €1.91 billion, or roughly $2 billion, for its addictive design that fails to adequately protect users, particularly children and teens, from mental health risks. The fine comes amid growing concerns globally about social media's impact on mental health. According to the EU, TikTok's design features, such as infinite scroll and highly personalized feeds, reinforce compulsive use, making it difficult for users to disengage. The fine sets a new record under the EU's Digital Services Act and related Digital Markets Act, aimed at curbing the power of major online platforms, protecting users, and promoting fair competition.",
           "theme": "#EBF2FA",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6jd7pvllve8o"
+          "source": "CNN",
+          "url": "https://edition.cnn.com/2026/12/17/business/european-commission-fines-tiktok-intl"
         }
       ]
     }

@@ -1,17 +1,17 @@
-TODARDS LLM PIPELINE EVALUATION — 17122026
-Execution timestamp: 2026-12-17T08:52:43.751715
-Pipeline duration: 65.8 minutes
+TODARDS LLM PIPELINE EVALUATION — 18122026
+Execution timestamp: 2026-12-18T11:40:31.419860
+Pipeline duration: 80.0 minutes
 
 Here is the evaluation:
 
-**Overall Run Health:** The pipeline duration is 65.8 minutes, which is 16.3% longer than the previous recorded run. This increase in duration may warrant further investigation.
+**Overall Run Health:** The pipeline duration is 80.0 minutes, which is 21.5% longer than the previous recorded run. This increase in duration may warrant further investigation.
 
-**Scrape Volume:** The total scraped volume is 128, which is an increase from the previous recorded run. This change in volume may not be suspicious, but it's worth monitoring.
+**Scrape Volume:** The total scraped volume is 119, which is a decrease from the previous recorded run. This change in volume may be a normal fluctuation or a sign of a potential issue.
 
-**Semantic Deduplication:** The deduplication process removed 0 duplicate articles from the 128 scraped articles, which is a 0.0% removal rate. This is a relatively low removal rate, which may indicate that the deduplication process is not effectively removing duplicates.
+**Semantic Deduplication:** No duplicate articles were removed, which is consistent with the previous recorded run.
 
-**Source/Category Ingestion Anomalies:** There are no anomalies reported in the evidence-based observations.
+**Source/Category Ingestion Anomalies:** No anomalies were detected in the scraped article volume by category.
 
-**LLM Performance:** The LLM performance metrics are generally healthy, with 0 failures and an average response time of 0.95 seconds. However, the total time spent in LLM processing is 355.13 seconds, which may be a cause for concern if it continues to increase.
+**LLM Performance:** The LLM performance metrics are generally healthy, with no failures reported and an average response time of 0.98 seconds.
 
-**Next Practical Check:** Investigate the increase in pipeline duration and scrape volume to determine the cause. Additionally, monitor the deduplication process to ensure it is effectively removing duplicates.
+**Next Practical Check:** Investigate the cause of the increased pipeline duration and review the scraped article volume to ensure it is within expected ranges.
