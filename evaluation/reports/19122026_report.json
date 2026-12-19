@@ -1,0 +1,235 @@
+{
+    "date": "19122026",
+    "timestamp": "2026-12-19T08:43:26.293435",
+    "duration_seconds": 3892.72,
+    "stages_duration_seconds": {
+        "scrape": 995.37,
+        "guardrails": 175.59,
+        "deduplication": 12.81,
+        "category_validation": 241.68,
+        "ranking": 476.08,
+        "processing": 1991.12,
+        "assembly": 0.02
+    },
+    "volume": {
+        "scraped_by_category": {
+            "Health": 0,
+            "Tech": 17,
+            "People": 61,
+            "Environment": 5,
+            "Economy": 7,
+            "Entertainment": 22
+        },
+        "total_scraped": 112,
+        "guardrail_passed": 112,
+        "guardrail_rejected": 0,
+        "dedup_removed": 0,
+        "category_reassignments": 0,
+        "final_articles": 9,
+        "final_categories": 4
+    },
+    "guardrail_rejections": [],
+    "article_safety": {
+        "files_seen": 5,
+        "articles_seen": 112,
+        "classified_safe": 76,
+        "classified_unsafe": 36,
+        "unsafe_removed": 0,
+        "unsafe_would_remove": 36,
+        "unclassified": 0,
+        "unclassified_retained": 0,
+        "model_errors": 0,
+        "file_errors": 0,
+        "dry_run": true
+    },
+    "deduplication": {},
+    "category_validation": {
+        "status": "completed",
+        "total_checked": 110,
+        "rejected_count": 24,
+        "rejected_articles": [
+            {
+                "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses Commerce Secretary Howard Lutnick's testimony and the implications of the Entity List additions on national security, which falls under the 'people' category."
+            },
+            {
+                "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses the Congressional grilling of Howard Lutnick and its implications for Nvidia's CEO Jensen Huang, making it more relevant to the 'people' category than 'science and technology'."
+            },
+            {
+                "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily discusses the preferences and behaviors of Gen Z, which falls under the 'people' category, with some tangential references to technology and music, but no specific scientific or technological development."
+            },
+            {
+                "title": "How managers can coach their teams as AI changes the job",
+                "from": "science and technology",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article discusses the impact of AI on human management skills and teams, focusing on the need for human-agent harmony, coaching, and communication, which is more relevant to the 'people' category than 'science and technology'."
+            },
+            {
+                "title": "Eight people die as floods hit Tanzania's main city",
+                "from": "people",
+                "detected_category": "earth and environment",
+                "confidence": 1.0,
+                "reason": "The article primarily reports on natural disasters and environmental issues, specifically floods, rainfall, and infrastructure vulnerability, making 'earth and environment' the most relevant category."
+            },
+            {
+                "title": "Strictly's first deaf contestant rarely goes to theatre because shows are not captioned",
+                "from": "people",
+                "detected_category": "health",
+                "confidence": 0.8,
+                "reason": "The article discusses accessibility and inclusivity in the theater industry, which has a direct impact on the health and well-being of deaf and hard-of-hearing individuals."
+            },
+            {
+                "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+                "from": "people",
+                "detected_category": "economy and business",
+                "confidence": 0.8,
+                "reason": "The article is primarily about the Bank of Japan's decision to raise interest rates, which is a significant economic development."
+            },
+            {
+                "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+                "from": "economy and business",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on Elizabeth Holmes, a person, and her legal case, which is not a typical 'economy and business' topic."
+            },
+            {
+                "title": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article is primarily about the impact of the College Football Playoff expansion on a city's economy and people, rather than the entertainment aspect."
+            },
+            {
+                "title": "Court rules Texas Tech QB is eligible, clearing the path for him to start playoff game on Saturday",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article primarily discusses a court ruling and its impact on a college football player's eligibility, which falls under the 'people' category."
+            },
+            {
+                "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article discusses the aftermath of a TV show's cancellation and features cast members' concerns about the show's handling of complaints and welfare of participants, which is more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily about Rihanna, a celebrity, and her personal experience, making 'people' the most relevant category."
+            },
+            {
+                "title": "Justin Timberlake tells documentary he was abused as a toddler",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on Justin Timberlake's personal story and experiences, which falls under the 'people' category."
+            },
+            {
+                "title": "Justin Timberlake tells documentary he was abused as a toddler",
+                "from": "entertainment",
+                "detected_category": "health",
+                "confidence": 0.9,
+                "reason": "The article discusses Justin Timberlake's experiences with abuse and trauma, which is a significant health-related development."
+            },
+            {
+                "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily about a person, Sean Dilley, and his experiences with blindness and the decision to have both eyes removed, which is a personal and human-interest story."
+            },
+            {
+                "title": "From punk pioneers to celebrating 50 years of Teenage Kicks",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on the biographical story of the band members and their experiences, which is more relevant to the 'people' category than the current 'entertainment' category."
+            },
+            {
+                "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article primarily focuses on Rihanna's personal experience and testimony, making it more relevant to the 'people' category than 'entertainment'."
+            },
+            {
+                "title": "Justin Timberlake tells documentary he was abused as a toddler",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article is primarily about Justin Timberlake's personal experience and is a human-interest story, making 'people' the most relevant category."
+            },
+            {
+                "title": "First woman appointed to lead island's brass band",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article's focus on the appointment of a female musical director and the band's history and current events is more relevant to the 'people' category than the 'entertainment' category, as it involves a significant milestone for the individual and the organization."
+            },
+            {
+                "title": "From punk pioneers to celebrating 50 years of Teenage Kicks",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.9,
+                "reason": "The article primarily focuses on the history and legacy of the Undertones, a punk band from Northern Ireland, with a specific emphasis on the band members' experiences and careers, making it most relevant to the 'people' category."
+            },
+            {
+                "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 1.0,
+                "reason": "The article primarily discusses the welfare and experiences of former Married at First Sight UK cast members, making it more relevant to the 'people' category."
+            },
+            {
+                "title": "Football boss to miss son's Strictly final",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily focuses on Kai Widdrington's personal life and his father's perspective, which falls under the 'people' category."
+            },
+            {
+                "title": "Oscar-winning film firm leaves iconic studio base",
+                "from": "entertainment",
+                "detected_category": "people",
+                "confidence": 0.8,
+                "reason": "The article primarily discusses a company's business decision and relocation, which falls under the 'people' category's scope of covering governments, politicians, and major human-interest stories."
+            },
+            {
+                "title": "'It's littered with scares': Why The Lord of the Rings: The Fellowship of the Ring is really a horror masterpiece",
+                "from": "entertainment",
+                "detected_category": "science and technology",
+                "confidence": 0.8,
+                "reason": "The article discusses the film's use of horror elements, such as jump scares, claustrophobia, and body horror, which are common in the science and technology category."
+            }
+        ]
+    },
+    "llm_performance": {
+        "total_calls": 334,
+        "total_failures": 0,
+        "total_time_seconds": 416.64,
+        "prompt_tokens": 447084,
+        "response_tokens": 8855,
+        "total_tokens": 455939,
+        "usage_responses": 334,
+        "prompt_eval_seconds": 163.875,
+        "generation_seconds": 211.881,
+        "load_seconds": 17.869,
+        "server_total_seconds": 412.895,
+        "avg_response_time": 1.25
+    }
+}

@@ -1,17 +1,17 @@
-TODARDS LLM PIPELINE EVALUATION — 18122026
-Execution timestamp: 2026-12-18T11:40:31.419860
-Pipeline duration: 80.0 minutes
+TODARDS LLM PIPELINE EVALUATION — 19122026
+Execution timestamp: 2026-12-19T08:43:26.293435
+Pipeline duration: 64.9 minutes
 
 Here is the evaluation:
 
-**Overall Run Health:** The pipeline duration is 80.0 minutes, which is 21.5% longer than the previous recorded run. This increase in duration may warrant further investigation.
+**Overall Run Health:** The pipeline duration is 64.9 minutes, which is 18.9% shorter than the previous recorded run. This suggests a healthy run.
 
-**Scrape Volume:** The total scraped volume is 119, which is a decrease from the previous recorded run. This change in volume may be a normal fluctuation or a sign of a potential issue.
+**Scrape Volume:** The total scraped volume is 112 articles, which is a decrease from the previous recorded run. This change is not significant enough to warrant investigation.
 
-**Semantic Deduplication:** No duplicate articles were removed, which is consistent with the previous recorded run.
+**Semantic Deduplication:** The deduplication process removed 0 duplicate articles from the scraped volume, which is consistent with the previous recorded run. This suggests that the deduplication process is functioning correctly.
 
-**Source/Category Ingestion Anomalies:** No anomalies were detected in the scraped article volume by category.
+**Source/Category Ingestion Anomalies:** There are no anomalies reported in the evidence-based observations.
 
-**LLM Performance:** The LLM performance metrics are generally healthy, with no failures reported and an average response time of 0.98 seconds.
+**LLM Performance:** The LLM performance metrics are all within normal ranges, with no failures reported. The average response time is 1.25 seconds, which is acceptable.
 
-**Next Practical Check:** Investigate the cause of the increased pipeline duration and review the scraped article volume to ensure it is within expected ranges.
+**Next Practical Check:** Review the category validation status and rejected count to ensure that the pipeline is correctly categorizing and rejecting articles. Additionally, verify that the scraped article volume and deduplication counts are consistent with expected trends.

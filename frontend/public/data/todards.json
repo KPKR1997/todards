@@ -2,11 +2,11 @@
   "publication": {
     "brand": "Todards.",
     "subtitle": "The global today cards",
-    "issue": "Issue No. 122",
+    "issue": "Issue No. 123",
     "tagline": "THREE STORIES A DAY",
     "heroTitle": "A clearer world in three cards",
     "heroDescription": "Essential science and technology news, simplified.",
-    "publishedAt": "18 December 2026",
+    "publishedAt": "19 December 2026",
     "footerLeft": "Journalism Automated",
     "footerRight": "Simple news. Deeper understanding."
   },
@@ -21,36 +21,36 @@
       "cards": [
         {
           "id": "pp-1",
-          "title": "Sicily Passes €500 Monthly Grants for Young People to Stay",
-          "image": "https://images.unsplash.com/photo-1524942434100-2b3f200f5b40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8c2ljaWx5JTIwbGFuZHNjYXBlfGVufDF8MHx8fDE3OTc1NzE5MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Sicily, Italy",
-          "time": "Dec 18, 2026",
-          "content": "Sicily has passed a measure to provide €500 monthly grants to young people aged 18-25 who choose to stay on the island. The grants, known as 'remaining income', will be given to those from households with an annual income of no more than €35,000 and can be used for university fees, professional training, and rent. The measure, which will benefit around 2,000 young people, aims to encourage young people to stay in Sicily, a region struggling with high emigration. The idea is part of a broader effort to reverse the trend of young people leaving the island. However, some have questioned the impact of the measure, saying €6,000 is not enough to make a significant difference.",
+          "title": "Canada's Top Court Rules Random Traffic Stops in Quebec Unconstitutional",
+          "image": "https://images.unsplash.com/photo-1794441092090-060eefb70854?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8TW9udHJlYWwlMjBQb2xpY2V8ZW58MXwwfHx8MTc5NzY0ODgxOXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Montreal, Canada",
+          "time": "Dec 19, 2026",
+          "content": "a landmark ruling by Canada's top court has declared a section of Quebec's road safety law allowing random traffic stops unconstitutional. The ruling found that the law allowed racial profiling and discrimination, disproportionately targeting black drivers. The court's decision is based on a case brought by a black man, Joseph-Christopher Luamba, who was stopped by police nearly a dozen times without reason. The court ruled that the law infringes on the rights to equality and protection against arbitrary detention, and that it is possible for Quebec to achieve highway safety without racial discrimination. The decision is seen as monumental, setting a precedent across Canada and giving legitimacy to the notion of racial profiling. This ruling comes at a time when police in Montreal are facing fresh allegations of racism and misconduct.",
           "theme": "#F7ECEE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmp3vvkwred1o"
+          "url": "https://www.bbc.com/news/articles/c64gnge034p7o"
         },
         {
           "id": "pp-2",
-          "title": "RNC Chairman's Net Worth Jumps 50% to $3.8 Million",
-          "image": "https://images.pexels.com/photos/5926225/pexels-photo-5926225.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Florida, USA",
-          "time": "Dec 18, 2026",
-          "content": "Joe Gruters, the chairman of the Republican National Committee, has seen his personal finances grow significantly after a year in the role. According to a financial disclosure form, Gruters' net worth increased by nearly 50% to $3.8 million in the nine-month period ending last December. Gruters' investments, which include stakes in companies such as Trulieve, Fervo Energy, and Quantinuum, have been well-positioned to benefit from President Donald Trump's second-term agenda. The RNC has declined to comment on how Gruters acquired his stakes in these companies, but an expert says that Gruters' investments are",
+          "title": "Chilean court sentences 7 to prison for deadly fires",
+          "image": "https://images.pexels.com/photos/8552704/pexels-photo-8552704.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Valparaíso, Chile",
+          "time": "Dec 19, 2026",
+          "content": "A Chilean court has sentenced seven former firefighters and forestry officials to prison terms ranging from 20 to 38 years for starting massive fires that killed 138 people in February 2024. The fires devastated the cities of Viña del Mar, Valparaíso, and Quilpué, leaving over 20,000 people homeless. The court found the defendants guilty of arson resulting in deaths and being part of a criminal organization. Investigators believed some started the fires for overtime pay, while others were obsessed with fire. The fires spread quickly due to strong winds and high temperatures, with materials used to start blazes found in one suspect's home. It is unclear if the convicted defendants will appeal.",
           "theme": "#F7ECEE",
-          "source": "CNN",
-          "url": "https://edition.cnn.com/2026/12/17/politics/joe-gruters-rnc-chair-finances-trump"
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/cw7v2vep53yvo"
         },
         {
           "id": "pp-1",
-          "title": "Philippine Senate Ousts Vice-President Sara Duterte",
-          "image": "https://images.pexels.com/photos/38095314/pexels-photo-38095314.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Philippines",
-          "time": "Dec 18, 2026",
-          "content": "The Philippine Senate has voted to remove Vice-President Sara Duterte from office and ban her from holding public office, finding her guilty of unexplained wealth. The decision, which deals a significant blow to her presidential ambitions in 2028, marks the first time a vice-president has been ousted following a conviction in an impeachment trial. The Senate's verdict, which was reached with a 15-4 vote, includes one abstention due to a 'mistrial' vote. The next step for Duterte remains unclear, as her lawyer has not yet discussed options with her, and there is no appeal process under Philippine law. The vice-presidency vacancy will typically be filled by the president, who will nominate a replacement from among Senate and House of Representatives members, pending confirmation by both chambers.",
+          "title": "Indian coal mine explosion kills 42, many feared trapped underground",
+          "image": "https://images.pexels.com/photos/11347699/pexels-photo-11347699.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Asansol, India",
+          "time": "Dec 19, 2026",
+          "content": "A devastating explosion at a coal mine in India's West Bengal state has killed 42 people, with many more feared trapped underground. Rescue teams are struggling to reach the workers, battling toxic gases and damaged tunnels. The incident has raised concerns about safety in India's mines, with unions alleging that warnings about dangerous gases and faulty ventilation were ignored. The explosion released large quantities of carbon monoxide, a lethal gas that could have killed miners instantly. Despite the challenges, rescuers have made progress, advancing about 1.8 km into the mine, but the remaining stretch is particularly dangerous. The Indian Army and various experts have joined the operation, with the government committing to safety audits and a system to address concerns once the rescue is complete. The exact number of workers inside the mine at the time of the explosion remains unclear.",
           "theme": "#F7F1DE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/ck9d77qdlw15o"
+          "url": "https://www.bbc.com/news/articles/c9zr55xdvexlo"
         }
       ]
     },
@@ -64,36 +64,36 @@
       "cards": [
         {
           "id": "st-1",
-          "title": "Scientists Work on Atomic Level Control for Electronic Devices",
-          "image": "https://images.unsplash.com/photo-1700727448686-b314cb5f9948?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8YXRvbWljJTIwbGV2ZWwlMjBtYW51ZmFjdHVyaW5nfGVufDF8MHx8fDE3OTc1NzE0MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Tianjin, China",
-          "time": "Dec 18, 2026",
-          "content": "Copper's crystal structure affects its ability to carry high-frequency signals, and manufacturers are now working to control materials at the atomic level to produce smoother surfaces and improve electronic devices. Researchers are developing techniques like atomic layer deposition and etching to add or remove material in small increments, and force-controlled machining to remove material one layer at a time. Achieving atomic precision requires precise measurement and control, and the goal is to turn these techniques into practical manufacturing tools.",
+          "title": "Franklin's Notes Suggest She Knew X-Ray's Significance",
+          "image": "https://images.pexels.com/photos/6502019/pexels-photo-6502019.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Kings College London",
+          "time": "Dec 19, 2026",
+          "content": "Two researchers have analyzed Rosalind Franklin's lab notes and archival material, suggesting that she knew the significance of the famous",
           "theme": "#EBF2FA",
-          "source": "SciTechDaily",
-          "url": "https://scitechdaily.com/scientists-are-rewriting-the-rules-of-manufacturing-one-atom-at-a-time/"
+          "source": "CNN",
+          "url": "https://edition.cnn.com/2026/12/18/science/photo-51-dna-x-ray-rosalind-franklin"
         },
         {
           "id": "st-2",
-          "title": "Schwab's Thinkorswim Down Again, Causing Trading Disruption",
-          "image": "https://images.unsplash.com/photo-1794843003235-2c3c4d9fc716?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8Q2hhcmxlcyUyMFNjaHdhYnxlbnwxfDB8fHwxNzk3NTcxNTQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Chicago, USA",
-          "time": "Dec 18, 2026",
-          "content": "Charles Schwab's Thinkorswim trading platform experienced technical issues for the second consecutive day, causing investors to miss out on a massive market rally. Schwab took the platform offline as a precautionary measure to review suspicious activity, although the exact cause remains unknown. Despite the disruption, client assets remain safe, and users can continue trading through other platforms. The incident has raised concerns about cybersecurity and operational resilience, particularly as the financial services industry has seen a string of outages recently. Schwab expects to begin restoring access to the platform today, taking a measured approach to ensure a reliable return to service.",
+          "title": "Nvidia broadens export controls to track China chip use",
+          "image": "https://images.unsplash.com/photo-1716967318503-05b7064afa41?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8TnZpZGlhJTIwbG9nb3xlbnwxfDB8fHwxNzk3NjQ4NDQ1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Washington, USA",
+          "time": "Dec 19, 2026",
+          "content": "Nvidia's CEO Jensen Huang testified before a Senate Banking Committee hearing that it's nearly impossible to track who uses its chips several layers down the supply chain. The company is now trying to broaden its export control programs to address concerns over its chips being smuggled to China. To comply, Nvidia is asking AI compute providers, known as neoclouds, to report any violations of new U.S. export controls and vet companies that access computing power downstream of their direct customers. This new compliance measures are a result of the company's chips finding their way to China despite export controls. Some neoclouds are expecting delays in Nvidia chip shipments due to the extra requirements. Huang acknowledged that some Nvidia chips were smuggled into China, but emphasized the difficulty of tracking chips once they leave Nvidia's hands.",
           "theme": "#EBF2FA",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
+          "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
         },
         {
           "id": "t-3",
-          "title": "Anthropic Unveils Voice Commands for Claude",
-          "image": "https://images.pexels.com/photos/4790268/pexels-photo-4790268.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "San Francisco, USA",
-          "time": "Dec 18, 2026",
-          "content": "Anthropic, an artificial intelligence company, has announced new voice features for Claude, allowing users to interact with models using voice commands instead of typing. The",
+          "title": "Google Unveils Gemini Helium, AI Model for Fast and Accurate Coding",
+          "image": "https://images.unsplash.com/photo-1678483790053-71367bc7a02c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8R29vZ2xlJTIwbG9nb3xlbnwxfDB8fHwxNzk3NjQ4NjI5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Google",
+          "time": "Dec 19, 2026",
+          "content": "Google recently released Gemini Helium, an artificial intelligence model designed for high-volume coding tasks, which can reduce costs by 20-30%. This model is built for tasks such as fixing bugs, handling office tasks, and reviewing code. Compared to Google's existing model, Gemini Helium can complete coding tasks up to twice as fast. The company claims that developers will need to cancel or reverse Helium's edits 40% less often than its predecessor. Additionally, Gemini Helium is designed to make fewer unnecessary changes to code, ask for clarification when needed, and is more affordable than comparable models from OpenAI and Anthropic. The model is available to developers, paying subscribers, and some free users of the Gemini app, and is rolling out to Google Search and Workspace. Google's push to develop AI tools for coding and editing has been gaining momentum, with the company topping the daily spending list on OpenRouter, a marketplace for AI models, for the first time this year.",
           "theme": "#EBF2FA",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
+          "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
         }
       ]
     },
@@ -182,14 +182,14 @@
       "cards": [
         {
           "id": "ent-1",
-          "title": "Year's Best Podcasts: Autobiographies, Histories, and True Stories Revealed",
-          "image": "https://images.pexels.com/photos/40663807/pexels-photo-40663807.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "New York City, USA",
-          "time": "Dec 16, 2026",
-          "content": "The article highlights the best podcasts of the year, featuring a range of topics and styles. Sayre Quevedo's autobiographical series 'Reaching Out' follows his quest to track down his father, and Ira Glass praises it. Sarah Koenig's 'Metro' explores everyday stories of New Yorkers, while 'Unruly History' delves into lesser-known historical figures. 'Dr. Skin' examines the infamous dermatologist Albert Kligman and his experiments on prisoners. Other podcasts include 'Biker Gangs', 'Art Story', 'Murder', and 'A Great Book', which features conversations with writers and thinkers. The article concludes by highlighting the gripping 'Austin Tice' podcast, which searches for a US marine-turned-journalist who went missing in Syria 14 years ago.",
+          "title": "Ye Settles Lawsuit Over Song Sampling with Trax Records",
+          "image": "https://images.pexels.com/photos/12314007/pexels-photo-12314007.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+          "place": "Louisiana",
+          "time": "Dec 19, 2026",
+          "content": "Rapper Ye, formerly known as Kanye West, has settled a lawsuit with Trax Records over alleged unauthorized use of the 1986 song 'Move Your Body' by Marshall Jefferson. The song was sampled at least 22 times on Ye's track 'Flowers', which was featured on his album Donda 2. Trax Records claimed the use was 'blatant exploitation' and sought profits and damages. The settlement terms were not disclosed, but the case was settled in 2023. This is not the first time Ye has faced legal issues, having been sued separately by Jefferson's publisher and facing controversy over his comments and canceled performances.",
           "theme": "#F3ECF7",
           "source": "BBC",
-          "url": "https://www.bbc.com/culture/article/20260318-the-best-podcasts-of-2026"
+          "url": "https://www.bbc.com/news/articles/ck62ppp9w4evo"
         },
         {
           "id": "ent-2",
@@ -225,25 +225,25 @@
       "cards": [
         {
           "id": "eb-3",
-          "title": "North Korea-linked hackers behind $9bn in 2026 crypto thefts",
-          "image": "https://images.pexels.com/photos/29831434/pexels-photo-29831434.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-          "place": "Global",
-          "time": "Dec 18, 2026",
-          "content": "A record-breaking $9bn in cryptocurrency thefts occurred in 2026, a significant increase from 2025. This massive theft was fueled by major hacks, including a $6.3bn heist on the Binance exchange in October. According to Chainalysis, North Korean-linked hackers were behind nearly $8bn in stolen funds, with over 40 attacks involved. The Lazarus Group, a North Korean hacking unit, was also linked to an earlier record-setting hack on the Bybit crypto exchange in 2025. The use of artificial intelligence has helped attackers make their schemes more convincing, and there are concerns that next-generation quantum computers could be used to crack the complex mathematics used to guard crypto wallets and allow attackers to steal their contents.",
+          "title": "UK Taxpayers Overcharged Millions by Illegal Construction Cartel",
+          "image": "https://images.unsplash.com/photo-1599707254554-027aeb4deacd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8X2NvbnN0cnVjdGlvbiUyMGNhcnRlbHN8ZW58MXwwfHx8MTc5NzY0OTU4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "England and Wales",
+          "time": "Dec 19, 2026",
+          "content": "Taxpayers in England and Wales have been overcharged millions of pounds for public projects, including hospitals, schools, and care homes, due to an illegal cartel operating in the construction sector. The Competition and Markets Authority found that bids were rigged on a massive scale, affecting over 1,100 tenders, and that contractors used trips, sports events, and encrypted messaging services to conceal their activities. The firms, including 13 named companies, allegedly inflated prices and agreed which ones would win contracts, resulting in overpayments to public and charity bodies. If confirmed, the provisional findings could lead to fines, exclusion from future tenders, and compensation for customers, with the potential cost to taxpayers estimated at up to £3.5bn per year.",
           "theme": "#F7ECEE",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cr15ee24ll50o"
+          "url": "https://www.bbc.com/news/articles/c9n70004py6ko"
         },
         {
           "id": "eb-2",
-          "title": "US Bans Chinese Vehicle Sales Until 2042 Due to Competition Concerns",
-          "image": "https://images.unsplash.com/photo-1740313498505-89024211b126?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8Mnx8dGFyaWZmc3xlbnwxfDB8fHwxNzk3NTczMjkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-          "place": "Washington, USA",
-          "time": "Dec 18, 2026",
-          "content": "US lawmakers have voted to ban the sale of Chinese vehicles in the US until at least 2042, citing concerns about unfair competition from China. The bill, known as the Connected Vehicle Security Act, would prohibit the import, manufacture, and sale of Chinese vehicles and related technology. The move is seen as one of America's most significant pieces of motor industry legislation in decades. The ban would also apply to vehicles from Russia, Iran, and North Korea. Chinese officials have criticized the measure, calling it protectionism and economic coercion. US lawmakers argue that the ban is necessary to protect American car manufacturers from subsidized Chinese competition. The bill will now be sent to President Donald Trump to decide whether to sign it into law.",
+          "title": "Big Ten Football Championship Leaves Void in Indianapolis",
+          "image": "https://images.unsplash.com/photo-1563299796-b729d0af54a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMDc5OTE0fDB8MXxzZWFyY2h8MXx8Zm9vdGJhbGwlMjBmYW5zfGVufDF8MHx8fDE3OTc2NDk4MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+          "place": "Indianapolis, USA",
+          "time": "Dec 19, 2026",
+          "content": "The Slippery Noodle Inn, a historic bar and music hall in Indianapolis, has been a hotspot for sports enthusiasts, particularly during the Big Ten football championship game. For 16 years, the event brought in a massive crowd of over 4,000 fans, resulting in a single most profitable day since the bar was purchased in 2023. The event's impact went beyond the bar, with an estimated $25 million injected into the local economy. The city's convention and visitors bureau, Visit Indy, and the Indiana Sports Corp have been working to find a comparable replacement for the event, which has left a significant void in the city's calendar. While other sporting events will still take place in Indianapolis, the Big Ten football championship's reliability and ability to bring in a large crowd and generate business have been lost, leaving the city to figure out how to fill the void.",
           "theme": "#F7F1DE",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6g7llryv48ko"
+          "source": "CNN",
+          "url": "https://edition.cnn.com/2026/12/18/business/college-football-playoff-expansion-cost"
         },
         {
           "id": "eb-1",
